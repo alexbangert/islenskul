@@ -1,0 +1,472 @@
+{
+  "id": "a1-03",
+  "intro": {
+    "text": "Wenn du sagst, wie es dir geht, muss das Adjektiv zu dir passen: Ein Mann ist „þreyttur“, eine Frau „þreytt“. Das ist anders als im Deutschen, wo „müde“ immer gleich bleibt.",
+    "phrases": [
+      {
+        "is": "Hvernig hefur þú það?",
+        "de": "Wie geht es dir?",
+        "note": "Wörtlich „Wie hast du es?“"
+      },
+      {
+        "is": "Allt í lagi.",
+        "de": "Ganz in Ordnung."
+      },
+      {
+        "is": "Ég er svolítið þreyttur.",
+        "de": "Ich bin ein bisschen müde.",
+        "note": "So sagt es ein Mann."
+      },
+      {
+        "is": "Ég er svolítið þreytt.",
+        "de": "Ich bin ein bisschen müde.",
+        "note": "So sagt es eine Frau."
+      },
+      {
+        "is": "Því miður.",
+        "de": "Leider."
+      },
+      {
+        "is": "Við erum saman heima í dag.",
+        "de": "Wir sind heute zusammen zu Hause."
+      },
+      {
+        "is": "Núna er ég tilbúin.",
+        "de": "Jetzt bin ich fertig.",
+        "note": "So sagt es eine Frau. Ein Mann sagt „tilbúinn“."
+      }
+    ]
+  },
+  "dialogue": {
+    "title": "Wie geht’s dir heute?",
+    "setting": "Jón trifft Guðrún vor dem Unterricht.",
+    "speakers": {
+      "jon": {
+        "name": "Jón",
+        "voice": "steinn"
+      },
+      "gudrun": {
+        "name": "Guðrún",
+        "voice": "ugla"
+      }
+    },
+    "lines": [
+      {
+        "speaker": "jon",
+        "is": "Hæ, Guðrún! Hvernig hefur þú það?",
+        "de": "Hi, Guðrún! Wie geht es dir?"
+      },
+      {
+        "speaker": "gudrun",
+        "is": "Hæ, Jón! Ég er svolítið þreytt í dag. En þú?",
+        "de": "Hi, Jón! Ich bin heute ein bisschen müde. Und du?"
+      },
+      {
+        "speaker": "jon",
+        "is": "Ég er mjög hress, takk! Ert þú svöng?",
+        "de": "Ich bin sehr munter, danke! Hast du Hunger?"
+      },
+      {
+        "speaker": "gudrun",
+        "is": "Já, ég er mjög svöng og líka þyrst.",
+        "de": "Ja, ich bin sehr hungrig und auch durstig."
+      },
+      {
+        "speaker": "jon",
+        "is": "Hvar er Anna?",
+        "de": "Wo ist Anna?"
+      },
+      {
+        "speaker": "gudrun",
+        "is": "Hún er heima. Því miður er hún veik.",
+        "de": "Sie ist zu Hause. Leider ist sie krank."
+      },
+      {
+        "speaker": "jon",
+        "is": "Er Páll líka veikur?",
+        "de": "Ist Páll auch krank?"
+      },
+      {
+        "speaker": "gudrun",
+        "is": "Nei, hann er aldrei veikur. Hann er alltaf upptekinn!",
+        "de": "Nein, er ist nie krank. Er ist immer beschäftigt!"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Warum ist Anna nicht da?",
+        "options": [
+          "Sie ist müde.",
+          "Sie ist krank.",
+          "Sie ist beschäftigt."
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Wie geht es Jón?",
+        "options": [
+          "Er ist munter.",
+          "Er ist hungrig.",
+          "Er ist traurig."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-03-e01",
+      "type": "cloze",
+      "text": "Guðrún er ___.",
+      "de": "Guðrún ist hungrig.",
+      "options": [
+        "svangur",
+        "svöng",
+        "svangt"
+      ],
+      "answer": 1,
+      "explanation": "Guðrún ist eine Frau, also weibliche Form. Dabei wird a zu ö: svangur → svöng."
+    },
+    {
+      "id": "a1-03-e02",
+      "type": "inflect",
+      "text": "Anna er ___.",
+      "de": "Anna ist müde.",
+      "lemma": "þreyttur",
+      "accepted": [
+        "þreytt"
+      ],
+      "explanation": "Die weibliche Form hat meist keine Endung: þreyttur → þreytt.",
+      "gap": {
+        "word": "þreytt",
+        "lemma": "þreyttur",
+        "wrong": [
+          "þreyttur",
+          "þreyttar",
+          "þreyttir"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e03",
+      "type": "translate",
+      "de": "Ich bin müde.",
+      "hint": "Benutze die Form, die zu dir passt.",
+      "accepted": [
+        "Ég er {þreyttur|þreytt|þreytt}."
+      ],
+      "explanation": "Ein Mann sagt „þreyttur“, eine Frau „þreytt“. Die sächliche Form lautet ebenfalls „þreytt“.",
+      "gap": {
+        "word": "er",
+        "lemma": "vera",
+        "wrong": [
+          "ert",
+          "erum",
+          "hef"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-03-e04",
+      "type": "translate",
+      "de": "Er ist nicht krank.",
+      "accepted": [
+        "Hann er ekki veikur."
+      ],
+      "explanation": "Männliche Adjektive enden oft auf -ur: veikur, þreyttur, svangur.",
+      "gap": {
+        "word": "veikur",
+        "lemma": "veikur",
+        "wrong": [
+          "veik",
+          "veikt",
+          "veikir"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-03-e05",
+      "type": "translate",
+      "de": "Wie geht es dir?",
+      "accepted": [
+        "Hvernig hefur þú það?",
+        "Hvað segir þú?",
+        "Hvað segir þú gott?",
+        "Hvernig líður þér?",
+        "Hvernig gengur?"
+      ],
+      "explanation": "„Hvernig hefur þú það?“ und „Hvað segir þú gott?“ sind beide üblich.",
+      "gap": {
+        "word": "hefur",
+        "lemma": "hafa",
+        "wrong": [
+          "er",
+          "ert",
+          "hafa"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e06",
+      "type": "order",
+      "de": "Er ist heute sehr beschäftigt.",
+      "accepted": [
+        "Hann er mjög upptekinn í dag.",
+        "Í dag er hann mjög upptekinn."
+      ],
+      "explanation": "Zeitangaben wie „í dag“ stehen am Ende oder ganz vorn. Stehen sie vorn, folgt sofort das Verb.",
+      "gap": {
+        "word": "upptekinn",
+        "lemma": "upptekinn",
+        "wrong": [
+          "upptekin",
+          "upptekið",
+          "uppteknir"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e07",
+      "type": "listen",
+      "de": "Sie ist heute zu Hause.",
+      "accepted": [
+        "Hún er heima í dag."
+      ],
+      "explanation": "„Heima“ heißt „zu Hause“ und steht ohne Präposition.",
+      "gap": {
+        "word": "heima",
+        "wrong": [
+          "hér",
+          "þreytt",
+          "veik"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e08",
+      "type": "inflect",
+      "text": "Þær eru ___.",
+      "de": "Sie (zwei Frauen) sind froh.",
+      "lemma": "glaður",
+      "accepted": [
+        "glaðar"
+      ],
+      "explanation": "Mehrere Frauen: Endung -ar. Mehrere Männer wären „glaðir“, eine gemischte Gruppe „glöð“.",
+      "gap": {
+        "word": "glaðar",
+        "lemma": "glaður",
+        "wrong": [
+          "glaðir",
+          "glöð",
+          "glaður"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e09",
+      "type": "translate",
+      "de": "Bist du hungrig?",
+      "accepted": [
+        "Ert þú svangur?",
+        "Ert þú svöng?"
+      ],
+      "explanation": "Hier zählt, wen du fragst: einen Mann „svangur“, eine Frau „svöng“.",
+      "gap": {
+        "word": "Ert",
+        "lemma": "vera",
+        "wrong": [
+          "Er",
+          "Eruð",
+          "Eru"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e10",
+      "type": "translate",
+      "de": "Anna und Jón sind müde.",
+      "accepted": [
+        "Anna og Jón eru þreytt."
+      ],
+      "explanation": "Gemischte Gruppe, also sächlicher Plural: þreytt. Er sieht hier aus wie die weibliche Einzahl.",
+      "gap": {
+        "word": "þreytt",
+        "lemma": "þreyttur",
+        "wrong": [
+          "þreyttir",
+          "þreyttar",
+          "þreyttur"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-03-e11",
+      "type": "dialogue-choice",
+      "line": {
+        "is": "Ert þú tilbúin, Anna?",
+        "de": "Bist du fertig, Anna?"
+      },
+      "options": [
+        "Nei, því miður. Ég er ekki tilbúin.",
+        "Nei, því miður. Ég er ekki tilbúinn.",
+        "Nei, hún er ekki tilbúin."
+      ],
+      "answer": 0,
+      "explanation": "Anna antwortet für sich selbst und in der weiblichen Form: tilbúin mit einem n. „Tilbúinn“ mit zwei n ist männlich."
+    },
+    {
+      "id": "a1-03-e12",
+      "type": "translate",
+      "de": "Leider ist sie nicht hier.",
+      "accepted": [
+        "Því miður er hún ekki hér.",
+        "Hún er því miður ekki hér.",
+        "Því miður er hún ekki hérna."
+      ],
+      "explanation": "Steht „því miður“ vorn, kommt danach das Verb und erst dann „hún“ – wie im Deutschen.",
+      "gap": {
+        "word": "hún",
+        "wrong": [
+          "hann",
+          "hana",
+          "henni"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e13",
+      "type": "translate",
+      "de": "Jón ist jung, aber Páll ist alt.",
+      "accepted": [
+        "Jón er ungur en Páll er gamall."
+      ],
+      "explanation": "„Gamall“ ist eine Ausnahme ohne -ur. Die weibliche Form ist „gömul“.",
+      "gap": {
+        "word": "gamall",
+        "lemma": "gamall",
+        "wrong": [
+          "gömul",
+          "gamalt",
+          "gamlir"
+        ]
+      }
+    },
+    {
+      "id": "a1-03-e14",
+      "type": "inflect",
+      "text": "Páll er alltaf ___.",
+      "de": "Páll ist immer traurig.",
+      "lemma": "leiður",
+      "accepted": [
+        "leiður"
+      ],
+      "explanation": "Páll ist ein Mann: leiður. Die weibliche Form wäre „leið“.",
+      "gap": {
+        "word": "leiður",
+        "lemma": "leiður",
+        "wrong": [
+          "leið",
+          "leitt",
+          "leiðir"
+        ]
+      }
+    }
+  ],
+  "writing": {
+    "prompt": "Schreib einer Freundin, wie es dir heute geht. Sag auch, wo du bist und wie es einer anderen Person geht.",
+    "hints": [
+      "Ég er … í dag",
+      "Ég er heima",
+      "Hún er … / Hann er …",
+      "en, og, líka"
+    ],
+    "sample": {
+      "is": "Hæ, Anna! Hvernig hefur þú það? Ég er heima í dag. Ég er svolítið þreytt en ég er ekki veik. Jón er líka hér. Hann er mjög hress!",
+      "de": "Hi, Anna! Wie geht es dir? Ich bin heute zu Hause. Ich bin ein bisschen müde, aber ich bin nicht krank. Jón ist auch hier. Er ist sehr munter!"
+    },
+    "checklist": [
+      "Meine Adjektive passen zu mir (z. B. þreyttur oder þreytt).",
+      "Das Adjektiv der anderen Person passt zu ihr.",
+      "„Ekki“ steht hinter dem Verb."
+    ]
+  },
+  "speaking": {
+    "setting": "Du bist Anna. Jón ruft dich an, weil du nicht im Kurs bist.",
+    "partner": {
+      "name": "Jón",
+      "voice": "steinn"
+    },
+    "turns": [
+      {
+        "partner": {
+          "is": "Hæ, Anna! Hvernig hefur þú það?",
+          "de": "Hi, Anna! Wie geht es dir?"
+        },
+        "task": "Sag, dass du leider krank bist.",
+        "options": [
+          {
+            "is": "Því miður er ég veikur.",
+            "de": "(männliche Form)",
+            "ok": false,
+            "feedback": "Du bist Anna, also die weibliche Form: veik."
+          },
+          {
+            "is": "Því miður er ég veik.",
+            "de": "Leider bin ich krank.",
+            "ok": true,
+            "feedback": "Richtig: weibliche Form und das Verb direkt nach „því miður“."
+          }
+        ]
+      },
+      {
+        "partner": {
+          "is": "Ert þú heima núna?",
+          "de": "Bist du jetzt zu Hause?"
+        },
+        "task": "Bejahe und sag, dass du müde bist.",
+        "options": [
+          {
+            "is": "Já, ég er heima. Ég er mjög þreytt.",
+            "de": "Ja, ich bin zu Hause. Ich bin sehr müde.",
+            "ok": true,
+            "feedback": "Genau so."
+          },
+          {
+            "is": "Já, ég er hress.",
+            "de": "Ja, ich bin munter.",
+            "ok": false,
+            "feedback": "„Hress“ heißt munter – das Gegenteil von müde."
+          }
+        ]
+      },
+      {
+        "partner": {
+          "is": "Ert þú svöng?",
+          "de": "Hast du Hunger?"
+        },
+        "task": "Verneine, aber sag, dass du Durst hast.",
+        "options": [
+          {
+            "is": "Nei, ég er ekki þyrst.",
+            "de": "Nein, ich habe keinen Durst.",
+            "ok": false,
+            "feedback": "„Þyrst“ heißt durstig. Verneinen sollst du den Hunger."
+          },
+          {
+            "is": "Nei, ég er ekki svöng en ég er þyrst.",
+            "de": "Nein, ich habe keinen Hunger, aber ich habe Durst.",
+            "ok": true,
+            "feedback": "Sehr gut. „En“ verbindet hier wie „aber“."
+          }
+        ]
+      }
+    ],
+    "closing": {
+      "is": "Allt í lagi. Láttu þér batna!",
+      "de": "In Ordnung. Gute Besserung!"
+    }
+  }
+}

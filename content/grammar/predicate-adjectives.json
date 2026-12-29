@@ -1,0 +1,403 @@
+{
+ "id": "predicate-adjectives",
+ "title": "Adjektive nach „sein“",
+ "summary": "Im Deutschen bleibt „müde“ immer gleich. Im Isländischen richtet sich das Adjektiv nach Geschlecht und Zahl.",
+ "sections": [
+  {
+   "heading": "Das Grundmuster",
+   "paragraphs": [
+    "Männlich Singular endet meist auf -ur, weiblich hat keine Endung, neutral endet auf -t. Endet der Stamm schon auf „tt“, sehen weiblich und neutral gleich aus."
+   ],
+   "table": {
+    "title": "veikur (krank)",
+    "columns": [
+     "",
+     "maskulin",
+     "feminin",
+     "neutral"
+    ],
+    "rows": [
+     {
+      "label": "Singular",
+      "cells": [
+       "veikur|adj|FSB-KK-NFET",
+       "veikur|adj|FSB-KVK-NFET",
+       "veikur|adj|FSB-HK-NFET"
+      ]
+     },
+     {
+      "label": "Plural",
+      "cells": [
+       "veikur|adj|FSB-KK-NFFT",
+       "veikur|adj|FSB-KVK-NFFT",
+       "veikur|adj|FSB-HK-NFFT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Jón er veikur.",
+     "de": "Jón ist krank."
+    },
+    {
+     "is": "Anna er veik.",
+     "de": "Anna ist krank."
+    }
+   ]
+  },
+  {
+   "heading": "Aus a wird ö",
+   "paragraphs": [
+    "Steht ein „a“ im Stamm, wird es im weiblichen Singular und im neutralen Plural zu „ö“. Diese Regel begegnet dir auch bei Substantiven wieder."
+   ],
+   "table": {
+    "title": "svangur (hungrig)",
+    "columns": [
+     "",
+     "maskulin",
+     "feminin",
+     "neutral"
+    ],
+    "rows": [
+     {
+      "label": "Singular",
+      "cells": [
+       "svangur|adj|FSB-KK-NFET",
+       "svangur|adj|FSB-KVK-NFET",
+       "svangur|adj|FSB-HK-NFET"
+      ]
+     },
+     {
+      "label": "Plural",
+      "cells": [
+       "svangur|adj|FSB-KK-NFFT",
+       "svangur|adj|FSB-KVK-NFFT",
+       "svangur|adj|FSB-HK-NFFT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Guðrún er svöng.",
+     "de": "Guðrún ist hungrig."
+    },
+    {
+     "is": "Þau eru svöng.",
+     "de": "Sie sind hungrig. (gemischte Gruppe)"
+    }
+   ]
+  },
+  {
+   "heading": "Adjektive auf -inn",
+   "paragraphs": [
+    "„Upptekinn“, „tilbúinn“ und „velkominn“ haben im Männlichen zwei n, im Weiblichen eines."
+   ],
+   "table": {
+    "title": "tilbúinn (fertig, bereit)",
+    "columns": [
+     "",
+     "maskulin",
+     "feminin",
+     "neutral"
+    ],
+    "rows": [
+     {
+      "label": "Singular",
+      "cells": [
+       "tilbúinn|adj|FSB-KK-NFET",
+       "tilbúinn|adj|FSB-KVK-NFET",
+       "tilbúinn|adj|FSB-HK-NFET"
+      ]
+     },
+     {
+      "label": "Plural",
+      "cells": [
+       "tilbúinn|adj|FSB-KK-NFFT",
+       "tilbúinn|adj|FSB-KVK-NFFT",
+       "tilbúinn|adj|FSB-HK-NFFT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Hann er tilbúinn.",
+     "de": "Er ist fertig."
+    },
+    {
+     "is": "Hún er tilbúin.",
+     "de": "Sie ist fertig."
+    }
+   ]
+  },
+  {
+   "heading": "Welche Form passt zu mir?",
+   "paragraphs": [
+    "Wenn du von dir sprichst, zählt dein eigenes Geschlecht. In den Einstellungen legst du fest, welche Form die App dir als Lösung zeigt. Richtig gewertet werden alle."
+   ],
+   "examples": [
+    {
+     "is": "Ég er þreyttur.",
+     "de": "Ich bin müde. (Mann)"
+    },
+    {
+     "is": "Ég er þreytt.",
+     "de": "Ich bin müde. (Frau)"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Anna er þreyttur.",
+   "right": "Anna er þreytt.",
+   "why": "-ur ist die männliche Endung."
+  },
+  {
+   "wrong": "Anna og Jón eru þreyttir.",
+   "right": "Anna og Jón eru þreytt.",
+   "why": "Gemischte Gruppen stehen im neutralen Plural."
+  }
+ ],
+ "build": [
+  {
+   "id": "a1-03-b01",
+   "type": "build",
+   "parts": [
+    "Anna",
+    "vera",
+    "svangur"
+   ],
+   "de": "Anna ist hungrig.",
+   "accepted": [
+    "Anna er svöng."
+   ],
+   "explanation": "Weiblich Singular: ohne Endung, und a wird zu ö.",
+   "gap": {
+    "word": "svöng",
+    "lemma": "svangur",
+    "wrong": [
+     "svangur",
+     "svangt",
+     "svangar"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b02",
+   "type": "build",
+   "parts": [
+    "Jón",
+    "vera",
+    "mjög",
+    "þreyttur"
+   ],
+   "de": "Jón ist sehr müde.",
+   "accepted": [
+    "Jón er mjög þreyttur."
+   ],
+   "explanation": "Männlich Singular: Die Grundform auf -ur passt.",
+   "gap": {
+    "word": "þreyttur",
+    "lemma": "þreyttur",
+    "wrong": [
+     "þreytt",
+     "þreyttir",
+     "þreyttar"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b03",
+   "type": "build",
+   "parts": [
+    "þessi",
+    "kona",
+    "vera",
+    "gamall"
+   ],
+   "de": "Diese Frau ist alt.",
+   "accepted": [
+    "Þessi kona er gömul."
+   ],
+   "explanation": "„Kona“ ist weiblich: gamall wird zu gömul.",
+   "gap": {
+    "word": "gömul",
+    "lemma": "gamall",
+    "wrong": [
+     "gamall",
+     "gamalt",
+     "gamlar"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b04",
+   "type": "build",
+   "parts": [
+    "þær",
+    "vera",
+    "svangur"
+   ],
+   "de": "Sie (zwei Frauen) sind hungrig.",
+   "accepted": [
+    "Þær eru svangar."
+   ],
+   "explanation": "Mehrere Frauen: Endung -ar.",
+   "gap": {
+    "word": "svangar",
+    "lemma": "svangur",
+    "wrong": [
+     "svangir",
+     "svöng",
+     "svangur"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b05",
+   "type": "build",
+   "parts": [
+    "þeir",
+    "vera",
+    "þyrstur"
+   ],
+   "de": "Sie (zwei Männer) sind durstig.",
+   "accepted": [
+    "Þeir eru þyrstir."
+   ],
+   "explanation": "Mehrere Männer: Endung -ir.",
+   "gap": {
+    "word": "þyrstir",
+    "lemma": "þyrstur",
+    "wrong": [
+     "þyrstur",
+     "þyrstar",
+     "þyrst"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b06",
+   "type": "build",
+   "parts": [
+    "Anna",
+    "og",
+    "Jón",
+    "vera",
+    "upptekinn"
+   ],
+   "de": "Anna und Jón sind beschäftigt.",
+   "accepted": [
+    "Anna og Jón eru upptekin."
+   ],
+   "explanation": "Gemischte Gruppen stehen im neutralen Plural: upptekin.",
+   "gap": {
+    "word": "upptekin",
+    "lemma": "upptekinn",
+    "wrong": [
+     "uppteknir",
+     "uppteknar",
+     "upptekinn"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b07",
+   "type": "build",
+   "parts": [
+    "við",
+    "vera",
+    "tilbúinn"
+   ],
+   "de": "Wir sind bereit.",
+   "accepted": [
+    "Við erum {tilbúnir|tilbúnar|tilbúin}."
+   ],
+   "explanation": "Männer: tilbúnir, Frauen: tilbúnar, gemischt: tilbúin. Alle drei gelten als richtig.",
+   "gap": {
+    "word": "erum",
+    "lemma": "vera",
+    "wrong": [
+     "eru",
+     "eruð",
+     "er"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b08",
+   "type": "build",
+   "parts": [
+    "Guðrún",
+    "vera",
+    "ekki",
+    "veikur"
+   ],
+   "de": "Guðrún ist nicht krank.",
+   "accepted": [
+    "Guðrún er ekki veik."
+   ],
+   "explanation": "Weiblich Singular: veikur verliert die Endung -ur.",
+   "gap": {
+    "word": "veik",
+    "lemma": "veikur",
+    "wrong": [
+     "veikur",
+     "veikt",
+     "veikar"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b09",
+   "type": "build",
+   "parts": [
+    "þessi",
+    "kennari",
+    "vera",
+    "ungur"
+   ],
+   "de": "Dieser Lehrer ist jung.",
+   "accepted": [
+    "Þessi kennari er ungur."
+   ],
+   "explanation": "„Kennari“ ist grammatisch männlich, also „ungur“.",
+   "gap": {
+    "word": "ungur",
+    "lemma": "ungur",
+    "wrong": [
+     "ung",
+     "ungt",
+     "ungir"
+    ]
+   }
+  },
+  {
+   "id": "a1-03-b10",
+   "type": "build",
+   "parts": [
+    "ég",
+    "vera",
+    "alltaf",
+    "hress"
+   ],
+   "de": "Ich bin immer munter.",
+   "accepted": [
+    "Ég er alltaf {hress|hress|hresst}."
+   ],
+   "explanation": "„Hress“ ist männlich und weiblich gleich, neutral heißt es „hresst“.",
+   "gap": {
+    "word": "er",
+    "lemma": "vera",
+    "wrong": [
+     "ert",
+     "erum",
+     "eru"
+    ]
+   }
+  }
+ ]
+}

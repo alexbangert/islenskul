@@ -1,0 +1,104 @@
+{
+ "id": "verb-heita",
+ "title": "Das Verb að heita (heißen)",
+ "summary": "Mit „heita“ nennst du Namen. Es zeigt zugleich typische Verbendungen.",
+ "sections": [
+  {
+   "heading": "Konjugation im Präsens",
+   "paragraphs": [
+    "Die Endungen -i, -ir, -ir, -um, -ið, -a findest du bei vielen Verben wieder, zum Beispiel später bei „læra“ (lernen).",
+    "Der Name steht im Nominativ, also in der Grundform."
+   ],
+   "table": {
+    "title": "að heita im Präsens",
+    "columns": [
+     "Person",
+     "Pronomen",
+     "Verb"
+    ],
+    "rows": [
+     {
+      "label": "1. Singular",
+      "cells": [
+       "=ég",
+       "heita|verb|GM-FH-NT-1P-ET"
+      ]
+     },
+     {
+      "label": "2. Singular",
+      "cells": [
+       "=þú",
+       "heita|verb|GM-FH-NT-2P-ET"
+      ]
+     },
+     {
+      "label": "3. Singular",
+      "cells": [
+       "=hann / hún / það",
+       "heita|verb|GM-FH-NT-3P-ET"
+      ]
+     },
+     {
+      "label": "1. Plural",
+      "cells": [
+       "=við",
+       "heita|verb|GM-FH-NT-1P-FT"
+      ]
+     },
+     {
+      "label": "2. Plural",
+      "cells": [
+       "=þið",
+       "heita|verb|GM-FH-NT-2P-FT"
+      ]
+     },
+     {
+      "label": "3. Plural",
+      "cells": [
+       "=þeir / þær / þau",
+       "heita|verb|GM-FH-NT-3P-FT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Ég heiti Guðrún.",
+     "de": "Ich heiße Guðrún."
+    },
+    {
+     "is": "Hvað heita þeir?",
+     "de": "Wie heißen sie?"
+    }
+   ]
+  },
+  {
+   "heading": "Nach dem Namen fragen",
+   "paragraphs": [
+    "Isländisch fragt „Was heißt du?“, nicht „Wie heißt du?“."
+   ],
+   "examples": [
+    {
+     "is": "Hvað heitir þú?",
+     "de": "Wie heißt du?"
+    },
+    {
+     "is": "Hvað heitir hann?",
+     "de": "Wie heißt er?"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Hvernig heitir þú?",
+   "right": "Hvað heitir þú?",
+   "why": "Das Fragewort ist „hvað“ (was)."
+  },
+  {
+   "wrong": "Ég heitir Jón.",
+   "right": "Ég heiti Jón.",
+   "why": "Nur du, er, sie und es bekommen -r."
+  }
+ ]
+}

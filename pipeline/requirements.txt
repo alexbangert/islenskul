@@ -1,0 +1,3 @@
+islenska
+reynir-correct
+piper-tts

@@ -1,0 +1,144 @@
+{
+ "id": "pronunciation",
+ "title": "Aussprache und Buchstaben",
+ "summary": "Isländisch wird ziemlich regelmäßig ausgesprochen. Diese Buchstaben brauchst du zuerst.",
+ "sections": [
+  {
+   "heading": "Neue Buchstaben",
+   "paragraphs": [
+    "Das isländische Alphabet hat einige Buchstaben, die es im Deutschen nicht gibt. Þ und ð klingen beide wie das englische „th“: þ stimmlos am Wortanfang, ð stimmhaft im Wortinneren und am Ende.",
+    "Die Akzente sind keine Betonungszeichen. „A“ und „á“ sind zwei verschiedene Buchstaben mit verschiedenen Lauten."
+   ],
+   "table": {
+    "title": "Buchstabe und Laut",
+    "columns": [
+     "Buchstabe",
+     "klingt ungefähr wie",
+     "Beispiel"
+    ],
+    "rows": [
+     {
+      "label": "þ",
+      "cells": [
+       "=th in englisch „thing“",
+       "=þú"
+      ]
+     },
+     {
+      "label": "ð",
+      "cells": [
+       "=th in englisch „this“",
+       "=góðan"
+      ]
+     },
+     {
+      "label": "æ",
+      "cells": [
+       "=ai in „Mai“",
+       "=læknir"
+      ]
+     },
+     {
+      "label": "ö",
+      "cells": [
+       "=ö in „öffnen“",
+       "=svöng"
+      ]
+     },
+     {
+      "label": "á",
+      "cells": [
+       "=au in „Haus“",
+       "=já"
+      ]
+     },
+     {
+      "label": "é",
+      "cells": [
+       "=jä in „jährlich“, kurz",
+       "=ég"
+      ]
+     },
+     {
+      "label": "í, ý",
+      "cells": [
+       "=ie in „Liebe“",
+       "=því"
+      ]
+     },
+     {
+      "label": "ó",
+      "cells": [
+       "=ou in englisch „go“",
+       "=góða"
+      ]
+     },
+     {
+      "label": "ú",
+      "cells": [
+       "=u in „gut“",
+       "=þú"
+      ]
+     },
+     {
+      "label": "au",
+      "cells": [
+       "=öi, ähnlich „Feuilleton“",
+       "=rauður"
+      ]
+     },
+     {
+      "label": "ei, ey",
+      "cells": [
+       "=ej in englisch „day“",
+       "=nei, þreytt"
+      ]
+     }
+    ]
+   },
+   "examples": []
+  },
+  {
+   "heading": "Wichtige Lautverbindungen",
+   "paragraphs": [
+    "„Hv“ am Wortanfang wird wie „kv“ gesprochen: „hvað“ klingt wie „kvath“.",
+    "„Ll“ klingt oft wie „tl“: In „Páll“ hörst du ein t vor dem l. Ausnahmen sind Kurznamen und Lehnwörter wie „halló“.",
+    "Vor „tt“, „kk“ und „pp“ hört man einen kleinen Hauch: „nótt“ klingt wie „nouht“."
+   ],
+   "examples": [
+    {
+     "is": "Hvað segir þú gott?",
+     "de": "Wie geht’s?"
+    },
+    {
+     "is": "Páll er þreyttur.",
+     "de": "Páll ist müde."
+    }
+   ]
+  },
+  {
+   "heading": "Betonung",
+   "paragraphs": [
+    "Isländische Wörter werden immer auf der ersten Silbe betont, auch Lehnwörter. Höre dir die Sätze an und sprich sie laut nach."
+   ],
+   "examples": [
+    {
+     "is": "Velkomin!",
+     "de": "Willkommen! (zu einer Frau)"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Eg er her.",
+   "right": "Ég er hér.",
+   "why": "Der Akzent gehört zum Buchstaben. Ohne ihn ist es ein anderer Laut."
+  },
+  {
+   "wrong": "Thu ert",
+   "right": "Þú ert",
+   "why": "þ ist ein eigener Buchstabe. Die App bietet ihn unter dem Eingabefeld an."
+  }
+ ]
+}

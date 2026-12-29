@@ -1,0 +1,120 @@
+{
+ "id": "verb-vera",
+ "title": "Das Verb að vera (sein)",
+ "summary": "Das wichtigste Verb der Sprache. Es ist unregelmäßig, hat aber nur sechs Formen im Präsens.",
+ "sections": [
+  {
+   "heading": "Konjugation im Präsens",
+   "paragraphs": [
+    "Der Infinitiv heißt „að vera“; „að“ entspricht dem deutschen „zu“.",
+    "„Ég“ und „hann/hún/það“ teilen sich die Form „er“. Nur „þú“ hat im Singular eine eigene Form: „ert“."
+   ],
+   "table": {
+    "title": "að vera im Präsens",
+    "columns": [
+     "Person",
+     "Pronomen",
+     "Verb"
+    ],
+    "rows": [
+     {
+      "label": "1. Singular",
+      "cells": [
+       "=ég",
+       "vera|verb|GM-FH-NT-1P-ET"
+      ]
+     },
+     {
+      "label": "2. Singular",
+      "cells": [
+       "=þú",
+       "vera|verb|GM-FH-NT-2P-ET"
+      ]
+     },
+     {
+      "label": "3. Singular",
+      "cells": [
+       "=hann / hún / það",
+       "vera|verb|GM-FH-NT-3P-ET"
+      ]
+     },
+     {
+      "label": "1. Plural",
+      "cells": [
+       "=við",
+       "vera|verb|GM-FH-NT-1P-FT"
+      ]
+     },
+     {
+      "label": "2. Plural",
+      "cells": [
+       "=þið",
+       "vera|verb|GM-FH-NT-2P-FT"
+      ]
+     },
+     {
+      "label": "3. Plural",
+      "cells": [
+       "=þeir / þær / þau",
+       "vera|verb|GM-FH-NT-3P-FT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Ég er Anna.",
+     "de": "Ich bin Anna."
+    },
+    {
+     "is": "Við erum hér.",
+     "de": "Wir sind hier."
+    },
+    {
+     "is": "Eruð þið vinir?",
+     "de": "Seid ihr Freunde?"
+    }
+   ]
+  },
+  {
+   "heading": "Kurzformen",
+   "paragraphs": [
+    "In der Frage verschmilzt „ert þú“ zu „ertu“. Beides ist richtig; „ertu“ ist im Alltag häufiger."
+   ],
+   "examples": [
+    {
+     "is": "Ertu kennari?",
+     "de": "Bist du Lehrer?"
+    }
+   ]
+  },
+  {
+   "heading": "Wofür du es brauchst",
+   "paragraphs": [
+    "Mit „vera“ sagst du, wer oder was jemand ist, wo jemand ist und wie es jemandem geht. Berufe stehen ohne Artikel."
+   ],
+   "examples": [
+    {
+     "is": "Hún er læknir.",
+     "de": "Sie ist Ärztin."
+    },
+    {
+     "is": "Hann er heima.",
+     "de": "Er ist zu Hause."
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Ég ert Anna.",
+   "right": "Ég er Anna.",
+   "why": "„Ert“ gehört nur zu „þú“, auch wenn „er“ nach der dritten Person aussieht."
+  },
+  {
+   "wrong": "Við eru hér.",
+   "right": "Við erum hér.",
+   "why": "Die Wir-Form endet auf -um."
+  }
+ ]
+}

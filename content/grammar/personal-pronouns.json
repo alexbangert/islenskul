@@ -1,0 +1,93 @@
+{
+ "id": "personal-pronouns",
+ "title": "Personalpronomen",
+ "summary": "Ich, du, er, sie, es – und drei verschiedene Wörter für „sie“ im Plural.",
+ "sections": [
+  {
+   "heading": "Alle Formen im Nominativ",
+   "paragraphs": [
+    "Der Nominativ ist der Fall des Subjekts: Wer tut etwas?",
+    "Im Plural unterscheidet Isländisch nach Geschlecht. „Þeir“ steht für Männer, „þær“ für Frauen, „þau“ für gemischte Gruppen."
+   ],
+   "table": {
+    "title": "Personalpronomen",
+    "columns": [
+     "Person",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     {
+      "label": "1.",
+      "cells": [
+       "ég|pron|NFET",
+       "við|pron|NFFT"
+      ]
+     },
+     {
+      "label": "2.",
+      "cells": [
+       "þú|pron|NFET",
+       "þið|pron|NFFT"
+      ]
+     },
+     {
+      "label": "3. maskulin",
+      "cells": [
+       "hann|pron|NFET",
+       "þeir|pron|NFFT"
+      ]
+     },
+     {
+      "label": "3. feminin",
+      "cells": [
+       "hún|pron|NFET",
+       "þær|pron|NFFT"
+      ]
+     },
+     {
+      "label": "3. neutral",
+      "cells": [
+       "það|pron|NFET",
+       "þau|pron|NFFT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Hann er hér.",
+     "de": "Er ist hier."
+    },
+    {
+     "is": "Þau eru hér.",
+     "de": "Sie sind hier. (Anna und Jón)"
+    }
+   ]
+  },
+  {
+   "heading": "Du statt Sie",
+   "paragraphs": [
+    "„Þú“ passt praktisch immer, auch bei Fremden. „Ég“ schreibt man mitten im Satz klein."
+   ],
+   "examples": [
+    {
+     "is": "Ert þú Jón?",
+     "de": "Bist du Jón? / Sind Sie Jón?"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Er er hér.",
+   "right": "Hann er hér.",
+   "why": "„Er“ ist auf Isländisch das Verb „bin/ist“. Das Pronomen heißt „hann“."
+  },
+  {
+   "wrong": "Þeir eru hér. (Anna und Jón)",
+   "right": "Þau eru hér.",
+   "why": "Gemischte Gruppen bekommen die neutrale Form."
+  }
+ ]
+}

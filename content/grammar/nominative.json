@@ -1,0 +1,335 @@
+{
+ "id": "nominative",
+ "title": "Der Nominativ",
+ "summary": "Wer ist wer? Im Nominativ stehen das Subjekt und alles, was du mit „sein“ gleichsetzt.",
+ "sections": [
+  {
+   "heading": "Zweimal Nominativ",
+   "paragraphs": [
+    "Der Nominativ antwortet auf „Wer oder was?“. Er ist die Form, die im Wörterbuch steht.",
+    "Nach „vera“ (sein) steht auch das zweite Substantiv im Nominativ, genau wie im Deutschen: Wer ist sie? Eine Lehrerin.",
+    "Ein Wort für „ein“ oder „eine“ gibt es nicht. „Kona“ heißt „Frau“ und auch „eine Frau“."
+   ],
+   "examples": [
+    {
+     "is": "Páll er vinur.",
+     "de": "Páll ist ein Freund."
+    },
+    {
+     "is": "Þessi kona er læknir.",
+     "de": "Diese Frau ist Ärztin."
+    }
+   ]
+  },
+  {
+   "heading": "Einer oder mehrere",
+   "paragraphs": [
+    "Bei mehreren Personen stehen Verb und Substantiv im Plural.",
+    "Männliche Substantive enden im Plural oft auf -ar oder -ir, weibliche auf -a oft auf -ur. „Maður“ und „nemandi“ sind unregelmäßig."
+   ],
+   "table": {
+    "title": "Personen im Nominativ",
+    "columns": [
+     "Deutsch",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     {
+      "label": "Lehrer",
+      "cells": [
+       "kennari|noun-m|NFET",
+       "kennari|noun-m|NFFT"
+      ]
+     },
+     {
+      "label": "Arzt",
+      "cells": [
+       "læknir|noun-m|NFET",
+       "læknir|noun-m|NFFT"
+      ]
+     },
+     {
+      "label": "Freund",
+      "cells": [
+       "vinur|noun-m|NFET",
+       "vinur|noun-m|NFFT"
+      ]
+     },
+     {
+      "label": "Schüler",
+      "cells": [
+       "nemandi|noun-m|NFET",
+       "nemandi|noun-m|NFFT"
+      ]
+     },
+     {
+      "label": "Mann",
+      "cells": [
+       "maður|noun-m|NFET",
+       "maður|noun-m|NFFT"
+      ]
+     },
+     {
+      "label": "Freundin",
+      "cells": [
+       "vinkona|noun-f|NFET",
+       "vinkona|noun-f|NFFT"
+      ]
+     },
+     {
+      "label": "Frau",
+      "cells": [
+       "kona|noun-f|NFET",
+       "kona|noun-f|NFFT"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Þau eru nemendur.",
+     "de": "Sie sind Schüler. (gemischte Gruppe)"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Hún er ein kona.",
+   "right": "Hún er kona.",
+   "why": "Isländisch hat keinen unbestimmten Artikel."
+  },
+  {
+   "wrong": "Við erum læknir.",
+   "right": "Við erum læknar.",
+   "why": "Mehrere Personen brauchen den Plural."
+  }
+ ],
+ "build": [
+  {
+   "id": "a1-02-b01",
+   "type": "build",
+   "parts": [
+    "hún",
+    "vera",
+    "kennari"
+   ],
+   "de": "Sie ist Lehrerin.",
+   "accepted": [
+    "Hún er kennari."
+   ],
+   "explanation": "„Kennari“ gilt für Männer und Frauen und steht nach „vera“ im Nominativ.",
+   "gap": {
+    "word": "kennari",
+    "wrong": [
+     "kennara",
+     "kennarar"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b02",
+   "type": "build",
+   "parts": [
+    "Páll",
+    "vera",
+    "læknir"
+   ],
+   "de": "Páll ist Arzt.",
+   "accepted": [
+    "Páll er læknir."
+   ],
+   "explanation": "Subjekt und Beruf stehen beide im Nominativ, ohne Artikel.",
+   "gap": {
+    "word": "læknir",
+    "wrong": [
+     "lækni",
+     "læknar"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b03",
+   "type": "build",
+   "parts": [
+    "þú",
+    "vera",
+    "nemandi"
+   ],
+   "de": "Du bist Schüler.",
+   "accepted": [
+    "Þú ert nemandi."
+   ],
+   "explanation": "Zu „þú“ gehört „ert“. „Nemandi“ bleibt in der Grundform.",
+   "gap": {
+    "word": "ert",
+    "lemma": "vera",
+    "wrong": [
+     "er",
+     "eru",
+     "eruð"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b04",
+   "type": "build",
+   "parts": [
+    "þetta",
+    "vera",
+    "vinkona"
+   ],
+   "de": "Das ist eine Freundin.",
+   "accepted": [
+    "Þetta er vinkona."
+   ],
+   "explanation": "Für „eine“ gibt es kein eigenes Wort.",
+   "gap": {
+    "word": "vinkona",
+    "wrong": [
+     "vinkonu",
+     "vinkonur"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b05",
+   "type": "build",
+   "parts": [
+    "Anna",
+    "vera",
+    "líka",
+    "læknir"
+   ],
+   "de": "Anna ist auch Ärztin.",
+   "accepted": [
+    "Anna er líka læknir."
+   ],
+   "explanation": "„Líka“ steht direkt hinter dem Verb.",
+   "gap": {
+    "word": "er",
+    "lemma": "vera",
+    "wrong": [
+     "eru",
+     "ert",
+     "erum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b06",
+   "type": "build",
+   "parts": [
+    "við",
+    "vera",
+    "læknir"
+   ],
+   "de": "Wir sind Ärzte.",
+   "accepted": [
+    "Við erum læknar."
+   ],
+   "explanation": "Mehrere Personen: „erum“ und der Plural „læknar“.",
+   "gap": {
+    "word": "læknar",
+    "lemma": "læknir",
+    "wrong": [
+     "læknir",
+     "lækna",
+     "lækni"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b07",
+   "type": "build",
+   "parts": [
+    "þær",
+    "vera",
+    "vinkona"
+   ],
+   "de": "Sie sind Freundinnen.",
+   "accepted": [
+    "Þær eru vinkonur."
+   ],
+   "explanation": "Weibliche Substantive auf -a bilden den Plural oft auf -ur: vinkona, vinkonur.",
+   "gap": {
+    "word": "vinkonur",
+    "lemma": "vinkona",
+    "wrong": [
+     "vinkona",
+     "vinkonu",
+     "vinkonum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b08",
+   "type": "build",
+   "parts": [
+    "þeir",
+    "vera",
+    "kennari"
+   ],
+   "de": "Sie (zwei Männer) sind Lehrer.",
+   "accepted": [
+    "Þeir eru kennarar."
+   ],
+   "explanation": "Der Plural von „kennari“ ist „kennarar“.",
+   "gap": {
+    "word": "kennarar",
+    "lemma": "kennari",
+    "wrong": [
+     "kennari",
+     "kennara",
+     "kennurum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b09",
+   "type": "build",
+   "parts": [
+    "þessi",
+    "maður",
+    "vera",
+    "kennari"
+   ],
+   "de": "Dieser Mann ist Lehrer.",
+   "accepted": [
+    "Þessi maður er kennari."
+   ],
+   "explanation": "„Þessi maður“ ist das Subjekt, „kennari“ sagt, was er ist. Beides ist Nominativ.",
+   "gap": {
+    "word": "maður",
+    "wrong": [
+     "mann",
+     "menn",
+     "manni"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b10",
+   "type": "build",
+   "parts": [
+    "þessi",
+    "kona",
+    "vera",
+    "nemandi"
+   ],
+   "de": "Diese Frau ist Schülerin.",
+   "accepted": [
+    "Þessi kona er nemandi."
+   ],
+   "explanation": "„Þessi“ lautet im Nominativ Singular männlich und weiblich gleich. „Nemandi“ gilt für Männer und Frauen.",
+   "gap": {
+    "word": "kona",
+    "wrong": [
+     "konu",
+     "konur"
+    ]
+   }
+  }
+ ]
+}

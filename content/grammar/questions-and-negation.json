@@ -1,0 +1,287 @@
+{
+ "id": "questions-and-negation",
+ "title": "Fragen und Verneinung",
+ "summary": "Beides funktioniert fast wie im Deutschen.",
+ "sections": [
+  {
+   "heading": "Ja-Nein-Fragen",
+   "paragraphs": [
+    "Das Verb rückt an die erste Stelle, danach kommt das Subjekt."
+   ],
+   "examples": [
+    {
+     "is": "Er Anna læknir?",
+     "de": "Ist Anna Ärztin?"
+    },
+    {
+     "is": "Eruð þið hér?",
+     "de": "Seid ihr hier?"
+    }
+   ]
+  },
+  {
+   "heading": "Fragen mit Fragewort",
+   "paragraphs": [
+    "Das Fragewort steht vorn, dann das Verb, dann das Subjekt. Alle „hv-“ klingen wie „kv“."
+   ],
+   "table": {
+    "title": "Fragewörter",
+    "columns": [
+     "Isländisch",
+     "Deutsch"
+    ],
+    "rows": [
+     {
+      "label": "hver",
+      "cells": [
+       "=wer"
+      ]
+     },
+     {
+      "label": "hvað",
+      "cells": [
+       "=was"
+      ]
+     },
+     {
+      "label": "hvar",
+      "cells": [
+       "=wo"
+      ]
+     },
+     {
+      "label": "hvernig",
+      "cells": [
+       "=wie"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Hver er þetta?",
+     "de": "Wer ist das?"
+    },
+    {
+     "is": "Hvar er Jón?",
+     "de": "Wo ist Jón?"
+    }
+   ]
+  },
+  {
+   "heading": "Verneinung mit ekki",
+   "paragraphs": [
+    "„Ekki“ heißt „nicht“ und steht direkt hinter dem gebeugten Verb. Auch „kein“ drückst du damit aus. In Fragen steht „ekki“ hinter dem Subjekt."
+   ],
+   "examples": [
+    {
+     "is": "Ég er ekki kennari.",
+     "de": "Ich bin kein Lehrer."
+    },
+    {
+     "is": "Er hann ekki hér?",
+     "de": "Ist er nicht hier?"
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Ég ekki er kennari.",
+   "right": "Ég er ekki kennari.",
+   "why": "Erst das Verb, dann „ekki“."
+  },
+  {
+   "wrong": "Hver heitir þú?",
+   "right": "Hvað heitir þú?",
+   "why": "„Hver“ heißt „wer“."
+  }
+ ],
+ "build": [
+  {
+   "id": "a1-02-b11",
+   "type": "build",
+   "parts": [
+    "þú",
+    "vera",
+    "kennari"
+   ],
+   "de": "Bist du Lehrer?",
+   "accepted": [
+    "Ert þú kennari?"
+   ],
+   "explanation": "In der Frage steht das Verb vorn. „Ertu kennari?“ ist genauso richtig.",
+   "gap": {
+    "word": "Ert",
+    "lemma": "vera",
+    "wrong": [
+     "Er",
+     "Eruð",
+     "Eru"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b12",
+   "type": "build",
+   "parts": [
+    "Páll",
+    "vera",
+    "ekki",
+    "læknir"
+   ],
+   "de": "Páll ist kein Arzt.",
+   "accepted": [
+    "Páll er ekki læknir."
+   ],
+   "explanation": "„Kein“ ist hier einfach „ekki“, direkt hinter dem Verb.",
+   "gap": {
+    "word": "læknir",
+    "wrong": [
+     "lækni",
+     "læknar",
+     "lækna"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b13",
+   "type": "build",
+   "parts": [
+    "hvar",
+    "vera",
+    "Guðrún"
+   ],
+   "de": "Wo ist Guðrún?",
+   "accepted": [
+    "Hvar er Guðrún?"
+   ],
+   "explanation": "Fragewort, Verb, Subjekt: wie im Deutschen.",
+   "gap": {
+    "word": "Hvar",
+    "wrong": [
+     "Hver",
+     "Hvað",
+     "Hvernig"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b14",
+   "type": "build",
+   "parts": [
+    "þið",
+    "vera",
+    "nemandi"
+   ],
+   "de": "Seid ihr Schüler?",
+   "accepted": [
+    "Eruð þið nemendur?"
+   ],
+   "explanation": "Der Plural von „nemandi“ ist unregelmäßig: nemendur.",
+   "gap": {
+    "word": "nemendur",
+    "lemma": "nemandi",
+    "wrong": [
+     "nemandi",
+     "nemanda",
+     "nemendum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b15",
+   "type": "build",
+   "parts": [
+    "þeir",
+    "heita",
+    "hvað"
+   ],
+   "de": "Wie heißen sie (zwei Männer)?",
+   "accepted": [
+    "Hvað heita þeir?"
+   ],
+   "explanation": "Das Fragewort „hvað“ steht vorn, dann folgt das Verb.",
+   "gap": {
+    "word": "heita",
+    "lemma": "heita",
+    "wrong": [
+     "heitir",
+     "heitið",
+     "heitum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b16",
+   "type": "build",
+   "parts": [
+    "hún",
+    "heita",
+    "ekki",
+    "Anna"
+   ],
+   "de": "Sie heißt nicht Anna.",
+   "accepted": [
+    "Hún heitir ekki Anna."
+   ],
+   "explanation": "„Ekki“ steht hinter dem gebeugten Verb.",
+   "gap": {
+    "word": "heitir",
+    "lemma": "heita",
+    "wrong": [
+     "heiti",
+     "heita",
+     "heitið"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b17",
+   "type": "build",
+   "parts": [
+    "hann",
+    "vera",
+    "ekki",
+    "hér"
+   ],
+   "de": "Ist er nicht hier?",
+   "accepted": [
+    "Er hann ekki hér?",
+    "Er hann ekki hérna?"
+   ],
+   "explanation": "In der Frage steht „ekki“ hinter dem Subjekt.",
+   "gap": {
+    "word": "hann",
+    "wrong": [
+     "hana",
+     "hún",
+     "honum"
+    ]
+   }
+  },
+  {
+   "id": "a1-02-b18",
+   "type": "build",
+   "parts": [
+    "þessi",
+    "maður",
+    "vera",
+    "hver"
+   ],
+   "de": "Wer ist dieser Mann?",
+   "accepted": [
+    "Hver er þessi maður?"
+   ],
+   "explanation": "„Hver“ fragt nach dem Nominativ: Wer?",
+   "gap": {
+    "word": "Hver",
+    "wrong": [
+     "Hvar",
+     "Hvað",
+     "Hvernig"
+    ]
+   }
+  }
+ ]
+}

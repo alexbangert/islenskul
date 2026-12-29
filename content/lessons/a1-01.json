@@ -1,0 +1,468 @@
+{
+  "id": "a1-01",
+  "intro": {
+    "text": "Auf Isländisch duzen sich fast alle, und man spricht sich mit dem Vornamen an – auch die Lehrerin oder den Chef. Ein eigenes „Sie“ brauchst du im Alltag nicht. Hier sind die Wörter für die erste Begegnung.",
+    "phrases": [
+      {
+        "is": "Halló!",
+        "de": "Hallo!"
+      },
+      {
+        "is": "Hæ!",
+        "de": "Hi!",
+        "note": "Sehr üblich. Klingt wie „hai“."
+      },
+      {
+        "is": "Góðan daginn!",
+        "de": "Guten Tag!",
+        "note": "Wörtlich „den guten Tag“. Passt vom Morgen bis in den Nachmittag."
+      },
+      {
+        "is": "Gott kvöld!",
+        "de": "Guten Abend!"
+      },
+      {
+        "is": "Góða nótt!",
+        "de": "Gute Nacht!"
+      },
+      {
+        "is": "Bless!",
+        "de": "Tschüss!",
+        "note": "Oft doppelt: „Bless, bless!“"
+      },
+      {
+        "is": "Já, takk.",
+        "de": "Ja, danke."
+      },
+      {
+        "is": "Nei, takk.",
+        "de": "Nein, danke."
+      },
+      {
+        "is": "Anna og Jón eru hér.",
+        "de": "Anna und Jón sind hier.",
+        "note": "„Eru“ ist die Form für mehrere Personen. Mehr dazu in Lektion 2."
+      }
+    ]
+  },
+  "dialogue": {
+    "title": "Im Sprachkurs",
+    "setting": "Anna kommt zum ersten Mal in den Isländischkurs. Jón empfängt sie an der Tür.",
+    "speakers": {
+      "anna": {
+        "name": "Anna",
+        "voice": "salka"
+      },
+      "jon": {
+        "name": "Jón",
+        "voice": "steinn"
+      }
+    },
+    "lines": [
+      {
+        "speaker": "anna",
+        "is": "Góðan daginn!",
+        "de": "Guten Tag!"
+      },
+      {
+        "speaker": "jon",
+        "is": "Góðan daginn! Ert þú Anna?",
+        "de": "Guten Tag! Bist du Anna?"
+      },
+      {
+        "speaker": "anna",
+        "is": "Já, ég er Anna. En þú?",
+        "de": "Ja, ich bin Anna. Und du?"
+      },
+      {
+        "speaker": "jon",
+        "is": "Ég er Jón. Velkomin, Anna!",
+        "de": "Ich bin Jón. Willkommen, Anna!"
+      },
+      {
+        "speaker": "anna",
+        "is": "Takk!",
+        "de": "Danke!"
+      },
+      {
+        "speaker": "jon",
+        "is": "Hvað segir þú gott?",
+        "de": "Wie geht’s? (wörtlich: Was sagst du Gutes?)"
+      },
+      {
+        "speaker": "anna",
+        "is": "Allt gott, takk. En þú?",
+        "de": "Alles gut, danke. Und dir?"
+      },
+      {
+        "speaker": "jon",
+        "is": "Allt fínt, takk!",
+        "de": "Alles bestens, danke!"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Wer kommt neu in den Kurs?",
+        "options": [
+          "Anna",
+          "Jón",
+          "Beide"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Wie geht es Jón?",
+        "options": [
+          "Nicht so gut",
+          "Gut",
+          "Das sagt er nicht"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-01-e01",
+      "type": "dialogue-choice",
+      "line": {
+        "is": "Góðan daginn!",
+        "de": "Guten Tag!"
+      },
+      "options": [
+        "Góða nótt!",
+        "Góðan daginn!",
+        "Nei, takk."
+      ],
+      "answer": 1,
+      "explanation": "Einen Gruß erwiderst du einfach mit demselben Gruß. „Góða nótt“ sagt man nur vor dem Schlafengehen."
+    },
+    {
+      "id": "a1-01-e02",
+      "type": "translate",
+      "de": "Guten Tag!",
+      "accepted": [
+        "Góðan daginn!",
+        "Góðan dag!"
+      ],
+      "explanation": "„Góðan daginn“ ist eine feste Wendung im Akkusativ. Deshalb steht dort nicht die Grundform „góður dagur“.",
+      "gap": {
+        "word": "daginn",
+        "lemma": "dagur",
+        "wrong": [
+          "dagur",
+          "dagurinn",
+          "nótt"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e03",
+      "type": "cloze",
+      "text": "Ég ___ Anna.",
+      "de": "Ich bin Anna.",
+      "options": [
+        "er",
+        "ert"
+      ],
+      "answer": 0,
+      "explanation": "Zu „ég“ (ich) gehört „er“. „Ert“ steht nur bei „þú“ (du)."
+    },
+    {
+      "id": "a1-01-e04",
+      "type": "translate",
+      "de": "Ich bin Jón.",
+      "accepted": [
+        "Ég er Jón."
+      ],
+      "explanation": "ég er = ich bin. Das „é“ klingt wie „jä“: „jäg“ mit weichem, fast verschlucktem g.",
+      "gap": {
+        "word": "er",
+        "lemma": "vera",
+        "wrong": [
+          "ert",
+          "eru",
+          "erum"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-01-e05",
+      "type": "inflect",
+      "text": "___ þú Anna?",
+      "de": "Bist du Anna?",
+      "lemma": "vera",
+      "accepted": [
+        "Ert"
+      ],
+      "explanation": "þú ert = du bist. In der Frage rückt das Verb nach vorn: „Ert þú …?“ Gesprochen und oft auch geschrieben wird daraus „Ertu …?“",
+      "gap": {
+        "word": "Ert",
+        "lemma": "vera",
+        "wrong": [
+          "Er",
+          "Eru",
+          "Erum"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e06",
+      "type": "translate",
+      "de": "Bist du Jón?",
+      "accepted": [
+        "Ert þú Jón?"
+      ],
+      "explanation": "Ja-Nein-Fragen beginnen wie im Deutschen mit dem Verb: „Ert þú …?“ oder zusammengezogen „Ertu …?“",
+      "gap": {
+        "word": "þú",
+        "wrong": [
+          "hún",
+          "hann",
+          "ég"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e07",
+      "type": "listen",
+      "de": "Ich bin hier.",
+      "accepted": [
+        "Ég er hér."
+      ],
+      "explanation": "„Hér“ heißt „hier“. Auch hier klingt das „é“ wie „jä“.",
+      "gap": {
+        "word": "Ég",
+        "wrong": [
+          "Hún",
+          "Hann",
+          "Það"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e08",
+      "type": "order",
+      "de": "Wo ist Anna?",
+      "accepted": [
+        "Hvar er Anna?"
+      ],
+      "explanation": "Das Fragewort steht vorn, dann folgt das Verb – genau wie im Deutschen. „Hv“ klingt wie „kv“.",
+      "gap": {
+        "word": "Hvar",
+        "wrong": [
+          "Hvað",
+          "Hver",
+          "Hér"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e09",
+      "type": "translate",
+      "de": "Sie ist hier.",
+      "hint": "Gemeint ist Anna.",
+      "accepted": [
+        "Hún er hér.",
+        "Hún er hérna."
+      ],
+      "explanation": "hún = sie (eine Frau). Bei „hann“, „hún“ und „það“ heißt es immer „er“.",
+      "gap": {
+        "word": "Hún",
+        "wrong": [
+          "Hann",
+          "Ég",
+          "Þú"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-01-e10",
+      "type": "translate",
+      "de": "Ist er hier?",
+      "accepted": [
+        "Er hann hér?",
+        "Er hann hérna?"
+      ],
+      "explanation": "Vorsicht, falscher Freund: Das isländische „er“ heißt „bin/ist“. Das deutsche „er“ heißt „hann“.",
+      "gap": {
+        "word": "hann",
+        "wrong": [
+          "hún",
+          "það",
+          "ég"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e11",
+      "type": "dialogue-choice",
+      "line": {
+        "is": "Hvað segir þú gott?",
+        "de": "Wie geht’s?"
+      },
+      "options": [
+        "Allt gott, takk.",
+        "Já, ég er hér.",
+        "Góða nótt."
+      ],
+      "answer": 0,
+      "explanation": "„Hvað segir þú (gott)?“ ist die häufigste Art, nach dem Befinden zu fragen. Die übliche Antwort ist „Allt gott“ oder „Allt fínt“."
+    },
+    {
+      "id": "a1-01-e12",
+      "type": "translate",
+      "de": "Alles gut, danke. Und du?",
+      "accepted": [
+        "Allt gott, takk. En þú?",
+        "Allt fínt, takk. En þú?",
+        "Allt gott, takk fyrir. En þú?"
+      ],
+      "explanation": "Die Gegenfrage „und du?“ heißt „en þú?“, nicht „og þú?“. „En“ bedeutet sonst „aber“.",
+      "gap": {
+        "word": "gott",
+        "lemma": "góður",
+        "wrong": [
+          "góður",
+          "góð",
+          "góða"
+        ]
+      },
+      "typed": true
+    },
+    {
+      "id": "a1-01-e13",
+      "type": "listen",
+      "de": "Gute Nacht, Jón!",
+      "accepted": [
+        "Góða nótt, Jón!"
+      ],
+      "explanation": "„Nótt“ ist weiblich, deshalb „góða“ und nicht „góðan“. Das „tt“ klingt wie „cht“ in „acht“, nur weicher: „nouht“.",
+      "gap": {
+        "word": "nótt",
+        "wrong": [
+          "daginn",
+          "kvöld"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e14",
+      "type": "order",
+      "de": "Jón ist hier, aber wo ist Anna?",
+      "accepted": [
+        "Jón er hér en hvar er Anna?"
+      ],
+      "explanation": "„En“ heißt hier „aber“. Nach dem Fragewort „hvar“ folgt wieder direkt das Verb.",
+      "gap": {
+        "word": "hvar",
+        "wrong": [
+          "hver",
+          "hvað",
+          "hér"
+        ]
+      }
+    }
+  ],
+  "writing": {
+    "prompt": "Du triffst Jón an der Tür zum Kurs. Begrüße ihn, sag, wer du bist, und frag, wie es ihm geht.",
+    "hints": [
+      "Góðan daginn / Hæ",
+      "Ég er …",
+      "Hvað segir þú gott?"
+    ],
+    "sample": {
+      "is": "Góðan daginn! Ég er Anna. Hvað segir þú gott, Jón?",
+      "de": "Guten Tag! Ich bin Anna. Wie geht’s, Jón?"
+    },
+    "checklist": [
+      "Ich habe eine Begrüßung benutzt.",
+      "Nach „ég“ steht „er“, nicht „ert“.",
+      "Ich habe é, þ und ð richtig geschrieben."
+    ]
+  },
+  "speaking": {
+    "setting": "Du bist neu im Kurs. Jón begrüßt dich. Wähle eine passende Antwort und sprich sie laut nach.",
+    "partner": {
+      "name": "Jón",
+      "voice": "steinn"
+    },
+    "turns": [
+      {
+        "partner": {
+          "is": "Góðan daginn!",
+          "de": "Guten Tag!"
+        },
+        "task": "Grüße zurück.",
+        "options": [
+          {
+            "is": "Góðan daginn!",
+            "de": "Guten Tag!",
+            "ok": true,
+            "feedback": "Genau. Gruß und Antwort sind gleich."
+          },
+          {
+            "is": "Bless!",
+            "de": "Tschüss!",
+            "ok": false,
+            "feedback": "Damit verabschiedest du dich."
+          }
+        ]
+      },
+      {
+        "partner": {
+          "is": "Ert þú Anna?",
+          "de": "Bist du Anna?"
+        },
+        "task": "Bestätige es.",
+        "options": [
+          {
+            "is": "Já, hún er Anna.",
+            "de": "Ja, sie ist Anna.",
+            "ok": false,
+            "feedback": "„Hún“ heißt „sie“. Du sprichst aber von dir."
+          },
+          {
+            "is": "Já, ég er Anna.",
+            "de": "Ja, ich bin Anna.",
+            "ok": true,
+            "feedback": "Richtig: ég er = ich bin."
+          },
+          {
+            "is": "Já, ég ert Anna.",
+            "de": "(falsche Verbform)",
+            "ok": false,
+            "feedback": "„Ert“ gehört zu „þú“. Bei „ég“ heißt es „er“."
+          }
+        ]
+      },
+      {
+        "partner": {
+          "is": "Velkomin! Hvað segir þú gott?",
+          "de": "Willkommen! Wie geht’s?"
+        },
+        "task": "Sag, dass es dir gut geht, und frag zurück.",
+        "options": [
+          {
+            "is": "Allt gott, takk. En þú?",
+            "de": "Alles gut, danke. Und dir?",
+            "ok": true,
+            "feedback": "Sehr natürlich. Mit „En þú?“ gibst du die Frage zurück."
+          },
+          {
+            "is": "Nei, takk.",
+            "de": "Nein, danke.",
+            "ok": false,
+            "feedback": "Das passt, wenn dir jemand etwas anbietet."
+          }
+        ]
+      }
+    ],
+    "closing": {
+      "is": "Allt fínt, takk!",
+      "de": "Alles bestens, danke!"
+    }
+  }
+}
