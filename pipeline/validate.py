@@ -467,8 +467,6 @@ def main():
                 gap_errors, gap_notes = check_gap(e, vocab, phrases)
                 errors += [f"{e['id']}: {x}" for x in gap_errors]
                 unproven += [(e["id"], e["de"], s) for s in gap_notes]
-        if sum(bool(e.get("typed")) for e in lesson["exercises"]) not in (2, 3):
-            errors.append(f"{entry['id']}: needs 2 or 3 typed exercises")
         used = set()
         for where, text, strict in lesson_texts(lesson):
             count += 1

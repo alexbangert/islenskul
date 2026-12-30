@@ -59,10 +59,8 @@ describe("format choice", () => {
     expect(isEasy(byType("translate"), "gap")).toBe(false)
     expect(isEasy(byType("dialogue-choice"), "choose")).toBe(false)
   })
-  it.each(lessons.map((l) => [l[0].id.slice(0, 5), l] as const))("lesson %s: choices first, 2-3 typed last", (_, exercises) => {
-    const formats = exercises.map((e) => lessonFormat(e, false))
-    const typed = formats.filter((f) => f === "type" || f === "gap").length
-    expect([2, 3]).toContain(typed)
+  it.each(lessons.map((l) => [l[0].id.slice(0, 5), l] as const))("lesson %s: nothing is typed unless wanted", (_, exercises) => {
+    for (const e of exercises) expect(["choose", "order"], e.id).toContain(lessonFormat(e, false))
     expect(exercises.filter((e) => lessonFormat(e, true) === "choose").length).toBeLessThan(5)
   })
 })

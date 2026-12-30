@@ -66,12 +66,7 @@ const gapSchema = z.object({
   wrong: z.array(z.string().min(1)).min(2).max(3),
 })
 
-const gapped = {
-  ...exerciseBase,
-  gap: gapSchema,
-  /** Typed already in the lesson; everything else is chosen there. */
-  typed: z.boolean().optional(),
-}
+const gapped = { ...exerciseBase, gap: gapSchema }
 
 const choice = {
   options: z.array(z.string().min(1)).min(2).max(4),

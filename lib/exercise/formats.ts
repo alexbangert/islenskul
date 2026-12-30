@@ -78,11 +78,11 @@ const EASY: ReadonlySet<Format> = new Set<Format>(["choose", "card"])
 export const isEasy = (item: Item, format: Format) =>
   EASY.has(format) && formatsOf(item).some((f) => !EASY.has(f))
 
-/** In lessons most is chosen; only marked sentences are typed. */
+/** Lessons never ask for typing, unless the learner wants more of it. */
 export function lessonFormat(e: Exercise, moreTyping: boolean): Format {
   if (e.type === "order") return "order"
   if (e.type === "cloze" || e.type === "dialogue-choice") return "choose"
-  if (!moreTyping && !e.typed) return "choose"
+  if (!moreTyping) return "choose"
   return e.type === "inflect" ? "gap" : "type"
 }
 

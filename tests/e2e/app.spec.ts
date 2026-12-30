@@ -280,7 +280,7 @@ test("the own form: asked in lesson 3, by keyboard, kept in the settings", async
   await reach()
   await expect(female).toHaveAttribute("aria-pressed", "true")
   await next(page)
-  // The last sentence is typed; the solution comes in the chosen form.
+  // After a mistake the solution comes in the chosen form.
   for (const s of bite.steps.slice(at + 1, -1)) await playStep(page, lessons[2], bite, s)
   await solve(page, { wrong: true })
   await expect(page.getByRole("status").getByText("Ég er þreytt.")).toBeVisible()
@@ -330,6 +330,10 @@ test("a bite by keyboard alone", async ({ page }) => {
 })
 
 test("diagnosis and override", async ({ page }) => {
+  // Only typed answers can be disputed, and lessons ask for them on request only.
+  await page.goto("/settings")
+  await page.getByRole("checkbox", { name: "Mehr tippen" }).click()
+  await expect(page.getByRole("checkbox", { name: "Mehr tippen" })).toBeChecked()
   const bite = biteOf(lessons[0], "you-and-me")
   await page.goto("/lessons/a1-01#you-and-me")
   for (const s of bite.steps) {

@@ -26,7 +26,6 @@ npm run typecheck && npm run lint
 | `content/lessons/`, `content/grammar/` | Authored texts |
 | `build` in `content/grammar/*.json` | Sentence-building tasks; the id names the lesson whose vocabulary they need (`a1-03-b01`) |
 | `gap` in every exercise | One word of the solution plus wrong forms; choices and typed gaps are built from it |
-| `typed` in a lesson exercise | Typed in the lesson already (2–3 per lesson); the rest is chosen |
 | `bites` in a lesson | Small portions (at most 5 new words, 10 screens) that refer to the texts of the lesson. Words come first, each with an `example`; the validator rejects anything, wrong options included, that uses a word before it was introduced. Dialogue, speaking and writing wait for the last bite |
 | `self` and `table` steps | Ask how learners speak of themselves (required before any `{m\|f\|n}` answer); show a grammar table |
 | `lib/exercise/formats.ts` | Which format an item is asked in, weighted by its review box |
