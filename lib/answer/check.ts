@@ -39,6 +39,9 @@ function compareWord(actual: string, expected: string, forms: FormIndex): Issue 
   const base = { actual, expected }
   if (fold(actual) === fold(expected)) return { tag: "accent", ...base }
 
+  // One lemma in BÍN, but two words to a learner: who and what.
+  if (expected === "hver" && actual === "hvað" || expected === "hvað" && actual === "hver") return { tag: "wrong-word", ...base }
+
   const a = forms[actual] ?? []
   const e = forms[expected] ?? []
   let closest: { issue: Issue; distance: number } | null = null

@@ -32,21 +32,21 @@
       ]
      },
      {
-      "label": "3. maskulin",
+      "label": "3. männlich",
       "cells": [
        "hann|pron|NFET",
        "þeir|pron|NFFT"
       ]
      },
      {
-      "label": "3. feminin",
+      "label": "3. weiblich",
       "cells": [
        "hún|pron|NFET",
        "þær|pron|NFFT"
       ]
      },
      {
-      "label": "3. neutral",
+      "label": "3. sächlich",
       "cells": [
        "það|pron|NFET",
        "þau|pron|NFFT"
@@ -87,7 +87,7 @@
   {
    "wrong": "Þeir eru hér. (Anna und Jón)",
    "right": "Þau eru hér.",
-   "why": "Gemischte Gruppen bekommen die neutrale Form."
+   "why": "Gemischte Gruppen bekommen die sächliche Form."
   }
  ]
 }

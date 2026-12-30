@@ -5,7 +5,8 @@
   "pos": "intj",
   "de": "hallo",
   "lesson": "a1-01",
-  "binId": 495395
+  "binId": 495395,
+  "bite": "hello"
  },
  {
   "id": "hæ.intj",
@@ -13,7 +14,8 @@
   "pos": "intj",
   "de": "hi",
   "lesson": "a1-01",
-  "binId": 495403
+  "binId": 495403,
+  "bite": "hello"
  },
  {
   "id": "bless.intj",
@@ -21,7 +23,8 @@
   "pos": "intj",
   "de": "tschüss",
   "lesson": "a1-01",
-  "binId": 495390
+  "binId": 495390,
+  "bite": "hello"
  },
  {
   "id": "já.intj",
@@ -29,7 +32,8 @@
   "pos": "intj",
   "de": "ja",
   "lesson": "a1-01",
-  "binId": 495405
+  "binId": 495405,
+  "bite": "you-and-me"
  },
  {
   "id": "nei.intj",
@@ -37,7 +41,8 @@
   "pos": "intj",
   "de": "nein",
   "lesson": "a1-01",
-  "binId": 495408
+  "binId": 495408,
+  "bite": "you-and-me"
  },
  {
   "id": "takk.intj",
@@ -45,7 +50,8 @@
   "pos": "intj",
   "de": "danke",
   "lesson": "a1-01",
-  "binId": 495413
+  "binId": 495413,
+  "bite": "hello"
  },
  {
   "id": "góður.adj",
@@ -53,7 +59,8 @@
   "pos": "adj",
   "de": "gut",
   "lesson": "a1-01",
-  "binId": 412191
+  "binId": 412191,
+  "bite": "how-are-you"
  },
  {
   "id": "dagur.noun-m",
@@ -61,7 +68,8 @@
   "pos": "noun-m",
   "de": "Tag",
   "lesson": "a1-01",
-  "binId": 5752
+  "binId": 5752,
+  "bite": "evening"
  },
  {
   "id": "kvöld.noun-n",
@@ -69,7 +77,8 @@
   "pos": "noun-n",
   "de": "Abend",
   "lesson": "a1-01",
-  "binId": 2191
+  "binId": 2191,
+  "bite": "evening"
  },
  {
   "id": "nótt.noun-f",
@@ -77,7 +86,8 @@
   "pos": "noun-f",
   "de": "Nacht",
   "lesson": "a1-01",
-  "binId": 479304
+  "binId": 479304,
+  "bite": "evening"
  },
  {
   "id": "góðan daginn.phrase",
@@ -85,7 +95,8 @@
   "pos": "phrase",
   "de": "guten Tag",
   "lesson": "a1-01",
-  "binId": null
+  "binId": null,
+  "bite": "hello"
  },
  {
   "id": "góða nótt.phrase",
@@ -93,7 +104,8 @@
   "pos": "phrase",
   "de": "gute Nacht",
   "lesson": "a1-01",
-  "binId": null
+  "binId": null,
+  "bite": "evening"
  },
  {
   "id": "ég.pron",
@@ -101,7 +113,8 @@
   "pos": "pron",
   "de": "ich",
   "lesson": "a1-01",
-  "binId": 403780
+  "binId": 403780,
+  "bite": "you-and-me"
  },
  {
   "id": "þú.pron",
@@ -109,7 +122,8 @@
   "pos": "pron",
   "de": "du",
   "lesson": "a1-01",
-  "binId": 403782
+  "binId": 403782,
+  "bite": "you-and-me"
  },
  {
   "id": "hann.pron",
@@ -117,7 +131,8 @@
   "pos": "pron",
   "de": "er",
   "lesson": "a1-01",
-  "binId": 403784
+  "binId": 403784,
+  "bite": "where"
  },
  {
   "id": "hún.pron",
@@ -125,7 +140,8 @@
   "pos": "pron",
   "de": "sie (Singular)",
   "lesson": "a1-01",
-  "binId": 403785
+  "binId": 403785,
+  "bite": "where"
  },
  {
   "id": "það.pron",
@@ -133,7 +149,8 @@
   "pos": "pron",
   "de": "es, das",
   "lesson": "a1-01",
-  "binId": 403786
+  "binId": 403786,
+  "bite": "anna-and-jon"
  },
  {
   "id": "vera.verb",
@@ -141,7 +158,8 @@
   "pos": "verb",
   "de": "sein",
   "lesson": "a1-01",
-  "binId": 469289
+  "binId": 469289,
+  "bite": "you-and-me"
  },
  {
   "id": "hér.adv",
@@ -149,7 +167,8 @@
   "pos": "adv",
   "de": "hier",
   "lesson": "a1-01",
-  "binId": 495602
+  "binId": 495602,
+  "bite": "where"
  },
  {
   "id": "hvar.adv",
@@ -157,7 +176,8 @@
   "pos": "adv",
   "de": "wo",
   "lesson": "a1-01",
-  "binId": 495618
+  "binId": 495618,
+  "bite": "where"
  },
  {
   "id": "hvað.pron",
@@ -165,7 +185,8 @@
   "pos": "pron",
   "de": "was",
   "lesson": "a1-01",
-  "binId": 478801
+  "binId": 478801,
+  "bite": "how-are-you"
  },
  {
   "id": "segja.verb",
@@ -173,7 +194,8 @@
   "pos": "verb",
   "de": "sagen",
   "lesson": "a1-01",
-  "binId": 436219
+  "binId": 436219,
+  "bite": "how-are-you"
  },
  {
   "id": "allur.pron",
@@ -181,7 +203,8 @@
   "pos": "pron",
   "de": "all, ganz",
   "lesson": "a1-01",
-  "binId": 478757
+  "binId": 478757,
+  "bite": "how-are-you"
  },
  {
   "id": "fínn.adj",
@@ -189,7 +212,8 @@
   "pos": "adj",
   "de": "fein, gut",
   "lesson": "a1-01",
-  "binId": 165610
+  "binId": 165610,
+  "bite": "how-are-you"
  },
  {
   "id": "velkominn.adj",
@@ -197,7 +221,8 @@
   "pos": "adj",
   "de": "willkommen",
   "lesson": "a1-01",
-  "binId": 172708
+  "binId": 172708,
+  "bite": "anna-and-jon"
  },
  {
   "id": "og.conj",
@@ -205,7 +230,8 @@
   "pos": "conj",
   "de": "und",
   "lesson": "a1-01",
-  "binId": 495371
+  "binId": 495371,
+  "bite": "anna-and-jon"
  },
  {
   "id": "en.conj",
@@ -213,7 +239,8 @@
   "pos": "conj",
   "de": "aber, und (Gegenfrage)",
   "lesson": "a1-01",
-  "binId": 495359
+  "binId": 495359,
+  "bite": "where"
  },
  {
   "id": "Anna.name-f",
@@ -237,7 +264,8 @@
   "pos": "verb",
   "de": "heißen",
   "lesson": "a1-02",
-  "binId": 434170
+  "binId": 434170,
+  "bite": "names"
  },
  {
   "id": "hver.pron",
@@ -245,7 +273,8 @@
   "pos": "pron",
   "de": "wer",
   "lesson": "a1-02",
-  "binId": 478801
+  "binId": 478801,
+  "bite": "who"
  },
  {
   "id": "við.pron",
@@ -253,7 +282,8 @@
   "pos": "pron",
   "de": "wir",
   "lesson": "a1-02",
-  "binId": 403780
+  "binId": 403780,
+  "bite": "we"
  },
  {
   "id": "þið.pron",
@@ -261,7 +291,8 @@
   "pos": "pron",
   "de": "ihr",
   "lesson": "a1-02",
-  "binId": 403782
+  "binId": 403782,
+  "bite": "we"
  },
  {
   "id": "þeir.pron",
@@ -269,7 +300,8 @@
   "pos": "pron",
   "de": "sie (Männer)",
   "lesson": "a1-02",
-  "binId": 403784
+  "binId": 403784,
+  "bite": "they"
  },
  {
   "id": "þær.pron",
@@ -277,7 +309,8 @@
   "pos": "pron",
   "de": "sie (Frauen)",
   "lesson": "a1-02",
-  "binId": 403785
+  "binId": 403785,
+  "bite": "they"
  },
  {
   "id": "þau.pron",
@@ -285,7 +318,8 @@
   "pos": "pron",
   "de": "sie (gemischt)",
   "lesson": "a1-02",
-  "binId": 403786
+  "binId": 403786,
+  "bite": "they"
  },
  {
   "id": "þessi.pron",
@@ -293,7 +327,8 @@
   "pos": "pron",
   "de": "dieser, das hier",
   "lesson": "a1-02",
-  "binId": 478813
+  "binId": 478813,
+  "bite": "who"
  },
  {
   "id": "nemandi.noun-m",
@@ -301,7 +336,8 @@
   "pos": "noun-m",
   "de": "Schüler, Student",
   "lesson": "a1-02",
-  "binId": 9954
+  "binId": 9954,
+  "bite": "jobs"
  },
  {
   "id": "kennari.noun-m",
@@ -309,7 +345,8 @@
   "pos": "noun-m",
   "de": "Lehrer",
   "lesson": "a1-02",
-  "binId": 8054
+  "binId": 8054,
+  "bite": "jobs"
  },
  {
   "id": "læknir.noun-m",
@@ -317,7 +354,8 @@
   "pos": "noun-m",
   "de": "Arzt",
   "lesson": "a1-02",
-  "binId": 4470
+  "binId": 4470,
+  "bite": "jobs"
  },
  {
   "id": "maður.noun-m",
@@ -325,7 +363,8 @@
   "pos": "noun-m",
   "de": "Mann, Mensch",
   "lesson": "a1-02",
-  "binId": 5763
+  "binId": 5763,
+  "bite": "who"
  },
  {
   "id": "kona.noun-f",
@@ -333,7 +372,8 @@
   "pos": "noun-f",
   "de": "Frau",
   "lesson": "a1-02",
-  "binId": 393384
+  "binId": 393384,
+  "bite": "who"
  },
  {
   "id": "vinur.noun-m",
@@ -341,7 +381,8 @@
   "pos": "noun-m",
   "de": "Freund",
   "lesson": "a1-02",
-  "binId": 5664
+  "binId": 5664,
+  "bite": "we"
  },
  {
   "id": "vinkona.noun-f",
@@ -349,7 +390,8 @@
   "pos": "noun-f",
   "de": "Freundin",
   "lesson": "a1-02",
-  "binId": 140493
+  "binId": 140493,
+  "bite": "we"
  },
  {
   "id": "líka.adv",
@@ -357,7 +399,8 @@
   "pos": "adv",
   "de": "auch",
   "lesson": "a1-02",
-  "binId": 495670
+  "binId": 495670,
+  "bite": "jobs"
  },
  {
   "id": "ekki.adv",
@@ -365,7 +408,8 @@
   "pos": "adv",
   "de": "nicht",
   "lesson": "a1-02",
-  "binId": 496738
+  "binId": 496738,
+  "bite": "jobs"
  },
  {
   "id": "gaman að kynnast þér.phrase",
@@ -373,7 +417,8 @@
   "pos": "phrase",
   "de": "schön, dich kennenzulernen",
   "lesson": "a1-02",
-  "binId": null
+  "binId": null,
+  "bite": "names"
  },
  {
   "id": "sömuleiðis.adv",
@@ -381,7 +426,8 @@
   "pos": "adv",
   "de": "gleichfalls",
   "lesson": "a1-02",
-  "binId": 496274
+  "binId": 496274,
+  "bite": "names"
  },
  {
   "id": "Guðrún.name-f",
@@ -405,7 +451,8 @@
   "pos": "adv",
   "de": "wie",
   "lesson": "a1-03",
-  "binId": 495622
+  "binId": 495622,
+  "bite": "tired"
  },
  {
   "id": "hafa.verb",
@@ -413,7 +460,8 @@
   "pos": "verb",
   "de": "haben",
   "lesson": "a1-03",
-  "binId": 478745
+  "binId": 478745,
+  "bite": "tired"
  },
  {
   "id": "þreyttur.adj",
@@ -421,7 +469,9 @@
   "pos": "adj",
   "de": "müde",
   "lesson": "a1-03",
-  "binId": 166100
+  "binId": 166100,
+  "bite": "tired",
+  "feminine": "þreytt"
  },
  {
   "id": "svangur.adj",
@@ -429,7 +479,9 @@
   "pos": "adj",
   "de": "hungrig",
   "lesson": "a1-03",
-  "binId": 168350
+  "binId": 168350,
+  "bite": "hungry",
+  "feminine": "svöng"
  },
  {
   "id": "þyrstur.adj",
@@ -437,7 +489,9 @@
   "pos": "adj",
   "de": "durstig",
   "lesson": "a1-03",
-  "binId": 166168
+  "binId": 166168,
+  "bite": "hungry",
+  "feminine": "þyrst"
  },
  {
   "id": "glaður.adj",
@@ -445,7 +499,9 @@
   "pos": "adj",
   "de": "froh",
   "lesson": "a1-03",
-  "binId": 388461
+  "binId": 388461,
+  "bite": "groups",
+  "feminine": "glöð"
  },
  {
   "id": "leiður.adj",
@@ -453,7 +509,9 @@
   "pos": "adj",
   "de": "traurig",
   "lesson": "a1-03",
-  "binId": 388841
+  "binId": 388841,
+  "bite": "always",
+  "feminine": "leið"
  },
  {
   "id": "veikur.adj",
@@ -461,7 +519,9 @@
   "pos": "adj",
   "de": "krank",
   "lesson": "a1-03",
-  "binId": 409139
+  "binId": 409139,
+  "bite": "home",
+  "feminine": "veik"
  },
  {
   "id": "hress.adj",
@@ -469,7 +529,8 @@
   "pos": "adj",
   "de": "munter, fit",
   "lesson": "a1-03",
-  "binId": 412150
+  "binId": 412150,
+  "bite": "hungry"
  },
  {
   "id": "upptekinn.adj",
@@ -477,7 +538,9 @@
   "pos": "adj",
   "de": "beschäftigt",
   "lesson": "a1-03",
-  "binId": 172531
+  "binId": 172531,
+  "bite": "always",
+  "feminine": "upptekin"
  },
  {
   "id": "tilbúinn.adj",
@@ -485,7 +548,9 @@
   "pos": "adj",
   "de": "bereit, fertig",
   "lesson": "a1-03",
-  "binId": 173133
+  "binId": 173133,
+  "bite": "home",
+  "feminine": "tilbúin"
  },
  {
   "id": "gamall.adj",
@@ -493,7 +558,9 @@
   "pos": "adj",
   "de": "alt",
   "lesson": "a1-03",
-  "binId": 413522
+  "binId": 413522,
+  "bite": "groups",
+  "feminine": "gömul"
  },
  {
   "id": "ungur.adj",
@@ -501,7 +568,9 @@
   "pos": "adj",
   "de": "jung",
   "lesson": "a1-03",
-  "binId": 406909
+  "binId": 406909,
+  "bite": "groups",
+  "feminine": "ung"
  },
  {
   "id": "mjög.adv",
@@ -509,7 +578,8 @@
   "pos": "adv",
   "de": "sehr",
   "lesson": "a1-03",
-  "binId": 416508
+  "binId": 416508,
+  "bite": "hungry"
  },
  {
   "id": "svolítið.adv",
@@ -517,7 +587,8 @@
   "pos": "adv",
   "de": "ein bisschen",
   "lesson": "a1-03",
-  "binId": 497940
+  "binId": 497940,
+  "bite": "tired"
  },
  {
   "id": "núna.adv",
@@ -525,7 +596,8 @@
   "pos": "adv",
   "de": "jetzt",
   "lesson": "a1-03",
-  "binId": 495708
+  "binId": 495708,
+  "bite": "home"
  },
  {
   "id": "alltaf.adv",
@@ -533,7 +605,8 @@
   "pos": "adv",
   "de": "immer",
   "lesson": "a1-03",
-  "binId": 495463
+  "binId": 495463,
+  "bite": "always"
  },
  {
   "id": "aldrei.adv",
@@ -541,7 +614,8 @@
   "pos": "adv",
   "de": "nie",
   "lesson": "a1-03",
-  "binId": 495462
+  "binId": 495462,
+  "bite": "always"
  },
  {
   "id": "heima.adv",
@@ -549,7 +623,8 @@
   "pos": "adv",
   "de": "zu Hause",
   "lesson": "a1-03",
-  "binId": 495594
+  "binId": 495594,
+  "bite": "home"
  },
  {
   "id": "saman.adv",
@@ -557,7 +632,8 @@
   "pos": "adv",
   "de": "zusammen",
   "lesson": "a1-03",
-  "binId": 495734
+  "binId": 495734,
+  "bite": "groups"
  },
  {
   "id": "í dag.phrase",
@@ -565,7 +641,8 @@
   "pos": "phrase",
   "de": "heute",
   "lesson": "a1-03",
-  "binId": null
+  "binId": null,
+  "bite": "tired"
  },
  {
   "id": "því miður.phrase",
@@ -573,7 +650,8 @@
   "pos": "phrase",
   "de": "leider",
   "lesson": "a1-03",
-  "binId": null
+  "binId": null,
+  "bite": "home"
  },
  {
   "id": "allt í lagi.phrase",
@@ -581,7 +659,8 @@
   "pos": "phrase",
   "de": "in Ordnung",
   "lesson": "a1-03",
-  "binId": null
+  "binId": null,
+  "bite": "hungry"
  },
  {
   "id": "láttu þér batna.phrase",
@@ -589,7 +668,8 @@
   "pos": "phrase",
   "de": "gute Besserung",
   "lesson": "a1-03",
-  "binId": null
+  "binId": null,
+  "bite": "groups"
  },
  {
   "id": "koma.verb",
@@ -725,7 +805,8 @@
   "pos": "adj",
   "de": "isländisch",
   "lesson": "a1-04",
-  "binId": 408874
+  "binId": 408874,
+  "feminine": "íslensk"
  },
  {
   "id": "þýskur.adj",
@@ -733,7 +814,8 @@
   "pos": "adj",
   "de": "deutsch",
   "lesson": "a1-04",
-  "binId": 408914
+  "binId": 408914,
+  "feminine": "þýsk"
  },
  {
   "id": "austurrískur.adj",
@@ -741,7 +823,8 @@
   "pos": "adj",
   "de": "österreichisch",
   "lesson": "a1-04",
-  "binId": 181129
+  "binId": 181129,
+  "feminine": "austurrísk"
  },
  {
   "id": "svissneskur.adj",
@@ -749,7 +832,8 @@
   "pos": "adj",
   "de": "schweizerisch",
   "lesson": "a1-04",
-  "binId": 392930
+  "binId": 392930,
+  "feminine": "svissnesk"
  },
  {
   "id": "útlendingur.noun-m",
@@ -773,7 +857,8 @@
   "pos": "adj",
   "de": "neu",
   "lesson": "a1-04",
-  "binId": 408191
+  "binId": 408191,
+  "feminine": "ný"
  },
  {
   "id": "tala.verb",
@@ -909,7 +994,8 @@
   "pos": "adj",
   "de": "schwierig",
   "lesson": "a1-05",
-  "binId": 388281
+  "binId": 388281,
+  "feminine": "erfið"
  },
  {
   "id": "auðveldur.adj",
@@ -917,7 +1003,8 @@
   "pos": "adj",
   "de": "leicht",
   "lesson": "a1-05",
-  "binId": 179753
+  "binId": 179753,
+  "feminine": "auðveld"
  },
  {
   "id": "skemmtilegur.adj",
@@ -925,7 +1012,8 @@
   "pos": "adj",
   "de": "unterhaltsam, schön",
   "lesson": "a1-05",
-  "binId": 391792
+  "binId": 391792,
+  "feminine": "skemmtileg"
  },
  {
   "id": "afsakið.phrase",
@@ -1117,7 +1205,8 @@
   "pos": "adj",
   "de": "klein",
   "lesson": "a1-06",
-  "binId": 165051
+  "binId": 165051,
+  "feminine": "lítil"
  },
  {
   "id": "þá.adv",
@@ -1293,7 +1382,8 @@
   "pos": "adj",
   "de": "verheiratet",
   "lesson": "a1-07",
-  "binId": 466539
+  "binId": 466539,
+  "feminine": "gift"
  },
  {
   "id": "hlutur.noun-m",
@@ -1501,7 +1591,8 @@
   "pos": "adj",
   "de": "rot",
   "lesson": "a1-09",
-  "binId": 389173
+  "binId": 389173,
+  "feminine": "rauð"
  },
  {
   "id": "blár.adj",
@@ -1509,7 +1600,8 @@
   "pos": "adj",
   "de": "blau",
   "lesson": "a1-09",
-  "binId": 408186
+  "binId": 408186,
+  "feminine": "blá"
  },
  {
   "id": "grænn.adj",
@@ -1517,7 +1609,8 @@
   "pos": "adj",
   "de": "grün",
   "lesson": "a1-09",
-  "binId": 165618
+  "binId": 165618,
+  "feminine": "græn"
  },
  {
   "id": "gulur.adj",
@@ -1525,7 +1618,8 @@
   "pos": "adj",
   "de": "gelb",
   "lesson": "a1-09",
-  "binId": 409045
+  "binId": 409045,
+  "feminine": "gul"
  },
  {
   "id": "svartur.adj",
@@ -1533,7 +1627,8 @@
   "pos": "adj",
   "de": "schwarz",
   "lesson": "a1-09",
-  "binId": 166162
+  "binId": 166162,
+  "feminine": "svört"
  },
  {
   "id": "hvítur.adj",
@@ -1541,7 +1636,8 @@
   "pos": "adj",
   "de": "weiß",
   "lesson": "a1-09",
-  "binId": 388688
+  "binId": 388688,
+  "feminine": "hvít"
  },
  {
   "id": "brúnn.adj",
@@ -1549,7 +1645,8 @@
   "pos": "adj",
   "de": "braun",
   "lesson": "a1-09",
-  "binId": 165609
+  "binId": 165609,
+  "feminine": "brún"
  },
  {
   "id": "grár.adj",
@@ -1557,7 +1654,8 @@
   "pos": "adj",
   "de": "grau",
   "lesson": "a1-09",
-  "binId": 408187
+  "binId": 408187,
+  "feminine": "grá"
  },
  {
   "id": "hár.noun-n",
@@ -1581,7 +1679,8 @@
   "pos": "adj",
   "de": "lang",
   "lesson": "a1-09",
-  "binId": 406906
+  "binId": 406906,
+  "feminine": "löng"
  },
  {
   "id": "stuttur.adj",
@@ -1589,7 +1688,8 @@
   "pos": "adj",
   "de": "kurz",
   "lesson": "a1-09",
-  "binId": 411812
+  "binId": 411812,
+  "feminine": "stutt"
  },
  {
   "id": "fallegur.adj",
@@ -1597,7 +1697,8 @@
   "pos": "adj",
   "de": "schön",
   "lesson": "a1-09",
-  "binId": 168136
+  "binId": 168136,
+  "feminine": "falleg"
  },
  {
   "id": "ljótur.adj",
@@ -1605,7 +1706,8 @@
   "pos": "adj",
   "de": "hässlich",
   "lesson": "a1-09",
-  "binId": 388884
+  "binId": 388884,
+  "feminine": "ljót"
  },
  {
   "id": "duglegur.adj",
@@ -1613,7 +1715,8 @@
   "pos": "adj",
   "de": "fleißig, tüchtig",
   "lesson": "a1-09",
-  "binId": 390298
+  "binId": 390298,
+  "feminine": "dugleg"
  },
  {
   "id": "rólegur.adj",
@@ -1621,7 +1724,8 @@
   "pos": "adj",
   "de": "ruhig",
   "lesson": "a1-09",
-  "binId": 391685
+  "binId": 391685,
+  "feminine": "róleg"
  },
  {
   "id": "feiminn.adj",
@@ -1629,7 +1733,8 @@
   "pos": "adj",
   "de": "schüchtern",
   "lesson": "a1-09",
-  "binId": 165084
+  "binId": 165084,
+  "feminine": "feimin"
  },
  {
   "id": "sterkur.adj",
@@ -1637,7 +1742,8 @@
   "pos": "adj",
   "de": "stark",
   "lesson": "a1-09",
-  "binId": 409119
+  "binId": 409119,
+  "feminine": "sterk"
  },
  {
   "id": "peysa.noun-f",
@@ -1981,7 +2087,8 @@
   "pos": "adj",
   "de": "viel, groß",
   "lesson": "a1-11",
-  "binId": 165052
+  "binId": 165052,
+  "feminine": "mikil"
  },
  {
   "id": "dýr.adj",
@@ -2205,7 +2312,8 @@
   "pos": "adj",
   "de": "offen",
   "lesson": "a1-12",
-  "binId": 165167
+  "binId": 165167,
+  "feminine": "opin"
  },
  {
   "id": "lokaður.adj",
@@ -2213,7 +2321,8 @@
   "pos": "adj",
   "de": "geschlossen",
   "lesson": "a1-12",
-  "binId": 391084
+  "binId": 391084,
+  "feminine": "lokuð"
  },
  {
   "id": "annar.pron",
@@ -2453,7 +2562,8 @@
   "pos": "adj",
   "de": "halb",
   "lesson": "a1-14",
-  "binId": 409195
+  "binId": 409195,
+  "feminine": "hálf"
  },
  {
   "id": "yfir.prep",
@@ -2893,7 +3003,8 @@
   "pos": "adj",
   "de": "sauber",
   "lesson": "a1-16",
-  "binId": 165612
+  "binId": 165612,
+  "feminine": "hrein"
  },
  {
   "id": "skítugur.adj",
@@ -2901,7 +3012,8 @@
   "pos": "adj",
   "de": "schmutzig",
   "lesson": "a1-16",
-  "binId": 168232
+  "binId": 168232,
+  "feminine": "skítug"
  },
  {
   "id": "þægilegur.adj",
@@ -2909,7 +3021,8 @@
   "pos": "adj",
   "de": "bequem",
   "lesson": "a1-16",
-  "binId": 392310
+  "binId": 392310,
+  "feminine": "þægileg"
  },
  {
   "id": "leigja.verb",
@@ -3277,7 +3390,8 @@
   "pos": "adj",
   "de": "heiß",
   "lesson": "a1-18",
-  "binId": 388582
+  "binId": 388582,
+  "feminine": "heit"
  },
  {
   "id": "kaldur.adj",
@@ -3285,7 +3399,8 @@
   "pos": "adj",
   "de": "kalt",
   "lesson": "a1-18",
-  "binId": 409061
+  "binId": 409061,
+  "feminine": "köld"
  },
  {
   "id": "hár.adj",
@@ -3293,7 +3408,8 @@
   "pos": "adj",
   "de": "hoch",
   "lesson": "a1-18",
-  "binId": 408593
+  "binId": 408593,
+  "feminine": "há"
  },
  {
   "id": "breiður.adj",
@@ -3301,7 +3417,8 @@
   "pos": "adj",
   "de": "breit",
   "lesson": "a1-18",
-  "binId": 388135
+  "binId": 388135,
+  "feminine": "breið"
  },
  {
   "id": "til.prep",
@@ -3621,7 +3738,8 @@
   "pos": "adj",
   "de": "nass",
   "lesson": "a1-20",
-  "binId": 388080
+  "binId": 388080,
+  "feminine": "blaut"
  },
  {
   "id": "þurr.adj",
@@ -3637,7 +3755,8 @@
   "pos": "adj",
   "de": "warm",
   "lesson": "a1-20",
-  "binId": 408189
+  "binId": 408189,
+  "feminine": "hlý"
  },
  {
   "id": "bjartur.adj",
@@ -3645,7 +3764,8 @@
   "pos": "adj",
   "de": "hell",
   "lesson": "a1-20",
-  "binId": 166136
+  "binId": 166136,
+  "feminine": "björt"
  },
  {
   "id": "dimmur.adj",
@@ -3653,7 +3773,8 @@
   "pos": "adj",
   "de": "dunkel",
   "lesson": "a1-20",
-  "binId": 409016
+  "binId": 409016,
+  "feminine": "dimm"
  },
  {
   "id": "húfa.noun-f",
@@ -3837,7 +3958,8 @@
   "pos": "adj",
   "de": "gefährlich",
   "lesson": "a1-21",
-  "binId": 390816
+  "binId": 390816,
+  "feminine": "hættuleg"
  },
  {
   "id": "mikilvægur.adj",
@@ -3845,7 +3967,8 @@
   "pos": "adj",
   "de": "wichtig",
   "lesson": "a1-21",
-  "binId": 180888
+  "binId": 180888,
+  "feminine": "mikilvæg"
  },
  {
   "id": "langa.verb",
@@ -3957,7 +4080,8 @@
   "pos": "adj",
   "de": "langweilig",
   "lesson": "a1-22",
-  "binId": 390994
+  "binId": 390994,
+  "feminine": "leiðinleg"
  },
  {
   "id": "bragðgóður.adj",
@@ -3965,7 +4089,8 @@
   "pos": "adj",
   "de": "lecker",
   "lesson": "a1-22",
-  "binId": 412476
+  "binId": 412476,
+  "feminine": "bragðgóð"
  },
  {
   "id": "áhugaverður.adj",
@@ -3973,7 +4098,8 @@
   "pos": "adj",
   "de": "interessant",
   "lesson": "a1-22",
-  "binId": 413278
+  "binId": 413278,
+  "feminine": "áhugaverð"
  },
  {
   "id": "frekar.adv",
@@ -4293,7 +4419,8 @@
   "pos": "adj",
   "de": "stolt",
   "lesson": "a1-24",
-  "binId": 166161
+  "binId": 166161,
+  "feminine": "stolt"
  },
  {
   "id": "næstum.adv",

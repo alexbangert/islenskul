@@ -5,13 +5,11 @@ import Link from "next/link"
 import { useLiveQuery } from "dexie-react-hooks"
 import { ArrowRightIcon, CheckIcon } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { useSettings } from "@/hooks/use-settings"
+import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import type { Chapter } from "@/lib/content/load"
 import type { Word } from "@/lib/content/schema"
 import { db, enrolWords } from "@/lib/db"
 import { t } from "@/lib/strings"
-import { GenderChoice } from "./gender-choice"
 import { LinkButton } from "./link-button"
 
 export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word[] }) {
@@ -19,13 +17,15 @@ export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word
     // Lessons finished before words were reviewed, or restored from a backup.
     void enrolWords(words)
   }, [words])
-  const { isSet } = useSettings()
   const progress = useLiveQuery(() => db.lessonProgress.toArray())
   const due = useLiveQuery(() => db.reviews.where("due").belowOrEqual(Date.now()).count())
   const byId = new Map(progress?.map((p) => [p.lessonId, p]))
   const next = chapters
     .flatMap((c) => c.lessons)
     .find((l) => l.available && !byId.get(l.id)?.completedAt)
+  const bites = next?.bites
+  const biteIndex = bites?.findIndex((b) => !byId.get(next!.id)?.bites?.includes(b.id)) ?? -1
+  const bite = bites?.[biteIndex]
 
   return (
     <div className="flex flex-col gap-8">
@@ -34,26 +34,17 @@ export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word
         <p className="text-muted-foreground">{t.motto}</p>
       </header>
 
-      {isSet === false && (
-        <Card>
-          <CardHeader>
-            <CardTitle>{t.home.genderTitle}</CardTitle>
-            <CardDescription>{t.home.genderText}</CardDescription>
-          </CardHeader>
-          <CardContent><GenderChoice value={null} /></CardContent>
-        </Card>
-      )}
-
       {progress && (
         <div className="grid gap-4 md:grid-cols-2">
           <Card>
             <CardHeader>
               <CardDescription>{t.home.nextUp}</CardDescription>
               <CardTitle>{next ? `${t.home.lesson(next.number)}: ${next.title}` : t.home.allDone}</CardTitle>
+              {bites && bite && <CardDescription>{t.bite.position(biteIndex + 1, bites.length, bite.title)}</CardDescription>}
             </CardHeader>
             {next && (
               <CardFooter className="mt-auto">
-                <LinkButton href={`/lessons/${next.id}`}>
+                <LinkButton href={`/lessons/${next.id}${bite ? `#${bite.id}` : ""}`}>
                   {byId.has(next.id) ? t.common.continue : t.common.start}
                   <ArrowRightIcon data-icon="inline-end" />
                 </LinkButton>

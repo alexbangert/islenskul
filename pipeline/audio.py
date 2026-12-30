@@ -13,7 +13,7 @@ from pathlib import Path
 
 from piper_tts import PiperVoice
 
-from common import GENERATED, ROOT, expand, load_curriculum, load_dir
+from common import GENERATED, ROOT, expand, guesses, load_curriculum, load_dir
 
 OUT = ROOT / "public/audio"
 DEFAULT_VOICE = "salka"
@@ -39,6 +39,9 @@ def collect():
                 jobs.add((DEFAULT_VOICE, e["line"]["is"]))
                 jobs.add((DEFAULT_VOICE, e["options"][e["answer"]]))
         jobs.add((DEFAULT_VOICE, lesson["writing"]["sample"]["is"]))
+        jobs |= {(DEFAULT_VOICE, w["example"]["is"]) for b in lesson["bites"] for w in b["words"] if "example" in w}
+        for step in guesses(lesson):
+            jobs |= {(DEFAULT_VOICE, p["is"]) for p in [*step["examples"], step["solution"]]}
         sp = lesson["speaking"]
         for t in sp["turns"]:
             jobs.add((sp["partner"]["voice"], t["partner"]["is"]))

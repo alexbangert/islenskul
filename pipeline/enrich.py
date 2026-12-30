@@ -14,7 +14,10 @@ KEEP = {
 
 def main() -> int:
     errors, words, index, seen = [], [], {}, {}
+    bites = {l["id"]: {w["id"]: b["id"] for b in l.get("bites", []) for w in b["words"]} for l in load_dir("lessons")}
+    show_feminine = False
     for lesson in load_curriculum():
+        show_feminine |= "predicate-adjectives" in lesson["grammar"]
         for w in lesson["words"]:
             key = (w["is"], w["pos"])
             if key in seen:
@@ -36,7 +39,14 @@ def main() -> int:
                         bucket = index.setdefault(form.lower(), [])
                         if entry not in bucket:
                             bucket.append(entry)
-            words.append({"id": f"{w['is']}.{w['pos']}", **w, "lesson": lesson["id"], "binId": bin_id})
+            word = {"id": f"{w['is']}.{w['pos']}", **w, "lesson": lesson["id"], "binId": bin_id}
+            if bite := bites.get(lesson["id"], {}).get(word["id"]):
+                word["bite"] = bite
+            if show_feminine and w["pos"] == "adj":
+                feminine = next((f for f, tag in found[0][1] if tag == "FSB-KVK-NFET"), None)
+                if feminine and feminine != w["is"]:
+                    word["feminine"] = feminine
+            words.append(word)
 
     topics = load_dir("grammar")
     for topic in topics:

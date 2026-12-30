@@ -33,7 +33,7 @@ export function FlashCard({ view, onResult }: { view: CardView; onResult: (resul
     <div className="flex items-center gap-1">
       <AudioButton text={is} />
       <p className="text-2xl font-medium" lang="is">{is}</p>
-      {view.gender && <span className="text-muted-foreground">{view.gender}</span>}
+      {view.gender && <span className="text-muted-foreground">({t.gender[view.gender]})</span>}
     </div>
   )
   const german = <p className="text-2xl font-medium">{view.de}</p>

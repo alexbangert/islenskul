@@ -20,13 +20,21 @@ export default async function Page({ params }: Props) {
   const lesson = getLesson(id)
   const all = getGrammarTopics()
   const topics = meta.grammar.flatMap((g) => all.find((x) => x.id === g) ?? [])
+  const words = getWords(id)
+  const tables = Object.fromEntries(
+    lesson.bites.flatMap((b) => b.steps).flatMap((s) =>
+      s.type === "table" ? [[`${s.topic}/${s.section}`, all.find((x) => x.id === s.topic)!.sections[s.section].table!]] : []
+    )
+  )
   return (
     <LessonView
       meta={meta}
       lesson={lesson}
-      words={getWords(id)}
-      topics={topics}
-      audio={getAudio([lesson, topics])}
+      words={words}
+      topics={topics.map(({ id, title }) => ({ id, title }))}
+      tables={tables}
+      // The recordings of the grammar pages are stored along for offline use.
+      audio={getAudio([lesson, topics, words.map((w) => w.is)])}
       nextLessonId={lessons[index + 1]?.id}
     />
   )

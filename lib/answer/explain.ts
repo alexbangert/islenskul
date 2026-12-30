@@ -4,7 +4,7 @@ import { GOVERNMENT } from "./check"
 const CASE = { NF: "Nominativ", ÞF: "Akkusativ", ÞGF: "Dativ", EF: "Genitiv" }
 const NUMBER = { ET: "Singular", FT: "Plural" }
 const PERSON = { "1P": "1. Person", "2P": "2. Person", "3P": "3. Person" }
-const GENDER = { KK: "maskulin", KVK: "feminin", HK: "neutral" }
+const GENDER = { KK: "männlich", KVK: "weiblich", HK: "sächlich" }
 
 /** German one-sentence diagnosis for an issue. */
 export function explainIssue(issue: Issue): string {
@@ -36,8 +36,8 @@ export function explainIssue(issue: Issue): string {
         : `Richtiges Wort, falsche Zahl: „${expected}“.`
     case "wrong-gender":
       return a?.gender && e?.gender
-        ? `Richtiges Wort, falsches Genus: „${actual}“ ist ${GENDER[a.gender]}, hier brauchst du ${GENDER[e.gender]}, also „${expected}“.`
-        : `Richtiges Wort, falsches Genus: „${expected}“.`
+        ? `Richtiges Wort, falsches Geschlecht: „${actual}“ ist ${GENDER[a.gender]}, hier brauchst du die ${GENDER[e.gender]}e Form, also „${expected}“.`
+        : `Richtiges Wort, falsches Geschlecht: „${expected}“.`
     case "wrong-definiteness":
       return e?.definite
         ? `Hier fehlt der angehängte Artikel: „${expected}“.`
@@ -51,6 +51,9 @@ export function explainIssue(issue: Issue): string {
     case "extra-word":
       return `„${actual}“ gehört hier nicht hin.`
     case "wrong-word":
+      if (actual && /^(hver|hvað)$/.test(actual) && expected && /^(hver|hvað)$/.test(expected)) {
+        return `„Hver“ fragt nach Personen, „hvað“ nach Dingen. Hier passt „${expected}“.`
+      }
       return `Hier passt „${expected}“ statt „${actual}“.`
     case "comprehension":
       return "Das passt inhaltlich nicht."

@@ -138,6 +138,60 @@ export const exerciseSchema = z.discriminatedUnion("type", [
 export type Exercise = z.infer<typeof exerciseSchema>
 export type ExerciseType = Exercise["type"]
 
+/**
+ * One screen of a bite. Exercises, dialogue lines, speaking and writing refer
+ * to the lesson, so no text exists twice.
+ */
+export const biteStepSchema = z.discriminatedUnion("type", [
+  // Work out a rule from examples; the rule is shown after the guess.
+  z.object({
+    type: z.literal("guess"),
+    examples: z.array(pairSchema).min(1).max(3),
+    question: z.string(),
+    ...choice,
+    optionsLang: z.enum(["is", "de"]),
+    solution: pairSchema,
+    rule: z.string(),
+    note: z.string().optional(),
+  }),
+  z.object({ type: z.literal("words") }),
+  z.object({ type: z.literal("pairs") }),
+  z.object({ type: z.literal("exercise"), id: z.string() }),
+  // Dialogue lines from..to; the learner chooses the lines of `you`.
+  z.object({
+    type: z.literal("chat"),
+    from: z.number().int().nonnegative(),
+    to: z.number().int().nonnegative(),
+    you: z.string(),
+    /** Line index -> wrong answers. */
+    wrong: z.record(
+      z.string(),
+      z.array(z.object({ is: z.string(), why: z.string() })).min(1).max(3)
+    ),
+  }),
+  /** Asks which form the learner uses for themselves; needed before any "{m|f|n}" answer. */
+  z.object({ type: z.literal("self") }),
+  /** Shows the table of a grammar topic's section. */
+  z.object({ type: z.literal("table"), topic: z.string(), section: z.number().int().nonnegative() }),
+  z.object({ type: z.literal("dialogue") }),
+  z.object({ type: z.literal("speaking") }),
+  z.object({ type: z.literal("writing") }),
+])
+export type BiteStep = z.infer<typeof biteStepSchema>
+
+export const biteSchema = z.object({
+  id: z.string().regex(/^[a-z-]+$/),
+  title: z.string(),
+  /** What the learner can do afterwards. */
+  can: z.string(),
+  /** Grammar topic to look things up. */
+  topic: z.string().optional(),
+  /** New words ("heita.verb"), each in a sentence unless it stands alone. */
+  words: z.array(z.object({ id: z.string(), example: pairSchema.optional() })).max(5),
+  steps: z.array(biteStepSchema).min(1).max(10),
+})
+export type Bite = z.infer<typeof biteSchema>
+
 export const lessonSchema = z.object({
   id: z.string().regex(/^a1-\d{2}$/),
   intro: z.object({
@@ -184,6 +238,8 @@ export const lessonSchema = z.object({
       .min(3),
     closing: pairSchema.optional(),
   }),
+  /** The lesson in small portions: meet the words, find the rule, use both. */
+  bites: z.array(biteSchema).min(1),
 })
 export type Lesson = z.infer<typeof lessonSchema>
 
@@ -263,6 +319,10 @@ export const wordSchema = z.object({
   de: z.string(),
   lesson: z.string(),
   binId: z.number().nullable(),
+  /** The bite that introduces the word. */
+  bite: z.string().optional(),
+  /** Feminine form of an adjective, if it differs and adjective forms are known by then. */
+  feminine: z.string().optional(),
 })
 export type Word = z.infer<typeof wordSchema>
 

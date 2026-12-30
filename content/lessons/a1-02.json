@@ -152,9 +152,8 @@
       "gap": {
         "word": "Hvað",
         "wrong": [
-          "Hvernig",
-          "Hver",
-          "Hvar"
+          "Hvar",
+          "Hér"
         ]
       },
       "typed": true
@@ -169,7 +168,7 @@
       "options": [
         "Sömuleiðis!",
         "Bless!",
-        "Hver er þetta?"
+        "Hvar er Páll?"
       ],
       "answer": 0,
       "explanation": "„Sömuleiðis“ heißt „gleichfalls“ und passt auf jeden guten Wunsch."
@@ -249,7 +248,7 @@
       "accepted": [
         "Hún er líka læknir."
       ],
-      "explanation": "„Læknir“ gilt für Männer und Frauen. „Líka“ (auch) steht hinter dem Verb.",
+      "explanation": "„Læknir“ ist als Wort männlich und bleibt auch bei einer Frau gleich. „Líka“ (auch) steht hinter dem Verb.",
       "gap": {
         "word": "læknir",
         "wrong": [
@@ -326,8 +325,7 @@
         "word": "Hver",
         "wrong": [
           "Hvar",
-          "Hvað",
-          "Hvernig"
+          "Hvað"
         ]
       }
     },
@@ -486,5 +484,507 @@
       "is": "Ég er líka nemandi!",
       "de": "Ich bin auch Schülerin!"
     }
-  }
+  },
+  "bites": [
+    {
+      "id": "names",
+      "title": "Wie heißt du?",
+      "can": "Du kannst nach dem Namen fragen und dich vorstellen.",
+      "topic": "verb-heita",
+      "words": [
+        {
+          "id": "heita.verb",
+          "example": {
+            "is": "Ég heiti Páll.",
+            "de": "Ich heiße Páll."
+          }
+        },
+        {
+          "id": "gaman að kynnast þér.phrase"
+        },
+        {
+          "id": "sömuleiðis.adv",
+          "example": {
+            "is": "Sömuleiðis, Páll!",
+            "de": "Gleichfalls, Páll!"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Ég heiti Páll.",
+              "de": "Ich heiße Páll."
+            },
+            {
+              "is": "Hvað heitir þú?",
+              "de": "Wie heißt du?"
+            },
+            {
+              "is": "Hún heitir Guðrún.",
+              "de": "Sie heißt Guðrún."
+            }
+          ],
+          "question": "Wie sagst du „Er heißt Jón“?",
+          "options": [
+            "Hann heiti Jón.",
+            "Hann heitir Jón."
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Hann heitir Jón.",
+            "de": "Er heißt Jón."
+          },
+          "rule": "„Ég heiti“ steht ohne -r. Bei du, er und sie (Einzahl) heißt es „heitir“.",
+          "note": "Isländer haben meist keinen Familiennamen. Man spricht sich mit dem Vornamen an."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e01"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e03"
+        },
+        {
+          "type": "chat",
+          "from": 0,
+          "to": 2,
+          "you": "pall",
+          "wrong": {
+            "1": [
+              {
+                "is": "Ég heitir Páll. En þú?",
+                "why": "Bei „ég“ heißt es „heiti“, ohne -r."
+              },
+              {
+                "is": "Hvað heitir Páll?",
+                "why": "Damit fragst du, statt zu antworten."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e02"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Was machst du?",
+      "can": "Du kannst sagen, was jemand ist und was nicht.",
+      "topic": "questions-and-negation",
+      "words": [
+        {
+          "id": "nemandi.noun-m",
+          "example": {
+            "is": "Ég er nemandi.",
+            "de": "Ich bin Schüler."
+          }
+        },
+        {
+          "id": "kennari.noun-m",
+          "example": {
+            "is": "Er Jón kennari?",
+            "de": "Ist Jón Lehrer?"
+          }
+        },
+        {
+          "id": "læknir.noun-m",
+          "example": {
+            "is": "Anna er læknir.",
+            "de": "Anna ist Ärztin."
+          }
+        },
+        {
+          "id": "líka.adv",
+          "example": {
+            "is": "Páll er líka hér.",
+            "de": "Páll ist auch hier."
+          }
+        },
+        {
+          "id": "ekki.adv",
+          "example": {
+            "is": "Jón er ekki hér.",
+            "de": "Jón ist nicht hier."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Ég er ekki Jón.",
+              "de": "Ich bin nicht Jón."
+            },
+            {
+              "is": "Anna er ekki hér.",
+              "de": "Anna ist nicht hier."
+            }
+          ],
+          "question": "Wo steht „ekki“ (nicht)?",
+          "options": [
+            "Vor dem Verb",
+            "Direkt hinter dem Verb",
+            "Ganz am Ende"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Ég er ekki læknir.",
+            "de": "Ich bin kein Arzt."
+          },
+          "rule": "„Ekki“ steht im Aussagesatz meist direkt hinter dem Verb. Vor Berufen heißt es auf Deutsch „kein“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e08"
+        },
+        {
+          "type": "chat",
+          "from": 3,
+          "to": 4,
+          "you": "gudrun",
+          "wrong": {
+            "4": [
+              {
+                "is": "Nei, ég ekki er kennari. Ég er nemandi.",
+                "why": "Erst das Verb, dann „ekki“: ég er ekki."
+              },
+              {
+                "is": "Nei, ég er ekki læknir. Ég er nemandi.",
+                "why": "„Læknir“ heißt Arzt oder Ärztin. Lehrer oder Lehrerin ist „kennari“."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e05"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "title": "Wer ist das?",
+      "can": "Du kannst fragen, wer jemand ist, und andere vorstellen.",
+      "topic": "questions-and-negation",
+      "words": [
+        {
+          "id": "hver.pron",
+          "example": {
+            "is": "Hver er þetta?",
+            "de": "Wer ist das?"
+          }
+        },
+        {
+          "id": "þessi.pron",
+          "example": {
+            "is": "Þetta er Guðrún.",
+            "de": "Das ist Guðrún."
+          }
+        },
+        {
+          "id": "maður.noun-m",
+          "example": {
+            "is": "Þessi maður heitir Páll.",
+            "de": "Dieser Mann heißt Páll."
+          }
+        },
+        {
+          "id": "kona.noun-f",
+          "example": {
+            "is": "Þessi kona heitir Anna.",
+            "de": "Diese Frau heißt Anna."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Hver er þetta?",
+              "de": "Wer ist das?"
+            },
+            {
+              "is": "Þetta er Anna.",
+              "de": "Das ist Anna."
+            },
+            {
+              "is": "Hvað heitir þú?",
+              "de": "Wie heißt du? (wörtlich: Was heißt du?)"
+            }
+          ],
+          "question": "Du zeigst auf ein Ding, nicht auf eine Person. Wie fragst du?",
+          "options": [
+            "Hvað er þetta?",
+            "Hver er þetta?"
+          ],
+          "optionsLang": "is",
+          "answer": 0,
+          "solution": {
+            "is": "Hvað er þetta?",
+            "de": "Was ist das?"
+          },
+          "rule": "„Hver“ fragt nach Personen: wer? „Hvað“ fragt nach Dingen: was?"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e07"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e12"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e09"
+        },
+        {
+          "type": "chat",
+          "from": 5,
+          "to": 6,
+          "you": "pall",
+          "wrong": {
+            "5": [
+              {
+                "is": "Ég er líka nemandi! Hvað er þetta?",
+                "why": "„Hvað“ heißt „was“. Nach einer Person fragst du mit „hver“."
+              },
+              {
+                "is": "Ég er líka nemandi! Hvar er þetta?",
+                "why": "„Hvar“ heißt „wo“. Du suchst „wer“: hver."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e13"
+        }
+      ]
+    },
+    {
+      "id": "we",
+      "title": "Wir und ihr",
+      "can": "Du kannst über euch und über uns sprechen.",
+      "topic": "verb-vera",
+      "words": [
+        {
+          "id": "við.pron",
+          "example": {
+            "is": "Við erum hér.",
+            "de": "Wir sind hier."
+          }
+        },
+        {
+          "id": "þið.pron",
+          "example": {
+            "is": "Þið eruð hér.",
+            "de": "Ihr seid hier."
+          }
+        },
+        {
+          "id": "vinur.noun-m",
+          "example": {
+            "is": "Þið eruð vinir.",
+            "de": "Ihr seid Freunde."
+          }
+        },
+        {
+          "id": "vinkona.noun-f",
+          "example": {
+            "is": "Við erum vinkonur.",
+            "de": "Wir sind Freundinnen."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Við erum hér.",
+              "de": "Wir sind hier."
+            },
+            {
+              "is": "Þið eruð hér.",
+              "de": "Ihr seid hier."
+            }
+          ],
+          "question": "Wie fragst du: „Seid ihr hier?“",
+          "options": [
+            "Erum þið hér?",
+            "Eruð þið hér?"
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Eruð þið hér?",
+            "de": "Seid ihr hier?"
+          },
+          "rule": "Zu „við“ (wir) gehört „erum“, zu „þið“ (ihr) gehört „eruð“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e04"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e10"
+        },
+        {
+          "type": "chat",
+          "from": 7,
+          "to": 8,
+          "you": "gudrun",
+          "wrong": {
+            "8": [
+              {
+                "is": "Já, við eruð vinkonur.",
+                "why": "„Eruð“ gehört zu „þið“. Zu „við“ passt „erum“."
+              },
+              {
+                "is": "Já, þið eruð vinkonur.",
+                "why": "„Þið“ heißt „ihr“. Du meinst dich und deine Freundin, also „wir“: við."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e14"
+        }
+      ]
+    },
+    {
+      "id": "they",
+      "title": "Dreimal „sie“",
+      "can": "Du kannst über mehrere Personen sprechen.",
+      "topic": "personal-pronouns",
+      "words": [
+        {
+          "id": "þeir.pron",
+          "example": {
+            "is": "Þeir eru hér.",
+            "de": "Sie sind hier. (Jón und Páll)"
+          }
+        },
+        {
+          "id": "þær.pron",
+          "example": {
+            "is": "Þær eru hér.",
+            "de": "Sie sind hier. (Anna und Guðrún)"
+          }
+        },
+        {
+          "id": "þau.pron",
+          "example": {
+            "is": "Þau eru hér.",
+            "de": "Sie sind hier. (Anna und Jón)"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Þeir eru hér.",
+              "de": "Sie sind hier. (Jón und Páll)"
+            },
+            {
+              "is": "Þær eru hér.",
+              "de": "Sie sind hier. (Anna und Guðrún)"
+            },
+            {
+              "is": "Þau eru hér.",
+              "de": "Sie sind hier. (Anna und Jón)"
+            }
+          ],
+          "question": "Drei Frauen und ein Mann sind hier. Welches „sie“ passt?",
+          "options": [
+            "Þeir",
+            "Þær",
+            "Þau"
+          ],
+          "optionsLang": "is",
+          "answer": 2,
+          "solution": {
+            "is": "Þau eru hér.",
+            "de": "Sie sind hier."
+          },
+          "rule": "Bei Personen: „þeir“ für Männer, „þær“ für Frauen. Sobald beide dabei sind, heißt es „þau“.",
+          "note": "„Þau“ ist die sächliche Form, der Plural von „það“ (es)."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e06"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e11"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-02-e15"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "title": "Alles zusammen",
+      "can": "Du kannst ein erstes Kennenlern-Gespräch führen.",
+      "topic": "nominative",
+      "words": [],
+      "steps": [
+        {
+          "type": "dialogue"
+        },
+        {
+          "type": "speaking"
+        },
+        {
+          "type": "writing"
+        }
+      ]
+    }
+  ]
 }

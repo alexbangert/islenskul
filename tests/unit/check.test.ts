@@ -58,7 +58,7 @@ describe("mistakes with a diagnosis", () => {
     ["Ég ekki er kennari", "Ég er ekki kennari.", "word-order"],
     ["Ég er kennari", "Ég er ekki kennari.", "missing-word"],
     ["Ég er ekki einn kennari", "Ég er ekki kennari.", "extra-word"],
-    ["Hver heitir þú", "Hvað heitir þú?", "wrong-gender"],
+    ["Hver heitir þú", "Hvað heitir þú?", "wrong-word"],
     ["Hvernig heitir þú", "Hvað heitir þú?", "wrong-word"],
     ["Er er hér", "Hann er hér.", "wrong-word"],
   ])("%s -> %s", (input, solution, tag) => {
@@ -77,6 +77,15 @@ describe("mistakes with a diagnosis", () => {
   it("names the person", () => {
     const { issues } = check("Við er hér", "Við erum hér.")
     expect(explainIssue(issues[0])).toContain("1. Person Plural")
+  })
+
+  it("explains gender, and who as opposed to what", () => {
+    const [gender] = check("Anna er svangur", "Anna er svöng.").issues
+    expect(explainIssue(gender)).toBe(
+      "Richtiges Wort, falsches Geschlecht: „svangur“ ist männlich, hier brauchst du die weibliche Form, also „svöng“."
+    )
+    const [who] = check("Hver heitir þú", "Hvað heitir þú?").issues
+    expect(explainIssue(who)).toBe("„Hver“ fragt nach Personen, „hvað“ nach Dingen. Hier passt „hvað“.")
   })
 
   it("handles empty input", () => {

@@ -32,7 +32,7 @@
       },
       {
         "is": "Núna er ég tilbúin.",
-        "de": "Jetzt bin ich fertig.",
+        "de": "Jetzt bin ich bereit.",
         "note": "So sagt es eine Frau. Ein Mann sagt „tilbúinn“."
       }
     ]
@@ -307,7 +307,7 @@
       "type": "dialogue-choice",
       "line": {
         "is": "Ert þú tilbúin, Anna?",
-        "de": "Bist du fertig, Anna?"
+        "de": "Bist du bereit, Anna?"
       },
       "options": [
         "Nei, því miður. Ég er ekki tilbúin.",
@@ -468,5 +468,529 @@
       "is": "Allt í lagi. Láttu þér batna!",
       "de": "In Ordnung. Gute Besserung!"
     }
-  }
+  },
+  "bites": [
+    {
+      "id": "tired",
+      "title": "Müde?",
+      "can": "Du kannst fragen, wie es jemandem geht, und sagen, dass du müde bist.",
+      "topic": "predicate-adjectives",
+      "words": [
+        {
+          "id": "hvernig.adv",
+          "example": {
+            "is": "Hvernig hefur þú það?",
+            "de": "Wie geht es dir?"
+          }
+        },
+        {
+          "id": "hafa.verb",
+          "example": {
+            "is": "Hvernig hefur Anna það?",
+            "de": "Wie geht es Anna?"
+          }
+        },
+        {
+          "id": "þreyttur.adj",
+          "example": {
+            "is": "Jón er þreyttur.",
+            "de": "Jón ist müde."
+          }
+        },
+        {
+          "id": "svolítið.adv",
+          "example": {
+            "is": "Hann er svolítið þreyttur.",
+            "de": "Er ist ein bisschen müde."
+          }
+        },
+        {
+          "id": "í dag.phrase",
+          "example": {
+            "is": "Páll er ekki hér í dag.",
+            "de": "Páll ist heute nicht hier."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Jón er þreyttur.",
+              "de": "Jón ist müde."
+            },
+            {
+              "is": "Guðrún er þreytt.",
+              "de": "Guðrún ist müde."
+            }
+          ],
+          "question": "Wie sagst du „Sie ist müde“?",
+          "options": [
+            "Hún er þreyttur.",
+            "Hún er þreytt."
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Hún er þreytt.",
+            "de": "Sie ist müde."
+          },
+          "rule": "Das Adjektiv richtet sich nach der Person: „þreyttur“ bei einem Mann, „þreytt“ bei einer Frau."
+        },
+        {
+          "type": "self"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e02"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e05"
+        },
+        {
+          "type": "chat",
+          "from": 0,
+          "to": 1,
+          "you": "gudrun",
+          "wrong": {
+            "1": [
+              {
+                "is": "Hæ, Jón! Ég er svolítið þreyttur í dag. En þú?",
+                "why": "So spricht ein Mann. Guðrún ist eine Frau: þreytt."
+              },
+              {
+                "is": "Hæ, Jón! Ég er ekki þreytt í dag. En þú?",
+                "why": "„Ekki“ heißt „nicht“. „Ein bisschen“ ist „svolítið“."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e03"
+        }
+      ]
+    },
+    {
+      "id": "hungry",
+      "title": "Hungrig und durstig",
+      "can": "Du kannst sagen, dass du hungrig, durstig oder munter bist.",
+      "topic": "predicate-adjectives",
+      "words": [
+        {
+          "id": "svangur.adj",
+          "example": {
+            "is": "Jón er svangur.",
+            "de": "Jón ist hungrig."
+          }
+        },
+        {
+          "id": "þyrstur.adj",
+          "example": {
+            "is": "Páll er þyrstur.",
+            "de": "Páll ist durstig."
+          }
+        },
+        {
+          "id": "hress.adj",
+          "example": {
+            "is": "Anna er hress.",
+            "de": "Anna ist munter."
+          }
+        },
+        {
+          "id": "mjög.adv",
+          "example": {
+            "is": "Jón er mjög þreyttur.",
+            "de": "Jón ist sehr müde."
+          }
+        },
+        {
+          "id": "allt í lagi.phrase"
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Jón er svangur.",
+              "de": "Jón ist hungrig."
+            },
+            {
+              "is": "Anna er svöng.",
+              "de": "Anna ist hungrig."
+            }
+          ],
+          "question": "Was passiert in der weiblichen Form außer der Endung?",
+          "options": [
+            "Nichts weiter",
+            "Aus „a“ wird „ö“",
+            "Aus „a“ wird „á“"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Guðrún er svöng.",
+            "de": "Guðrún ist hungrig."
+          },
+          "rule": "In der weiblichen Einzahl wird ein betontes „a“ meist zu „ö“: svangur, svöng.",
+          "note": "„Hress“ hat keine Endung -ur und ist männlich und weiblich gleich."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e01"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e09"
+        },
+        {
+          "type": "chat",
+          "from": 2,
+          "to": 3,
+          "you": "gudrun",
+          "wrong": {
+            "3": [
+              {
+                "is": "Já, ég er mjög svangur og líka þyrstur.",
+                "why": "So spricht ein Mann. Eine Frau sagt „svöng“ und „þyrst“."
+              },
+              {
+                "is": "Já, ég er svolítið svöng og líka þyrst.",
+                "why": "„Svolítið“ heißt „ein bisschen“. „Sehr“ ist „mjög“."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Zu Hause",
+      "can": "Du kannst sagen, dass jemand zu Hause, krank oder bereit ist.",
+      "topic": "predicate-adjectives",
+      "words": [
+        {
+          "id": "heima.adv",
+          "example": {
+            "is": "Ég er heima.",
+            "de": "Ich bin zu Hause."
+          }
+        },
+        {
+          "id": "veikur.adj",
+          "example": {
+            "is": "Páll er veikur.",
+            "de": "Páll ist krank."
+          }
+        },
+        {
+          "id": "því miður.phrase"
+        },
+        {
+          "id": "tilbúinn.adj",
+          "example": {
+            "is": "Jón er tilbúinn.",
+            "de": "Jón ist bereit."
+          }
+        },
+        {
+          "id": "núna.adv",
+          "example": {
+            "is": "Hún er heima núna.",
+            "de": "Sie ist jetzt zu Hause."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Jón er tilbúinn.",
+              "de": "Jón ist bereit."
+            },
+            {
+              "is": "Anna er tilbúin.",
+              "de": "Anna ist bereit."
+            }
+          ],
+          "question": "Du fragst Guðrún: „Bist du bereit?“ Was schreibst du?",
+          "options": [
+            "Ert þú tilbúinn, Guðrún?",
+            "Ert þú tilbúin, Guðrún?"
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Ert þú tilbúin, Guðrún?",
+            "de": "Bist du bereit, Guðrún?"
+          },
+          "rule": "„Tilbúinn“ mit zwei n gilt für Männer, „tilbúin“ mit einem n für Frauen."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e07"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e12"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e11"
+        },
+        {
+          "type": "chat",
+          "from": 4,
+          "to": 5,
+          "you": "gudrun",
+          "wrong": {
+            "5": [
+              {
+                "is": "Hún er heima. Því miður er hún veikur.",
+                "why": "„Veikur“ ist männlich. Anna ist eine Frau: veik."
+              },
+              {
+                "is": "Hún er hér. Því miður er hún veik.",
+                "why": "„Hér“ heißt „hier“. „Zu Hause“ ist „heima“."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e04"
+        }
+      ]
+    },
+    {
+      "id": "always",
+      "title": "Immer und nie",
+      "can": "Du kannst sagen, wie jemand immer oder nie ist.",
+      "topic": "predicate-adjectives",
+      "words": [
+        {
+          "id": "alltaf.adv",
+          "example": {
+            "is": "Anna er alltaf hress.",
+            "de": "Anna ist immer munter."
+          }
+        },
+        {
+          "id": "aldrei.adv",
+          "example": {
+            "is": "Jón er aldrei þreyttur.",
+            "de": "Jón ist nie müde."
+          }
+        },
+        {
+          "id": "upptekinn.adj",
+          "example": {
+            "is": "Páll er upptekinn.",
+            "de": "Páll ist beschäftigt."
+          }
+        },
+        {
+          "id": "leiður.adj",
+          "example": {
+            "is": "Jón er leiður í dag.",
+            "de": "Jón ist heute traurig."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Anna er alltaf hress.",
+              "de": "Anna ist immer munter."
+            },
+            {
+              "is": "Jón er aldrei þreyttur.",
+              "de": "Jón ist nie müde."
+            }
+          ],
+          "question": "Wo stehen „alltaf“ (immer) und „aldrei“ (nie)?",
+          "options": [
+            "Vor dem Verb",
+            "Direkt hinter dem Verb",
+            "Ganz am Ende"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Jón er aldrei leiður.",
+            "de": "Jón ist nie traurig."
+          },
+          "rule": "„Alltaf“ und „aldrei“ stehen meist direkt hinter dem Verb, genau wie „ekki“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e14"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e06"
+        },
+        {
+          "type": "chat",
+          "from": 6,
+          "to": 7,
+          "you": "gudrun",
+          "wrong": {
+            "7": [
+              {
+                "is": "Nei, hann er alltaf veikur. Hann er aldrei upptekinn!",
+                "why": "Vertauscht: „alltaf“ heißt „immer“, „aldrei“ heißt „nie“."
+              },
+              {
+                "is": "Nei, hann er aldrei veikur. Hann er alltaf upptekin!",
+                "why": "„Upptekin“ mit einem n ist weiblich. Páll ist ein Mann: upptekinn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "groups",
+      "title": "Mehrere Personen",
+      "can": "Du kannst beschreiben, wie es mehreren Personen geht.",
+      "topic": "predicate-adjectives",
+      "words": [
+        {
+          "id": "glaður.adj",
+          "example": {
+            "is": "Þeir eru glaðir.",
+            "de": "Sie sind froh. (Jón und Páll)"
+          }
+        },
+        {
+          "id": "gamall.adj",
+          "example": {
+            "is": "Páll er gamall.",
+            "de": "Páll ist alt."
+          }
+        },
+        {
+          "id": "ungur.adj",
+          "example": {
+            "is": "Anna er ung.",
+            "de": "Anna ist jung."
+          }
+        },
+        {
+          "id": "saman.adv",
+          "example": {
+            "is": "Við erum saman heima í dag.",
+            "de": "Wir sind heute zusammen zu Hause."
+          }
+        },
+        {
+          "id": "láttu þér batna.phrase"
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Þeir eru þreyttir.",
+              "de": "Sie sind müde. (Jón und Páll)"
+            },
+            {
+              "is": "Þær eru þreyttar.",
+              "de": "Sie sind müde. (Anna und Guðrún)"
+            },
+            {
+              "is": "Þau eru þreytt.",
+              "de": "Sie sind müde. (Anna und Jón)"
+            }
+          ],
+          "question": "Anna und Guðrún sind durstig. Was passt?",
+          "options": [
+            "Þær eru þyrstir.",
+            "Þær eru þyrstar.",
+            "Þær eru þyrst."
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Þær eru þyrstar.",
+            "de": "Sie sind durstig. (Anna und Guðrún)"
+          },
+          "rule": "Mehrere Männer: -ir. Mehrere Frauen: -ar. Gemischte Gruppe: sächlich, gleiche Form wie bei einer einzelnen Frau."
+        },
+        {
+          "type": "table",
+          "topic": "predicate-adjectives",
+          "section": 1
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e08"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e13"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-03-e10"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "title": "Alles zusammen",
+      "can": "Du kannst erzählen, wie es dir und anderen geht.",
+      "words": [],
+      "steps": [
+        {
+          "type": "dialogue"
+        },
+        {
+          "type": "speaking"
+        },
+        {
+          "type": "writing"
+        }
+      ]
+    }
+  ]
 }

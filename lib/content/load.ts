@@ -23,9 +23,9 @@ export interface LessonMeta {
   id: string
   number: number
   title: string
-  goals: string[]
   grammar: string[]
   available: boolean
+  bites?: { id: string; title: string }[]
 }
 export interface Chapter {
   id: number
@@ -43,9 +43,10 @@ export function getChapters(): Chapter[] {
       id: l.id,
       number: Number(l.id.slice(3)),
       title: l.title,
-      goals: l.goals,
       grammar: l.grammar,
-      available: existsSync(path.join(CONTENT, lessonFile(l.id))),
+      ...(existsSync(path.join(CONTENT, lessonFile(l.id)))
+        ? { available: true, bites: getLesson(l.id).bites.map(({ id, title }) => ({ id, title })) }
+        : { available: false }),
     })),
   }))
 }

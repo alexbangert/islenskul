@@ -1,3 +1,4 @@
+import { nounGender } from "@/lib/content/gender"
 import type { Exercise, ExerciseType, Word } from "@/lib/content/schema"
 
 /** How an item is asked. The same sentence can appear in several formats. */
@@ -77,18 +78,12 @@ const EASY: ReadonlySet<Format> = new Set<Format>(["choose", "card"])
 export const isEasy = (item: Item, format: Format) =>
   EASY.has(format) && formatsOf(item).some((f) => !EASY.has(f))
 
-/** In the lesson: choose first, type the few marked sentences last. */
-export function lessonTasks(exercises: Exercise[], moreTyping: boolean): Task[] {
-  const format = (e: Exercise): Format => {
-    if (e.type === "order") return "order"
-    if (e.type === "cloze" || e.type === "dialogue-choice") return "choose"
-    if (!moreTyping && !e.typed) return "choose"
-    return e.type === "inflect" ? "gap" : "type"
-  }
-  const tasks = exercises.map((e) => ({ item: exerciseItem(e), format: format(e) }))
-  if (moreTyping) return tasks
-  const typed = (x: Task) => x.format === "type" || x.format === "gap"
-  return [...tasks.filter((x) => !typed(x)), ...tasks.filter(typed)]
+/** In lessons most is chosen; only marked sentences are typed. */
+export function lessonFormat(e: Exercise, moreTyping: boolean): Format {
+  if (e.type === "order") return "order"
+  if (e.type === "cloze" || e.type === "dialogue-choice") return "choose"
+  if (!moreTyping && !e.typed) return "choose"
+  return e.type === "inflect" ? "gap" : "type"
 }
 
 /** The format under which attempts from before formats existed are counted. */
@@ -137,7 +132,7 @@ export interface CardView extends BaseView {
   kind: "card"
   is: string
   de: string
-  gender?: string
+  gender?: "m" | "f" | "n"
   recall: boolean
 }
 export type View = ChoiceView | TypedView | OrderView | CardView
@@ -191,11 +186,10 @@ export function wordOptions(word: Word, words: Word[], rng: Rng): string[] {
 
 export function present({ item, format, recall = false }: Task, words: Word[], rng: Rng): View {
   if (item.kind === "word") {
-    const { is, de, pos } = item.word
+    const { is, de } = item.word
     const explanation = `${is} = ${de}`
     if (format === "card") {
-      const gender = pos.startsWith("noun-") ? `${pos.slice(5)}.` : undefined
-      return { kind: "card", instruction: "card", explanation, is, de, gender, recall }
+      return { kind: "card", instruction: "card", explanation, is, de, gender: nounGender(item.word), recall }
     }
     if (format === "choose") {
       return { kind: "choice", instruction: "word", explanation, de, accepted: [is], ...mixed(is, wordOptions(item.word, words, rng), rng) }

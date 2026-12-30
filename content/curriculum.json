@@ -14,7 +14,8 @@
      ],
      "grammar": [
       "pronunciation",
-      "personal-pronouns"
+      "personal-pronouns",
+      "gender"
      ],
      "words": [
       "halló|intj|hallo",
@@ -278,7 +279,7 @@
       "eiga|verb|besitzen, haben",
       "giftur|adj|verheiratet"
      ],
-     "notes": "Accusative singular without article, introduced with 'eiga' (Ég á bróður)."
+     "notes": "Accusative singular without article, introduced with 'eiga' (Ég á bróður). 'gender' (a1-01) explains what gender is; noun-gender shows how to recognise it by the ending."
     },
     {
      "id": "a1-08",

@@ -1,6 +1,6 @@
 "use client"
 
-import { useRef, useState, type ReactNode } from "react"
+import { Fragment, useRef, useState, type ReactNode } from "react"
 import { ArrowRightIcon } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -29,6 +29,13 @@ function ExerciseBody({ view, ...rest }: { view: View; done: boolean; onResult: 
   }
 }
 
+/** A screen without an answer to record, such as a dialogue. */
+export interface StaticStep {
+  key: string
+  render: (onDone: () => void) => ReactNode
+}
+const isTask = (entry: Task | StaticStep): entry is Task => "item" in entry
+
 const NO_WORDS: Word[] = []
 
 /** Runs through exercises one by one; missed ones come back once at the end. */
@@ -38,7 +45,7 @@ export function ExerciseRunner({
   words = NO_WORDS,
   summary,
 }: {
-  tasks: Task[]
+  tasks: (Task | StaticStep)[]
   mode: "lesson" | "review"
   /** Vocabulary from which wrong options for single words are drawn. */
   words?: Word[]
@@ -46,7 +53,8 @@ export function ExerciseRunner({
   summary: (firstTry: number, total: number, restart: () => void) => ReactNode
 }) {
   // Options are shuffled when a task joins the queue, and stay put afterwards.
-  const enqueue = (task: Task) => ({ task, view: present(task, words, Math.random) })
+  const enqueue = (entry: Task | StaticStep) =>
+    isTask(entry) ? { task: entry, view: present(entry, words, Math.random) } : { step: entry }
   const [queue, setQueue] = useState(() => tasks.map(enqueue))
   const [index, setIndex] = useState(0)
   const [result, setResult] = useState<Result | null>(null)
@@ -63,7 +71,16 @@ export function ExerciseRunner({
   }
 
   const current = queue[index]
-  if (!current) return summary(firstTry, tasks.length, restart)
+  if (!current) return summary(firstTry, tasks.filter(isTask).length, restart)
+  const progress = <Progress value={(index / queue.length) * 100} aria-label={t.exercise.progress(index + 1, queue.length)} />
+  if (current.step) {
+    return (
+      <div className="flex flex-col gap-4">
+        {progress}
+        <Fragment key={current.step.key}>{current.step.render(() => setIndex(index + 1))}</Fragment>
+      </div>
+    )
+  }
   const { task, view } = current
   const { item, format } = task
   const isRepeat = index >= tasks.length
@@ -113,7 +130,7 @@ export function ExerciseRunner({
 
   return (
     <div className="flex flex-col gap-4">
-      <Progress value={(index / queue.length) * 100} aria-label={t.exercise.progress(index + 1, queue.length)} />
+      {progress}
       <Card key={index} data-format={format} data-item={item.id}>
         <CardHeader>
           <CardTitle>{t.exercise.instruction[view.instruction]}</CardTitle>

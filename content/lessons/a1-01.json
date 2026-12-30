@@ -130,9 +130,9 @@
         "de": "Guten Tag!"
       },
       "options": [
-        "Góða nótt!",
+        "Bless!",
         "Góðan daginn!",
-        "Nei, takk."
+        "Takk!"
       ],
       "answer": 1,
       "explanation": "Einen Gruß erwiderst du einfach mit demselben Gruß. „Góða nótt“ sagt man nur vor dem Schlafengehen."
@@ -150,9 +150,8 @@
         "word": "daginn",
         "lemma": "dagur",
         "wrong": [
-          "dagur",
           "dagurinn",
-          "nótt"
+          "dagar"
         ]
       }
     },
@@ -218,9 +217,9 @@
       "gap": {
         "word": "þú",
         "wrong": [
-          "hún",
-          "hann",
-          "ég"
+          "ég",
+          "þig",
+          "þér"
         ]
       }
     },
@@ -236,8 +235,7 @@
         "word": "Ég",
         "wrong": [
           "Hún",
-          "Hann",
-          "Það"
+          "Hann"
         ]
       }
     },
@@ -252,9 +250,8 @@
       "gap": {
         "word": "Hvar",
         "wrong": [
-          "Hvað",
-          "Hver",
-          "Hér"
+          "Hér",
+          "Hún"
         ]
       }
     },
@@ -291,8 +288,8 @@
         "word": "hann",
         "wrong": [
           "hún",
-          "það",
-          "ég"
+          "ég",
+          "þú"
         ]
       }
     },
@@ -306,7 +303,7 @@
       "options": [
         "Allt gott, takk.",
         "Já, ég er hér.",
-        "Góða nótt."
+        "Bless!"
       ],
       "answer": 0,
       "explanation": "„Hvað segir þú (gott)?“ ist die häufigste Art, nach dem Befinden zu fragen. Die übliche Antwort ist „Allt gott“ oder „Allt fínt“."
@@ -314,7 +311,7 @@
     {
       "id": "a1-01-e12",
       "type": "translate",
-      "de": "Alles gut, danke. Und du?",
+      "de": "Alles gut, danke. Und dir?",
       "accepted": [
         "Allt gott, takk. En þú?",
         "Allt fínt, takk. En þú?",
@@ -359,9 +356,83 @@
       "gap": {
         "word": "hvar",
         "wrong": [
-          "hver",
-          "hvað",
-          "hér"
+          "hér",
+          "hann",
+          "hún"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e15",
+      "type": "translate",
+      "de": "Anna und Jón sind hier.",
+      "accepted": [
+        "Anna og Jón eru hér.",
+        "Anna og Jón eru hérna."
+      ],
+      "gap": {
+        "word": "eru",
+        "lemma": "vera",
+        "wrong": [
+          "er",
+          "ert",
+          "erum"
+        ]
+      },
+      "explanation": "Bei mehreren Personen heißt es „eru“."
+    },
+    {
+      "id": "a1-01-e16",
+      "type": "translate",
+      "de": "Das ist gut.",
+      "accepted": [
+        "Það er gott.",
+        "Þetta er gott."
+      ],
+      "gap": {
+        "word": "gott",
+        "lemma": "góður",
+        "wrong": [
+          "góður",
+          "góð",
+          "góða"
+        ]
+      },
+      "explanation": "„Það“ ist sächlich, deshalb „gott“ wie in „allt gott“."
+    },
+    {
+      "id": "a1-01-e17",
+      "type": "inflect",
+      "text": "___ kvöld, Anna!",
+      "de": "Guten Abend, Anna!",
+      "explanation": "„Kvöld“ ist sächlich, deshalb „gott“. „Góðan“ passt zu männlichen, „góða“ zu weiblichen Wörtern.",
+      "lemma": "góður",
+      "accepted": [
+        "Gott"
+      ],
+      "gap": {
+        "word": "Gott",
+        "wrong": [
+          "Góðan",
+          "Góða"
+        ]
+      }
+    },
+    {
+      "id": "a1-01-e18",
+      "type": "inflect",
+      "text": "___, Jón!",
+      "de": "Willkommen, Jón!",
+      "explanation": "Jón ist ein Mann: „velkominn“ mit zwei n. Zu einer Frau sagst du „velkomin“ mit einem n.",
+      "lemma": "velkominn",
+      "accepted": [
+        "Velkominn"
+      ],
+      "gap": {
+        "word": "Velkominn",
+        "wrong": [
+          "Velkomin",
+          "Velkomið"
         ]
       }
     }
@@ -464,5 +535,590 @@
       "is": "Allt fínt, takk!",
       "de": "Alles bestens, danke!"
     }
-  }
+  },
+  "bites": [
+    {
+      "id": "hello",
+      "title": "Hallo!",
+      "can": "Du kannst jemanden begrüßen und dich verabschieden.",
+      "topic": "pronunciation",
+      "words": [
+        {
+          "id": "halló.intj"
+        },
+        {
+          "id": "hæ.intj"
+        },
+        {
+          "id": "góðan daginn.phrase"
+        },
+        {
+          "id": "bless.intj"
+        },
+        {
+          "id": "takk.intj"
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Hæ!",
+              "de": "Hi!"
+            }
+          ],
+          "question": "Hör dir „Hæ!“ an. Wie klingt das „æ“?",
+          "options": [
+            "Wie „ä“ in „Käse“",
+            "Wie „ai“ in „Mai“"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Hæ!",
+            "de": "Hi!"
+          },
+          "rule": "„Æ“ klingt immer wie „ai“ in „Mai“.",
+          "note": "Auf Isländisch duzen sich fast alle, auch Fremde."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e01"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e02"
+        }
+      ]
+    },
+    {
+      "id": "you-and-me",
+      "title": "Ich und du",
+      "can": "Du kannst sagen, wer du bist, und nachfragen.",
+      "topic": "personal-pronouns",
+      "words": [
+        {
+          "id": "ég.pron",
+          "example": {
+            "is": "Ég er Anna.",
+            "de": "Ich bin Anna."
+          }
+        },
+        {
+          "id": "þú.pron",
+          "example": {
+            "is": "Þú ert Jón.",
+            "de": "Du bist Jón."
+          }
+        },
+        {
+          "id": "vera.verb",
+          "example": {
+            "is": "Ert þú Jón?",
+            "de": "Bist du Jón?"
+          }
+        },
+        {
+          "id": "já.intj",
+          "example": {
+            "is": "Já, ég er Jón.",
+            "de": "Ja, ich bin Jón."
+          }
+        },
+        {
+          "id": "nei.intj",
+          "example": {
+            "is": "Nei, ég er Anna.",
+            "de": "Nein, ich bin Anna."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Ég er Anna.",
+              "de": "Ich bin Anna."
+            },
+            {
+              "is": "Ert þú Jón?",
+              "de": "Bist du Jón?"
+            }
+          ],
+          "question": "Wie sagst du „Du bist Anna“?",
+          "options": [
+            "Þú er Anna.",
+            "Þú ert Anna."
+          ],
+          "optionsLang": "is",
+          "answer": 1,
+          "solution": {
+            "is": "Þú ert Anna.",
+            "de": "Du bist Anna."
+          },
+          "rule": "„Ich bin“ heißt „ég er“, „du bist“ heißt „þú ert“ mit -t."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e03"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e05"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e06"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e04"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "title": "Wo ist Anna?",
+      "can": "Du kannst fragen, wo jemand ist.",
+      "topic": "pronunciation",
+      "words": [
+        {
+          "id": "hann.pron",
+          "example": {
+            "is": "Hann er hér.",
+            "de": "Er ist hier."
+          }
+        },
+        {
+          "id": "hún.pron",
+          "example": {
+            "is": "Hún er hér.",
+            "de": "Sie ist hier."
+          }
+        },
+        {
+          "id": "hér.adv",
+          "example": {
+            "is": "Ég er hér.",
+            "de": "Ich bin hier."
+          }
+        },
+        {
+          "id": "hvar.adv",
+          "example": {
+            "is": "Hvar er Jón?",
+            "de": "Wo ist Jón?"
+          }
+        },
+        {
+          "id": "en.conj",
+          "example": {
+            "is": "Anna er hér en hvar er Jón?",
+            "de": "Anna ist hier, aber wo ist Jón?"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Hvar er Jón?",
+              "de": "Wo ist Jón?"
+            }
+          ],
+          "question": "Hör genau hin: Wie klingt „hv“ in „hvar“?",
+          "options": [
+            "Wie „w“ in „war“",
+            "Wie „qu“ in „Quatsch“"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Hvar er Anna?",
+            "de": "Wo ist Anna?"
+          },
+          "rule": "„Hv“ klingt am Wortanfang wie das deutsche „qu“: „kvar“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e07"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e08"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e10"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e14"
+        },
+        {
+          "type": "chat",
+          "from": 1,
+          "to": 2,
+          "you": "anna",
+          "wrong": {
+            "2": [
+              {
+                "is": "Já, þú ert Anna. En þú?",
+                "why": "„Þú ert“ heißt „du bist“. Von dir selbst sagst du „ég er“."
+              },
+              {
+                "is": "Nei, ég er Anna. En þú?",
+                "why": "„Nei“ heißt „nein“. Du willst „ja“ sagen: já."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e09"
+        }
+      ]
+    },
+    {
+      "id": "how-are-you",
+      "title": "Wie geht’s?",
+      "can": "Du kannst fragen, wie es jemandem geht, und antworten.",
+      "words": [
+        {
+          "id": "góður.adj",
+          "example": {
+            "is": "Hann er góður.",
+            "de": "Er ist gut."
+          }
+        },
+        {
+          "id": "hvað.pron",
+          "example": {
+            "is": "Hvað segir þú gott?",
+            "de": "Wie geht’s? (wörtlich: Was sagst du Gutes?)"
+          }
+        },
+        {
+          "id": "segja.verb",
+          "example": {
+            "is": "Hvað segir þú?",
+            "de": "Wie geht’s? (wörtlich: Was sagst du?)"
+          }
+        },
+        {
+          "id": "allur.pron",
+          "example": {
+            "is": "Allt gott, takk.",
+            "de": "Alles gut, danke."
+          }
+        },
+        {
+          "id": "fínn.adj",
+          "example": {
+            "is": "Allt fínt, takk.",
+            "de": "Alles bestens, danke."
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Hvað segir þú gott?",
+              "de": "Wie geht’s?"
+            },
+            {
+              "is": "Allt gott, takk. En þú?",
+              "de": "Alles gut, danke. Und dir?"
+            }
+          ],
+          "question": "Wie fragst du kurz zurück: „Und dir?“",
+          "options": [
+            "En þú?",
+            "Hvað þú?",
+            "Hvar þú?"
+          ],
+          "optionsLang": "is",
+          "answer": 0,
+          "solution": {
+            "is": "Allt fínt, takk. En þú?",
+            "de": "Alles bestens, danke. Und dir?"
+          },
+          "rule": "Mit „En þú?“ gibst du eine Frage an dich zurück. „En“ heißt hier „und“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e11"
+        },
+        {
+          "type": "chat",
+          "from": 5,
+          "to": 7,
+          "you": "anna",
+          "wrong": {
+            "6": [
+              {
+                "is": "Allt gott, takk. Hvar þú?",
+                "why": "„Hvar“ heißt „wo“. Die Gegenfrage lautet „En þú?“."
+              },
+              {
+                "is": "Já, ég er hér. En þú?",
+                "why": "Das heißt „Ja, ich bin hier“. Du willst sagen, dass alles gut ist: allt gott."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e12"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "Abend und Nacht",
+      "can": "Du kannst abends grüßen und gute Nacht sagen.",
+      "words": [
+        {
+          "id": "dagur.noun-m",
+          "example": {
+            "is": "Góðan dag!",
+            "de": "Guten Tag!"
+          }
+        },
+        {
+          "id": "kvöld.noun-n",
+          "example": {
+            "is": "Gott kvöld!",
+            "de": "Guten Abend!"
+          }
+        },
+        {
+          "id": "nótt.noun-f",
+          "example": {
+            "is": "Góða nótt, Jón!",
+            "de": "Gute Nacht, Jón!"
+          }
+        },
+        {
+          "id": "góða nótt.phrase"
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Góðan dag, Anna!",
+              "de": "Guten Tag, Anna!"
+            },
+            {
+              "is": "Gott kvöld, Anna!",
+              "de": "Guten Abend, Anna!"
+            },
+            {
+              "is": "Góða nótt, Anna!",
+              "de": "Gute Nacht, Anna!"
+            }
+          ],
+          "question": "Dreimal „gut“, dreimal anders. Wonach richtet sich die Form?",
+          "options": [
+            "Nach der Person, die du grüßt",
+            "Nach dem Geschlecht des Wortes dahinter"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Gott kvöld!",
+            "de": "Guten Abend!"
+          },
+          "rule": "Jedes Substantiv hat ein Geschlecht. „Gut“ passt sich an: góðan dag (männlich), góða nótt (weiblich), gott kvöld (sächlich).",
+          "note": "Das Geschlecht ist oft anders als im Deutschen: „Der Abend“ ist männlich, „kvöld“ ist sächlich."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e17"
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e13"
+        }
+      ],
+      "topic": "gender"
+    },
+    {
+      "id": "anna-and-jon",
+      "title": "Anna und Jón",
+      "can": "Du kannst über zwei Personen sprechen und jemanden willkommen heißen.",
+      "words": [
+        {
+          "id": "og.conj",
+          "example": {
+            "is": "Anna og Jón eru hér.",
+            "de": "Anna und Jón sind hier."
+          }
+        },
+        {
+          "id": "það.pron",
+          "example": {
+            "is": "Það er gott.",
+            "de": "Das ist gut."
+          }
+        },
+        {
+          "id": "velkominn.adj",
+          "example": {
+            "is": "Velkominn, Jón! Velkomin, Anna!",
+            "de": "Willkommen, Jón! Willkommen, Anna!"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "type": "words"
+        },
+        {
+          "type": "pairs"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Anna er hér.",
+              "de": "Anna ist hier."
+            },
+            {
+              "is": "Jón er hér.",
+              "de": "Jón ist hier."
+            },
+            {
+              "is": "Anna og Jón eru hér.",
+              "de": "Anna und Jón sind hier."
+            }
+          ],
+          "question": "Wann heißt es „eru“ statt „er“?",
+          "options": [
+            "Bei mehreren Personen",
+            "Bei Frauen",
+            "In Fragen"
+          ],
+          "optionsLang": "de",
+          "answer": 0,
+          "solution": {
+            "is": "Hvar eru Anna og Jón?",
+            "de": "Wo sind Anna und Jón?"
+          },
+          "rule": "Über eine Person sagst du „er“, über mehrere „eru“."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e16"
+        },
+        {
+          "type": "guess",
+          "examples": [
+            {
+              "is": "Velkominn, Jón!",
+              "de": "Willkommen, Jón!"
+            },
+            {
+              "is": "Velkomin, Anna!",
+              "de": "Willkommen, Anna!"
+            }
+          ],
+          "question": "Warum heißt es einmal „velkominn“ und einmal „velkomin“?",
+          "options": [
+            "Anna kommt öfter als Jón",
+            "Jón ist ein Mann, Anna eine Frau",
+            "Es sind nur zwei Schreibweisen"
+          ],
+          "optionsLang": "de",
+          "answer": 1,
+          "solution": {
+            "is": "Velkomin, Anna!",
+            "de": "Willkommen, Anna!"
+          },
+          "rule": "Hier zählt, wer gemeint ist, nicht ein Wort dahinter: „velkominn“ zu einem Mann, „velkomin“ zu einer Frau."
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e18"
+        },
+        {
+          "type": "chat",
+          "from": 3,
+          "to": 4,
+          "you": "jon",
+          "wrong": {
+            "3": [
+              {
+                "is": "Ég er Jón. Velkominn, Anna!",
+                "why": "„Velkominn“ sagst du zu einem Mann. Zu Anna sagst du „velkomin“."
+              },
+              {
+                "is": "Ég ert Jón. Velkomin, Anna!",
+                "why": "„Ert“ gehört zu „þú“. Es heißt „ég er“."
+              }
+            ]
+          }
+        },
+        {
+          "type": "exercise",
+          "id": "a1-01-e15"
+        }
+      ],
+      "topic": "gender"
+    },
+    {
+      "id": "together",
+      "title": "Alles zusammen",
+      "can": "Du kannst ein erstes kurzes Gespräch führen.",
+      "words": [],
+      "steps": [
+        {
+          "type": "dialogue"
+        },
+        {
+          "type": "speaking"
+        },
+        {
+          "type": "writing"
+        }
+      ]
+    }
+  ]
 }

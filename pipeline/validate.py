@@ -9,7 +9,7 @@ import sys
 from itertools import takewhile
 
 from common import (
-    analyses, bin_lemma, expand, load_curriculum, load_dir, POS_TO_OFL, tokenize,
+    analyses, bin_lemma, expand, guesses, load_curriculum, load_dir, POS_TO_OFL, tokenize,
 )
 
 PREPOSITIONS = {
@@ -205,6 +205,22 @@ def check_sentence(text, vocab, phrases, strict=True):
     return list(dict.fromkeys(errors))
 
 
+def exercise_texts(e):
+    kind = e["type"]
+    if kind in ("translate", "order", "listen"):
+        for i, a in enumerate(e["accepted"]):
+            # Alternatives may use words the course has not taught.
+            yield e["id"], a, i == 0
+    elif kind == "inflect":
+        for a in e["accepted"]:
+            yield e["id"], e["text"].replace("___", a), True
+    elif kind == "cloze":
+        yield e["id"], e["text"].replace("___", e["options"][e["answer"]]), True
+    else:
+        yield e["id"], e["line"]["is"], True
+        yield e["id"], e["options"][e["answer"]], True
+
+
 def lesson_texts(lesson):
     """(where, text, strict) for every Icelandic sentence the learner sees as correct."""
     for p in lesson["intro"]["phrases"]:
@@ -212,19 +228,14 @@ def lesson_texts(lesson):
     for l in lesson["dialogue"]["lines"]:
         yield "dialogue", l["is"], True
     for e in lesson["exercises"]:
-        kind = e["type"]
-        if kind in ("translate", "order", "listen"):
-            for i, a in enumerate(e["accepted"]):
-                # Alternatives may use words the course has not taught.
-                yield e["id"], a, i == 0
-        elif kind == "inflect":
-            for a in e["accepted"]:
-                yield e["id"], e["text"].replace("___", a), True
-        elif kind == "cloze":
-            yield e["id"], e["text"].replace("___", e["options"][e["answer"]]), True
-        else:
-            yield e["id"], e["line"]["is"], True
-            yield e["id"], e["options"][e["answer"]], True
+        yield from exercise_texts(e)
+    for b in lesson["bites"]:
+        for w in b["words"]:
+            if "example" in w:
+                yield w["id"], w["example"]["is"], True
+    for g in guesses(lesson):
+        for p in [*g["examples"], g["solution"]]:
+            yield "guess", p["is"], True
     yield "writing", lesson["writing"]["sample"]["is"], True
     for t in lesson["speaking"]["turns"]:
         yield "speaking", t["partner"]["is"], True
@@ -296,6 +307,125 @@ def add_words(entry, vocab, phrases):
             vocab.update((bin_lemma(w["is"], w["pos"]), ofl) for ofl in POS_TO_OFL[w["pos"]])
 
 
+def contains_word(text, word):
+    """Whether a sentence shows the headword, in whatever form."""
+    tokens = tokenize(text)
+    if word["pos"] == "phrase":
+        phrase = tokenize(word["is"])
+        return any(tokens[i:i + len(phrase)] == phrase for i in range(len(tokens)))
+    if word["pos"] == "pron" and word["is"] in SUBJECTS:
+        return word["is"] in tokens
+    lemma = bin_lemma(word["is"], word["pos"])
+    return any(l == lemma and o in POS_TO_OFL[word["pos"]] for t in tokens for l, o, _ in analyses(t))
+
+
+def shown_options(e):
+    """Wrong answers of an exercise that the learner gets to read."""
+    if "options" in e:
+        return [o for i, o in enumerate(e["options"]) if i != e["answer"]]
+    return e["gap"]["wrong"]
+
+
+def check_bites(lesson, words, vocab, phrases, asked=False):
+    """Small portions in a sound order. `vocab`, `phrases` and `asked` (the learner chose
+    a form for themselves) describe the state before the lesson."""
+    bites, errors = lesson["bites"], []
+    vocab, phrases = set(vocab), list(phrases)
+    exercises = {e["id"]: e for e in lesson["exercises"]}
+    lines = lesson["dialogue"]["lines"]
+    by_id = {f"{w['is']}.{w['pos']}": w for w in words}
+    names = {i for i, w in by_id.items() if w["pos"].startswith("name-")}
+    add_words({"words": [by_id[i] for i in names]}, vocab, phrases)
+
+    taught = [w["id"] for b in bites for w in b["words"]]
+    done = [s["id"] for b in bites for s in b["steps"] if s["type"] == "exercise"]
+    for kind, got, want in (("word", taught, set(by_id) - names), ("exercise", done, set(exercises))):
+        errors += [f"{kind} '{x}' is in no bite" for x in sorted(want - set(got))]
+        errors += [f"{kind} '{x}' is unknown" for x in sorted(set(got) - want)]
+        errors += [f"{kind} '{x}' is in several bites" for x in sorted({x for x in got if got.count(x) > 1})]
+    if errors:
+        return errors
+
+    tables = {(t["id"], i) for t in load_dir("grammar") for i, s in enumerate(t["sections"]) if "table" in s}
+    later = [by_id[w] for w in taught]
+    for b in bites:
+        def fail(message):
+            errors.append(f"bite '{b['id']}': {message}")
+        own = [by_id[w["id"]] for w in b["words"]]
+        add_words({"words": own}, vocab, phrases)
+        later = [w for w in later if w not in own]
+        in_phrases = {l for p in phrases for t in p for l, _, _ in analyses(t)}
+
+        def check_option(text):
+            for t in tokenize(text):
+                if not analyses(t):
+                    fail(f"unknown form '{t}' in option '{text}'")
+                elif any(w["is"] == t for w in later) or not any(
+                        (l, o) in vocab or l in in_phrases for l, o, _ in analyses(t)):
+                    fail(f"option uses '{t}' too early: {text}")
+
+        kinds = [s["type"] for s in b["steps"]]
+        if own and "words" not in kinds:
+            fail("new words are never shown")
+        practice = [i for i, k in enumerate(kinds) if k != "words"]
+        if "words" in kinds and practice and practice[0] < kinds.index("words"):
+            fail(f"'{kinds[practice[0]]}' comes before the words")
+        if later and set(kinds) & {"dialogue", "speaking", "writing"}:
+            fail("dialogue, speaking and writing need all words of the lesson")
+        for w, word in zip(b["words"], own):
+            if "example" not in w:
+                if word["pos"] not in ("phrase", "intj"):
+                    fail(f"'{word['is']}' needs an example")
+            elif not contains_word(w["example"]["is"], word):
+                fail(f"example does not show '{word['is']}'")
+        if len(b["words"]) > 5 or len(b["steps"]) > 10:
+            fail("too large")
+        texts = [w["example"]["is"] for w in b["words"] if "example" in w]
+        for i, s in enumerate(b["steps"]):
+            if s["type"] == "self":
+                if not {"words", "guess"} <= set(kinds[:i]):
+                    fail("'self' needs words and a guess before it")
+                asked = True
+            elif s["type"] == "table":
+                if (s["topic"], s["section"]) not in tables:
+                    fail(f"no table in {s['topic']}, section {s['section']}")
+            elif s["type"] == "exercise":
+                if not asked and any("{" in a for a in exercises[s["id"]].get("accepted", [])):
+                    fail(f"{s['id']} depends on the learner, who was not asked yet")
+                texts += [t for _, t, strict in exercise_texts(exercises[s["id"]]) if strict]
+                for o in shown_options(exercises[s["id"]]):
+                    check_option(o)
+            elif s["type"] == "guess":
+                texts += [p["is"] for p in [*s["examples"], s["solution"]]]
+                if s["answer"] >= len(s["options"]):
+                    fail("answer index out of range")
+                if len(s["rule"].split()) > 20:
+                    fail("rule is longer than 20 words")
+                for o in s["options"] if s["optionsLang"] == "is" else []:
+                    check_option(o)
+            elif s["type"] == "chat":
+                if not 0 <= s["from"] <= s["to"] < len(lines) or s["you"] not in lesson["dialogue"]["speakers"]:
+                    fail("chat refers to missing lines or speakers")
+                    continue
+                texts += [l["is"] for l in lines[s["from"]:s["to"] + 1]]
+                mine = {str(i) for i in range(s["from"], s["to"] + 1) if lines[i]["speaker"] == s["you"]}
+                if set(s["wrong"]) != mine:
+                    fail("chat needs wrong answers for exactly the learner's lines")
+                for i, options in s["wrong"].items():
+                    for o in options:
+                        if tokenize(o["is"]) == tokenize(lines[int(i)]["is"]):
+                            fail(f"wrong answer equals the line: {o['is']}")
+                        check_option(o["is"])
+        for text in texts:
+            for e in check_sentence(text, vocab, phrases):
+                fail(f"{e}  <- {text}")
+            # Plural pronouns share a lemma with the singular, so compare the words too.
+            for w in later:
+                if w["pos"] != "phrase" and w["is"] in tokenize(text):
+                    fail(f"'{w['is']}' comes later  <- {text}")
+    return list(dict.fromkeys(errors))
+
+
 def main():
     lessons = {l["id"]: l for l in load_dir("lessons")}
     topics = {t["id"] for t in load_dir("grammar")}
@@ -303,8 +433,13 @@ def main():
     builds = [(t["id"], e) for t in load_dir("grammar") for e in t.get("build", [])]
     first_lesson = {g: l["id"] for l in reversed(load_curriculum()) for g in l["grammar"]}
     vocab, phrases, errors, count = set(), [], [], 0
-    texts, unproven = [], []
+    texts, unproven, asked = [], [], False
     for entry in load_curriculum():
+        if entry["id"] in lessons:
+            errors += [f"{entry['id']}: {e}" for e in check_bites(lessons[entry["id"]], entry["words"], vocab, phrases, asked)]
+            asked |= any(s["type"] == "self" for b in lessons[entry["id"]]["bites"] for s in b["steps"])
+            errors += [f"{entry['id']}: missing grammar topic '{b['topic']}'"
+                       for b in lessons[entry["id"]]["bites"] if b.get("topic", "") not in topics | {""}]
         add_words(entry, vocab, phrases)
         for topic, e in builds:
             if e["id"][:5] != entry["id"]:

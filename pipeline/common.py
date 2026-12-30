@@ -86,3 +86,7 @@ def load_curriculum() -> list[dict]:
 
 def load_dir(name: str) -> list[dict]:
     return [json.loads(p.read_text()) for p in sorted((CONTENT / name).glob("*.json"))]
+
+
+def guesses(lesson: dict) -> list[dict]:
+    return [s for b in lesson.get("bites", []) for s in b["steps"] if s["type"] == "guess"]

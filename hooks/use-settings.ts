@@ -8,6 +8,6 @@ export function useSettings() {
   const stored = useLiveQuery(async () => (await db.settings.get("settings")) ?? null)
   return {
     settings: { ...DEFAULT_SETTINGS, ...stored },
-    isSet: stored === undefined ? undefined : stored !== null,
+    isSet: stored === undefined ? undefined : Boolean(stored?.gender),
   }
 }

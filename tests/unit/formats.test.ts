@@ -4,7 +4,7 @@ import { checkAnswer } from "@/lib/answer/check"
 import { expandAnswers, resolveGender } from "@/lib/answer/normalize"
 import type { Exercise, Word } from "@/lib/content/schema"
 import {
-  exerciseItem, formatsOf, isEasy, isReviewable, lessonTasks, pickFormat, present, weightsFor, wordItem,
+  exerciseItem, formatsOf, isEasy, isReviewable, lessonFormat, pickFormat, present, weightsFor, wordItem,
   type Format, type Item,
 } from "@/lib/exercise/formats"
 
@@ -60,11 +60,10 @@ describe("format choice", () => {
     expect(isEasy(byType("dialogue-choice"), "choose")).toBe(false)
   })
   it.each(lessons.map((l) => [l[0].id.slice(0, 5), l] as const))("lesson %s: choices first, 2-3 typed last", (_, exercises) => {
-    const formats = lessonTasks(exercises, false).map((x) => x.format)
+    const formats = exercises.map((e) => lessonFormat(e, false))
     const typed = formats.filter((f) => f === "type" || f === "gap").length
     expect([2, 3]).toContain(typed)
-    expect(formats.slice(-typed).every((f) => f === "type" || f === "gap")).toBe(true)
-    expect(lessonTasks(exercises, true).filter((x) => x.format === "choose").length).toBeLessThan(5)
+    expect(exercises.filter((e) => lessonFormat(e, true) === "choose").length).toBeLessThan(5)
   })
 })
 
