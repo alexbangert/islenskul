@@ -3,7 +3,10 @@ import json
 import re
 import sys
 
-from common import GENERATED, ROOT, bin_lemma, load_curriculum, load_dir, paradigm
+from common import (
+    GENERATED, ROOT, bin_lemma, load_dir, load_names, load_units, load_vocabulary, paradigm, word_id,
+)
+from drills import build_drills
 
 # Forms a beginner can plausibly produce; keeps the index small.
 KEEP = {
@@ -13,44 +16,36 @@ KEEP = {
 
 
 def main() -> int:
-    errors, words, index, seen = [], [], {}, {}
-    bites = {l["id"]: {w["id"]: b["id"] for b in l.get("bites", []) for w in b["words"]} for l in load_dir("lessons")}
-    show_feminine = False
-    for lesson in load_curriculum():
-        show_feminine |= "predicate-adjectives" in lesson["grammar"]
-        for w in lesson["words"]:
-            key = (w["is"], w["pos"])
-            if key in seen:
-                errors.append(f"{lesson['id']}: duplicate {key}, first in {seen[key]}")
-            seen[key] = lesson["id"]
-            bin_id = None
-            if w["pos"] != "phrase":
-                found = paradigm(*key)
-                if not found:
-                    errors.append(f"{lesson['id']}: not in BÍN: {key}")
+    errors, words, index = [], [], {}
+    vocabulary = {word_id(w): w for w in load_vocabulary()["words"]}
+    taught = []
+    for stage, unit in load_units():
+        for entry in unit["words"]:
+            if entry["id"] not in vocabulary:
+                errors.append(f"{unit['id']}: not in the vocabulary: {entry['id']}")
+                continue
+            taught.append((stage["id"], unit["id"], vocabulary[entry["id"]]))
+    for stage, unit, w in [*taught, *((None, None, n) for n in load_names())]:
+        found = paradigm(w["is"], w["pos"])
+        if not found:
+            errors.append(f"not in BÍN: {word_id(w)}")
+            continue
+        keep = KEEP.get(w["pos"])
+        for _, forms in found:
+            for form, tag in forms:
+                if keep and not keep.match(tag):
                     continue
-                bin_id = found[0][0]
-                keep = KEEP.get(w["pos"])
-                for _, forms in found:
-                    for form, tag in forms:
-                        if keep and not keep.match(tag):
-                            continue
-                        entry = [bin_lemma(*key), tag]
-                        bucket = index.setdefault(form.lower(), [])
-                        if entry not in bucket:
-                            bucket.append(entry)
-            word = {"id": f"{w['is']}.{w['pos']}", **w, "lesson": lesson["id"], "binId": bin_id}
-            if bite := bites.get(lesson["id"], {}).get(word["id"]):
-                word["bite"] = bite
-            if show_feminine and w["pos"] == "adj":
-                feminine = next((f for f, tag in found[0][1] if tag == "FSB-KVK-NFET"), None)
-                if feminine and feminine != w["is"]:
-                    word["feminine"] = feminine
-            words.append(word)
+                entry = [bin_lemma(w["is"], w["pos"]), tag]
+                bucket = index.setdefault(form.lower(), [])
+                if entry not in bucket:
+                    bucket.append(entry)
+        if stage:
+            words.append({"id": word_id(w), "is": w["is"], "pos": w["pos"], "de": w["de"], "level": w["level"],
+                          "stage": stage, "unit": unit})
+    drills = build_drills()
 
     topics = load_dir("grammar")
     for topic in topics:
-        topic.setdefault("build", [])
         for section in topic["sections"]:
             table = section.get("table")
             if not table:
@@ -61,11 +56,12 @@ def main() -> int:
     GENERATED.mkdir(exist_ok=True)
     (ROOT / "public/data").mkdir(parents=True, exist_ok=True)
     dump(GENERATED / "words.json", words)
-    dump(GENERATED / "grammar.json", topics)
+    dump(GENERATED / "drills.json", drills)
+    dump(GENERATED / "grammar.json", sorted(topics, key=lambda t: t["order"]))
     (ROOT / "public/data/form-index.json").write_text(
         json.dumps(index, ensure_ascii=False, separators=(",", ":"))
     )
-    print(f"{len(words)} words, {len(index)} forms, {len(topics)} grammar topics")
+    print(f"{len(words)} words, {len(index)} forms, {sum(len(d["exercises"]) for d in drills)} drill sentences, {len(topics)} grammar topics")
     for e in errors:
         print("ERROR", e)
     return 1 if errors else 0

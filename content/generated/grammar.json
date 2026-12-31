@@ -1,104 +1,60 @@
 [
  {
   "id": "gender",
+  "order": 1,
+  "skill": "gender",
   "title": "Männlich, weiblich, sächlich",
-  "summary": "Jedes Substantiv hat ein Geschlecht, und andere Wörter richten sich danach.",
+  "summary": "Jedes Nomen hat ein Geschlecht. Es bestimmt, wie das Wort sich verändert.",
   "sections": [
    {
-    "heading": "Wörter haben ein Geschlecht",
+    "heading": "Hann, hún, það",
     "paragraphs": [
-     "Wie im Deutschen ist jedes Substantiv männlich, weiblich oder sächlich. Lerne es am besten gleich mit, denn oft ist es anders als im Deutschen: „Der Abend“ ist männlich, „kvöld“ ist sächlich.",
-     "Einen Artikel wie „der, die, das“ siehst du vor dem Wort nicht. Du merkst das Geschlecht aber an den Wörtern, die sich anpassen, zum Beispiel an „gut“.",
-     "In Grüßen stehen „góðan“ und „góða“ im Akkusativ. Nach „sein“ heißt es góður, góð, gott."
+     "Männliche Wörter ersetzt du durch „hann“, weibliche durch „hún“, sächliche durch „það“. Das gilt auch für Dinge.",
+     "Einen Artikel wie „der, die, das“ siehst du vor dem Wort nicht. Lerne das Geschlecht deshalb gleich mit."
     ],
     "table": {
-     "title": "Dreimal „gut“",
+     "title": "Womit du ein Wort ersetzt",
      "columns": [
-      "",
-      "männlich",
-      "weiblich",
-      "sächlich"
+      "Geschlecht",
+      "Beispiel",
+      "Pronomen"
      ],
      "rows": [
       {
-       "label": "Wort",
+       "label": "männlich",
        "cells": [
         {
-         "text": "dagur",
+         "text": "hestur",
          "quiz": false
         },
         {
-         "text": "nótt",
-         "quiz": false
-        },
-        {
-         "text": "kvöld",
-         "quiz": false
+         "text": "hann",
+         "quiz": true
         }
        ]
       },
       {
-       "label": "Gruß",
+       "label": "weiblich",
        "cells": [
         {
-         "text": "Góðan dag!",
+         "text": "bók",
          "quiz": false
         },
         {
-         "text": "Góða nótt!",
-         "quiz": false
-        },
-        {
-         "text": "Gott kvöld!",
-         "quiz": false
+         "text": "hún",
+         "quiz": true
         }
        ]
-      }
-     ]
-    },
-    "examples": [
-     {
-      "is": "Góðan dag!",
-      "de": "Guten Tag!"
-     },
-     {
-      "is": "Góða nótt!",
-      "de": "Gute Nacht!"
-     },
-     {
-      "is": "Gott kvöld!",
-      "de": "Guten Abend!"
-     }
-    ]
-   },
-   {
-    "heading": "Bei Personen zählt die Person",
-    "paragraphs": [
-     "Sprichst du eine Person an oder beschreibst sie, richtet sich das Adjektiv danach, wer gemeint ist.",
-     "Ein Substantiv behält dagegen sein Geschlecht. „Læknir“ ist als Wort männlich und bleibt gleich, egal ob ein Mann oder eine Frau gemeint ist."
-    ],
-    "table": {
-     "title": "velkominn (willkommen)",
-     "columns": [
-      "",
-      "männlich",
-      "weiblich",
-      "sächlich"
-     ],
-     "rows": [
+      },
       {
-       "label": "Singular",
+       "label": "sächlich",
        "cells": [
         {
-         "text": "velkominn",
-         "quiz": true
+         "text": "hús",
+         "quiz": false
         },
         {
-         "text": "velkomin",
-         "quiz": true
-        },
-        {
-         "text": "velkomið",
+         "text": "það",
          "quiz": true
         }
        ]
@@ -107,434 +63,429 @@
     },
     "examples": [
      {
-      "is": "Velkominn, Jón!",
-      "de": "Willkommen, Jón!"
+      "is": "Þetta er bók. Hún er hér.",
+      "de": "Das ist ein Buch. Es ist hier."
      },
      {
-      "is": "Velkomin, Anna!",
-      "de": "Willkommen, Anna!"
-     },
-     {
-      "is": "Anna er læknir.",
-      "de": "Anna ist Ärztin."
+      "is": "Þetta er hestur. Hann er hér.",
+      "de": "Das ist ein Pferd. Es ist hier."
      }
     ]
    },
    {
-    "heading": "Wozu gibt es die sächliche Form?",
+    "heading": "Das deutsche Geschlecht hilft nicht",
     "paragraphs": [
-     "Sächlich steht bei sächlichen Wörtern, bei „það“ (es, das) und bei „allt“ (alles).",
-     "Auch für gemischte Gruppen nimmst du die sächliche Form: Anna und Jón zusammen sind „þau“."
+     "„Der Kuchen“ ist männlich, „kaka“ ist weiblich. „Das Pferd“ ist sächlich, „hestur“ ist männlich. Verlass dich lieber auf die Endung."
     ],
     "examples": [
      {
-      "is": "Það er gott.",
-      "de": "Das ist gut."
-     },
-     {
-      "is": "Allt gott, takk.",
-      "de": "Alles gut, danke."
-     },
-     {
-      "is": "Þau eru hér.",
-      "de": "Sie sind hier. (Anna und Jón)"
+      "is": "Þetta er kaka. Hún er hér.",
+      "de": "Das ist ein Kuchen. Er ist hier."
      }
     ]
    }
   ],
   "pitfalls": [
    {
-    "wrong": "Góðan kvöld!",
-    "right": "Gott kvöld!",
-    "why": "„Kvöld“ ist sächlich, auch wenn „der Abend“ männlich ist."
-   },
-   {
-    "wrong": "Velkominn, Anna!",
-    "right": "Velkomin, Anna!",
-    "why": "Zu einer Frau sagst du „velkomin“ mit einem n."
+    "wrong": "Þetta er bók. Það er hér.",
+    "right": "Þetta er bók. Hún er hér.",
+    "why": "„Bók“ ist weiblich, auch wenn „das Buch“ sächlich ist."
    }
-  ],
-  "build": []
+  ]
  },
  {
-  "id": "nominative",
-  "title": "Der Nominativ",
-  "summary": "Wer ist wer? Im Nominativ stehen das Subjekt und alles, was du mit „sein“ gleichsetzt.",
+  "id": "noun-patterns",
+  "order": 2,
+  "title": "Fünf Muster für Nomen",
+  "summary": "An der Endung erkennst du oft das Geschlecht und wie sich das Wort verändert.",
   "sections": [
    {
-    "heading": "Zweimal Nominativ",
+    "heading": "Die Endung verrät viel",
     "paragraphs": [
-     "Der Nominativ antwortet auf „Wer oder was?“. Er ist die Form, die im Wörterbuch steht.",
-     "Nach „vera“ (sein) steht auch das zweite Substantiv im Nominativ, genau wie im Deutschen: Wer ist sie? Eine Lehrerin.",
-     "Ein Wort für „ein“ oder „eine“ gibt es nicht. „Kona“ heißt „Frau“ und auch „eine Frau“."
+     "Diese fünf Muster decken sehr viele Alltagswörter ab. Es gibt Ausnahmen, zum Beispiel „epli“: Es endet auf -i und ist trotzdem sächlich."
+    ],
+    "table": {
+     "title": "Muster und Beispiele",
+     "columns": [
+      "Muster",
+      "Geschlecht",
+      "Beispiele"
+     ],
+     "rows": [
+      {
+       "label": "-ur, -ll",
+       "cells": [
+        {
+         "text": "männlich",
+         "quiz": false
+        },
+        {
+         "text": "hestur, bíll",
+         "quiz": false
+        }
+       ]
+      },
+      {
+       "label": "-i",
+       "cells": [
+        {
+         "text": "männlich",
+         "quiz": false
+        },
+        {
+         "text": "penni, sími",
+         "quiz": false
+        }
+       ]
+      },
+      {
+       "label": "-a",
+       "cells": [
+        {
+         "text": "weiblich",
+         "quiz": false
+        },
+        {
+         "text": "kona, taska",
+         "quiz": false
+        }
+       ]
+      },
+      {
+       "label": "ohne Endung",
+       "cells": [
+        {
+         "text": "weiblich",
+         "quiz": false
+        },
+        {
+         "text": "bók, borg",
+         "quiz": false
+        }
+       ]
+      },
+      {
+       "label": "ohne Endung ",
+       "cells": [
+        {
+         "text": "sächlich",
+         "quiz": false
+        },
+        {
+         "text": "hús, borð",
+         "quiz": false
+        }
+       ]
+      }
+     ]
+    },
+    "examples": []
+   },
+   {
+    "heading": "Ohne Endung: mitlernen",
+    "paragraphs": [
+     "Bei „bók“ und „hús“ siehst du dem Wort das Geschlecht nicht an. Lerne solche Wörter immer zusammen mit ihrem Geschlecht."
     ],
     "examples": [
      {
-      "is": "Páll er vinur.",
-      "de": "Páll ist ein Freund."
+      "is": "Þetta er borg. Hún er hér.",
+      "de": "Das ist eine Stadt. Sie ist hier."
      },
      {
-      "is": "Þessi kona er læknir.",
-      "de": "Diese Frau ist Ärztin."
+      "is": "Þetta er borð. Það er hér.",
+      "de": "Das ist ein Tisch. Er ist hier."
+     }
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "wrong": "Þetta er epli. Hann er hér.",
+    "right": "Þetta er epli. Það er hér.",
+    "why": "„Epli“ endet auf -i, ist aber sächlich."
+   }
+  ]
+ },
+ {
+  "id": "nominative",
+  "order": 3,
+  "skill": "NFET",
+  "title": "Der Nominativ",
+  "summary": "Die Grundform. Sie steht für das Subjekt und nach „vera“ (sein).",
+  "sections": [
+   {
+    "heading": "Wer oder was ist das?",
+    "paragraphs": [
+     "Der Nominativ ist die Form aus dem Wörterbuch. Du brauchst ihn für das Subjekt und für das, was nach „er“ (ist) kommt."
+    ],
+    "examples": [
+     {
+      "is": "Þetta er hestur.",
+      "de": "Das ist ein Pferd."
+     },
+     {
+      "is": "Hér er bók.",
+      "de": "Hier ist ein Buch."
      }
     ]
    },
    {
-    "heading": "Einer oder mehrere",
+    "heading": "Kein Wort für „ein“",
     "paragraphs": [
-     "Bei mehreren Personen stehen Verb und Substantiv im Plural.",
-     "Männliche Substantive enden im Plural oft auf -ar oder -ir, weibliche auf -a oft auf -ur. „Maður“ und „nemandi“ sind unregelmäßig."
+     "„Ein“ und „eine“ gibt es nicht. „Hestur“ heißt „Pferd“ und „ein Pferd“."
+    ],
+    "examples": [
+     {
+      "is": "Þetta er kaka.",
+      "de": "Das ist ein Kuchen."
+     }
+    ]
+   },
+   {
+    "heading": "Fragen und verneinen",
+    "paragraphs": [
+     "In der Frage steht das Verb vorn. „Ekki“ heißt „nicht“ und steht hier auch für „kein“."
+    ],
+    "examples": [
+     {
+      "is": "Er þetta bíll?",
+      "de": "Ist das ein Auto?"
+     },
+     {
+      "is": "Þetta er ekki hús.",
+      "de": "Das ist kein Haus."
+     }
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "wrong": "Þetta er hest.",
+    "right": "Þetta er hestur.",
+    "why": "Nach „er“ (ist) steht der Nominativ, nicht der Akkusativ."
+   },
+   {
+    "wrong": "Þetta er konu.",
+    "right": "Þetta er kona.",
+    "why": "„Konu“ ist der Akkusativ. Nach „vera“ bleibt die Grundform."
+   }
+  ]
+ },
+ {
+  "id": "accusative",
+  "order": 4,
+  "skill": "ÞFET",
+  "title": "Der Akkusativ",
+  "summary": "Wen oder was? Das Objekt vieler Verben, zum Beispiel nach „sjá“, „eiga“ und „kaupa“.",
+  "sections": [
+   {
+    "heading": "Drei Verben mit Akkusativ",
+    "paragraphs": [
+     "Nach diesen Verben steht das, was du siehst, hast oder kaufst, im Akkusativ."
     ],
     "table": {
-     "title": "Personen im Nominativ",
+     "title": "sjá, eiga, kaupa",
      "columns": [
-      "Deutsch",
-      "Singular",
-      "Plural"
+      "Person",
+      "sehen",
+      "haben",
+      "kaufen"
      ],
      "rows": [
       {
-       "label": "Lehrer",
+       "label": "ég",
        "cells": [
         {
-         "text": "kennari",
+         "text": "sé",
          "quiz": true
         },
         {
-         "text": "kennarar",
+         "text": "á",
+         "quiz": true
+        },
+        {
+         "text": "kaupi",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Arzt",
+       "label": "þú",
        "cells": [
         {
-         "text": "læknir",
+         "text": "sérð",
          "quiz": true
         },
         {
-         "text": "læknar",
+         "text": "átt",
+         "quiz": true
+        },
+        {
+         "text": "kaupir",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Freund",
+       "label": "hann / hún / það",
        "cells": [
         {
-         "text": "vinur",
+         "text": "sér",
          "quiz": true
         },
         {
-         "text": "vinir",
+         "text": "á",
+         "quiz": true
+        },
+        {
+         "text": "kaupir",
+         "quiz": true
+        }
+       ]
+      }
+     ]
+    },
+    "examples": [
+     {
+      "is": "Ég sé hest.",
+      "de": "Ich sehe ein Pferd."
+     },
+     {
+      "is": "Hún á bók.",
+      "de": "Sie hat ein Buch."
+     },
+     {
+      "is": "Ég kaupi köku.",
+      "de": "Ich kaufe einen Kuchen."
+     }
+    ]
+   },
+   {
+    "heading": "So verändert sich das Nomen",
+    "paragraphs": [
+     "Sächliche Wörter und weibliche ohne Endung bleiben gleich. Bei den anderen ändert sich die Endung.",
+     "Kommt dabei ein -u ans Ende und ist der Vokal davor ein a, wird er zu ö: kaka, köku."
+    ],
+    "table": {
+     "title": "Vom Nominativ zum Akkusativ",
+     "columns": [
+      "Muster",
+      "Nominativ",
+      "Akkusativ"
+     ],
+     "rows": [
+      {
+       "label": "männlich, -ur",
+       "cells": [
+        {
+         "text": "hestur",
+         "quiz": true
+        },
+        {
+         "text": "hest",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Schüler",
+       "label": "männlich, -ll",
        "cells": [
         {
-         "text": "nemandi",
+         "text": "bíll",
          "quiz": true
         },
         {
-         "text": "nemendur",
+         "text": "bíl",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Mann",
+       "label": "männlich, -i",
        "cells": [
         {
-         "text": "maður",
+         "text": "penni",
          "quiz": true
         },
         {
-         "text": "menn",
+         "text": "penna",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Freundin",
-       "cells": [
-        {
-         "text": "vinkona",
-         "quiz": true
-        },
-        {
-         "text": "vinkonur",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "Frau",
+       "label": "weiblich, -a",
        "cells": [
         {
          "text": "kona",
          "quiz": true
         },
         {
-         "text": "konur",
+         "text": "konu",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "weiblich, -a mit a davor",
+       "cells": [
+        {
+         "text": "kaka",
+         "quiz": true
+        },
+        {
+         "text": "köku",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "weiblich ohne Endung",
+       "cells": [
+        {
+         "text": "bók",
+         "quiz": true
+        },
+        {
+         "text": "bók",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "sächlich",
+       "cells": [
+        {
+         "text": "hús",
+         "quiz": true
+        },
+        {
+         "text": "hús",
          "quiz": true
         }
        ]
       }
      ]
     },
-    "examples": [
-     {
-      "is": "Þau eru nemendur.",
-      "de": "Sie sind Schüler. (gemischte Gruppe)"
-     }
-    ]
+    "examples": []
    }
   ],
   "pitfalls": [
    {
-    "wrong": "Hún er ein kona.",
-    "right": "Hún er kona.",
-    "why": "Isländisch hat keinen unbestimmten Artikel."
+    "wrong": "Ég sé hestur.",
+    "right": "Ég sé hest.",
+    "why": "„Sjá“ verlangt den Akkusativ, und dabei fällt -ur weg."
    },
    {
-    "wrong": "Við erum læknir.",
-    "right": "Við erum læknar.",
-    "why": "Mehrere Personen brauchen den Plural."
-   }
-  ],
-  "build": [
-   {
-    "id": "a1-02-b01",
-    "type": "build",
-    "parts": [
-     "hún",
-     "vera",
-     "kennari"
-    ],
-    "de": "Sie ist Lehrerin.",
-    "accepted": [
-     "Hún er kennari."
-    ],
-    "explanation": "„Kennari“ gilt für Männer und Frauen und steht nach „vera“ im Nominativ.",
-    "gap": {
-     "word": "kennari",
-     "wrong": [
-      "kennara",
-      "kennarar"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b02",
-    "type": "build",
-    "parts": [
-     "Páll",
-     "vera",
-     "læknir"
-    ],
-    "de": "Páll ist Arzt.",
-    "accepted": [
-     "Páll er læknir."
-    ],
-    "explanation": "Subjekt und Beruf stehen beide im Nominativ, ohne Artikel.",
-    "gap": {
-     "word": "læknir",
-     "wrong": [
-      "lækni",
-      "læknar"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b03",
-    "type": "build",
-    "parts": [
-     "þú",
-     "vera",
-     "nemandi"
-    ],
-    "de": "Du bist Schüler.",
-    "accepted": [
-     "Þú ert nemandi."
-    ],
-    "explanation": "Zu „þú“ gehört „ert“. „Nemandi“ bleibt in der Grundform.",
-    "gap": {
-     "word": "ert",
-     "lemma": "vera",
-     "wrong": [
-      "er",
-      "eru",
-      "eruð"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b04",
-    "type": "build",
-    "parts": [
-     "þetta",
-     "vera",
-     "vinkona"
-    ],
-    "de": "Das ist eine Freundin.",
-    "accepted": [
-     "Þetta er vinkona."
-    ],
-    "explanation": "Für „eine“ gibt es kein eigenes Wort.",
-    "gap": {
-     "word": "vinkona",
-     "wrong": [
-      "vinkonu",
-      "vinkonur"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b05",
-    "type": "build",
-    "parts": [
-     "Anna",
-     "vera",
-     "líka",
-     "læknir"
-    ],
-    "de": "Anna ist auch Ärztin.",
-    "accepted": [
-     "Anna er líka læknir."
-    ],
-    "explanation": "„Líka“ steht direkt hinter dem Verb.",
-    "gap": {
-     "word": "er",
-     "lemma": "vera",
-     "wrong": [
-      "eru",
-      "ert",
-      "erum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b06",
-    "type": "build",
-    "parts": [
-     "við",
-     "vera",
-     "læknir"
-    ],
-    "de": "Wir sind Ärzte.",
-    "accepted": [
-     "Við erum læknar."
-    ],
-    "explanation": "Mehrere Personen: „erum“ und der Plural „læknar“.",
-    "gap": {
-     "word": "læknar",
-     "lemma": "læknir",
-     "wrong": [
-      "læknir",
-      "lækna",
-      "lækni"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b07",
-    "type": "build",
-    "parts": [
-     "þær",
-     "vera",
-     "vinkona"
-    ],
-    "de": "Sie sind Freundinnen.",
-    "accepted": [
-     "Þær eru vinkonur."
-    ],
-    "explanation": "Weibliche Substantive auf -a bilden den Plural oft auf -ur: vinkona, vinkonur.",
-    "gap": {
-     "word": "vinkonur",
-     "lemma": "vinkona",
-     "wrong": [
-      "vinkona",
-      "vinkonu",
-      "vinkonum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b08",
-    "type": "build",
-    "parts": [
-     "þeir",
-     "vera",
-     "kennari"
-    ],
-    "de": "Sie (zwei Männer) sind Lehrer.",
-    "accepted": [
-     "Þeir eru kennarar."
-    ],
-    "explanation": "Der Plural von „kennari“ ist „kennarar“.",
-    "gap": {
-     "word": "kennarar",
-     "lemma": "kennari",
-     "wrong": [
-      "kennari",
-      "kennara",
-      "kennurum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b09",
-    "type": "build",
-    "parts": [
-     "þessi",
-     "maður",
-     "vera",
-     "kennari"
-    ],
-    "de": "Dieser Mann ist Lehrer.",
-    "accepted": [
-     "Þessi maður er kennari."
-    ],
-    "explanation": "„Þessi maður“ ist das Subjekt, „kennari“ sagt, was er ist. Beides ist Nominativ.",
-    "gap": {
-     "word": "maður",
-     "wrong": [
-      "mann",
-      "menn",
-      "manni"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b10",
-    "type": "build",
-    "parts": [
-     "þessi",
-     "kona",
-     "vera",
-     "nemandi"
-    ],
-    "de": "Diese Frau ist Schülerin.",
-    "accepted": [
-     "Þessi kona er nemandi."
-    ],
-    "explanation": "„Þessi“ lautet im Nominativ Singular männlich und weiblich gleich. „Nemandi“ gilt für Männer und Frauen.",
-    "gap": {
-     "word": "kona",
-     "wrong": [
-      "konu",
-      "konur"
-     ]
-    }
+    "wrong": "Ég kaupi kaka.",
+    "right": "Ég kaupi köku.",
+    "why": "Aus -a wird -u, und das a in der Silbe davor wird zu ö."
    }
   ]
  },
  {
   "id": "personal-pronouns",
+  "order": 5,
   "title": "Personalpronomen",
   "summary": "Ich, du, er, sie, es – und drei verschiedene Wörter für „sie“ im Plural.",
   "sections": [
@@ -654,58 +605,102 @@
     "right": "Þau eru hér.",
     "why": "Gemischte Gruppen bekommen die sächliche Form."
    }
-  ],
-  "build": []
+  ]
  },
  {
-  "id": "predicate-adjectives",
-  "title": "Adjektive nach „sein“",
-  "summary": "Im Deutschen bleibt „müde“ nach „sein“ immer gleich. Im Isländischen richtet sich das Adjektiv nach Geschlecht und Zahl.",
+  "id": "verb-vera",
+  "order": 6,
+  "title": "Das Verb að vera (sein)",
+  "summary": "Das wichtigste Verb der Sprache. Es ist unregelmäßig, hat aber nur sechs Formen im Präsens.",
   "sections": [
    {
-    "heading": "Das Grundmuster",
+    "heading": "Konjugation im Präsens",
     "paragraphs": [
-     "Männlich Singular endet meist auf -ur, weiblich hat keine Endung, sächlich endet auf -t. Endet der Stamm auf einen Konsonanten und „t“ (þreytt, þyrst), sehen weiblich und sächlich gleich aus."
+     "Der Infinitiv heißt „að vera“; „að“ entspricht dem deutschen „zu“.",
+     "„Ég“ und „hann/hún/það“ teilen sich die Form „er“. Nur „þú“ hat im Singular eine eigene Form: „ert“."
     ],
     "table": {
-     "title": "veikur (krank)",
+     "title": "að vera im Präsens",
      "columns": [
-      "",
-      "männlich",
-      "weiblich",
-      "sächlich"
+      "Person",
+      "Pronomen",
+      "Verb"
      ],
      "rows": [
       {
-       "label": "Singular",
+       "label": "1. Singular",
        "cells": [
         {
-         "text": "veikur",
-         "quiz": true
+         "text": "ég",
+         "quiz": false
         },
         {
-         "text": "veik",
-         "quiz": true
-        },
-        {
-         "text": "veikt",
+         "text": "er",
          "quiz": true
         }
        ]
       },
       {
-       "label": "Plural",
+       "label": "2. Singular",
        "cells": [
         {
-         "text": "veikir",
-         "quiz": true
+         "text": "þú",
+         "quiz": false
         },
         {
-         "text": "veikar",
+         "text": "ert",
          "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "3. Singular",
+       "cells": [
+        {
+         "text": "hann / hún / það",
+         "quiz": false
         },
         {
-         "text": "veik",
+         "text": "er",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "1. Plural",
+       "cells": [
+        {
+         "text": "við",
+         "quiz": false
+        },
+        {
+         "text": "erum",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "2. Plural",
+       "cells": [
+        {
+         "text": "þið",
+         "quiz": false
+        },
+        {
+         "text": "eruð",
+         "quiz": true
+        }
+       ]
+      },
+      {
+       "label": "3. Plural",
+       "cells": [
+        {
+         "text": "þeir / þær / þau",
+         "quiz": false
+        },
+        {
+         "text": "eru",
          "quiz": true
         }
        ]
@@ -714,408 +709,64 @@
     },
     "examples": [
      {
-      "is": "Jón er veikur.",
-      "de": "Jón ist krank."
+      "is": "Ég er Anna.",
+      "de": "Ich bin Anna."
      },
      {
-      "is": "Anna er veik.",
-      "de": "Anna ist krank."
+      "is": "Við erum hér.",
+      "de": "Wir sind hier."
+     },
+     {
+      "is": "Eruð þið kennarar?",
+      "de": "Seid ihr Lehrer?"
      }
     ]
    },
    {
-    "heading": "Aus a wird ö",
+    "heading": "Kurzformen",
     "paragraphs": [
-     "Ein betontes „a“ im Stamm wird im weiblichen Singular und im sächlichen Plural zu „ö“. Diese Regel begegnet dir auch bei Substantiven wieder."
+     "In der Frage verschmilzt „ert þú“ zu „ertu“. Beides ist richtig; „ertu“ ist im Alltag häufiger."
     ],
-    "table": {
-     "title": "svangur (hungrig)",
-     "columns": [
-      "",
-      "männlich",
-      "weiblich",
-      "sächlich"
-     ],
-     "rows": [
-      {
-       "label": "Singular",
-       "cells": [
-        {
-         "text": "svangur",
-         "quiz": true
-        },
-        {
-         "text": "svöng",
-         "quiz": true
-        },
-        {
-         "text": "svangt",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "Plural",
-       "cells": [
-        {
-         "text": "svangir",
-         "quiz": true
-        },
-        {
-         "text": "svangar",
-         "quiz": true
-        },
-        {
-         "text": "svöng",
-         "quiz": true
-        }
-       ]
-      }
-     ]
-    },
     "examples": [
      {
-      "is": "Guðrún er svöng.",
-      "de": "Guðrún ist hungrig."
-     },
-     {
-      "is": "Þau eru svöng.",
-      "de": "Sie sind hungrig. (gemischte Gruppe)"
+      "is": "Ertu kennari?",
+      "de": "Bist du Lehrer?"
      }
     ]
    },
    {
-    "heading": "Adjektive auf -inn",
+    "heading": "Wofür du es brauchst",
     "paragraphs": [
-     "„Upptekinn“, „tilbúinn“ und „velkominn“ haben in der männlichen Einzahl zwei n, in der weiblichen eines."
-    ],
-    "table": {
-     "title": "tilbúinn (fertig, bereit)",
-     "columns": [
-      "",
-      "männlich",
-      "weiblich",
-      "sächlich"
-     ],
-     "rows": [
-      {
-       "label": "Singular",
-       "cells": [
-        {
-         "text": "tilbúinn",
-         "quiz": true
-        },
-        {
-         "text": "tilbúin",
-         "quiz": true
-        },
-        {
-         "text": "tilbúið",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "Plural",
-       "cells": [
-        {
-         "text": "tilbúnir",
-         "quiz": true
-        },
-        {
-         "text": "tilbúnar",
-         "quiz": true
-        },
-        {
-         "text": "tilbúin",
-         "quiz": true
-        }
-       ]
-      }
-     ]
-    },
-    "examples": [
-     {
-      "is": "Hann er tilbúinn.",
-      "de": "Er ist bereit."
-     },
-     {
-      "is": "Hún er tilbúin.",
-      "de": "Sie ist bereit."
-     }
-    ]
-   },
-   {
-    "heading": "Welche Form passt zu mir?",
-    "paragraphs": [
-     "Wenn du von dir sprichst, zählt dein eigenes Geschlecht. In den Einstellungen legst du fest, welche Form die App dir als Lösung zeigt. Als richtig gelten alle Formen. Manche nichtbinären Menschen verwenden die sächliche Form."
+     "Mit „vera“ sagst du, wer oder was jemand ist, wo jemand ist und wie es jemandem geht. Berufe stehen ohne Artikel."
     ],
     "examples": [
      {
-      "is": "Ég er þreyttur.",
-      "de": "Ich bin müde. (Mann)"
+      "is": "Hún er læknir.",
+      "de": "Sie ist Ärztin."
      },
      {
-      "is": "Ég er þreytt.",
-      "de": "Ich bin müde. (Frau)"
+      "is": "Hann er heima.",
+      "de": "Er ist zu Hause."
      }
     ]
    }
   ],
   "pitfalls": [
    {
-    "wrong": "Anna er þreyttur.",
-    "right": "Anna er þreytt.",
-    "why": "-ur ist die männliche Endung."
+    "wrong": "Ég ert Anna.",
+    "right": "Ég er Anna.",
+    "why": "„Ert“ gehört nur zu „þú“, auch wenn „er“ nach der dritten Person aussieht."
    },
    {
-    "wrong": "Anna og Jón eru þreyttir.",
-    "right": "Anna og Jón eru þreytt.",
-    "why": "Gemischte Gruppen stehen im sächlichen Plural."
-   }
-  ],
-  "build": [
-   {
-    "id": "a1-03-b01",
-    "type": "build",
-    "parts": [
-     "Anna",
-     "vera",
-     "svangur"
-    ],
-    "de": "Anna ist hungrig.",
-    "accepted": [
-     "Anna er svöng."
-    ],
-    "explanation": "Weiblich Singular: ohne Endung, und a wird zu ö.",
-    "gap": {
-     "word": "svöng",
-     "lemma": "svangur",
-     "wrong": [
-      "svangur",
-      "svangt",
-      "svangar"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b02",
-    "type": "build",
-    "parts": [
-     "Jón",
-     "vera",
-     "mjög",
-     "þreyttur"
-    ],
-    "de": "Jón ist sehr müde.",
-    "accepted": [
-     "Jón er mjög þreyttur."
-    ],
-    "explanation": "Männlich Singular: Die Grundform auf -ur passt.",
-    "gap": {
-     "word": "þreyttur",
-     "lemma": "þreyttur",
-     "wrong": [
-      "þreytt",
-      "þreyttir",
-      "þreyttar"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b03",
-    "type": "build",
-    "parts": [
-     "þessi",
-     "kona",
-     "vera",
-     "gamall"
-    ],
-    "de": "Diese Frau ist alt.",
-    "accepted": [
-     "Þessi kona er gömul."
-    ],
-    "explanation": "„Kona“ ist weiblich: gamall wird zu gömul.",
-    "gap": {
-     "word": "gömul",
-     "lemma": "gamall",
-     "wrong": [
-      "gamall",
-      "gamalt",
-      "gamlar"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b04",
-    "type": "build",
-    "parts": [
-     "þær",
-     "vera",
-     "svangur"
-    ],
-    "de": "Sie (zwei Frauen) sind hungrig.",
-    "accepted": [
-     "Þær eru svangar."
-    ],
-    "explanation": "Mehrere Frauen: Endung -ar.",
-    "gap": {
-     "word": "svangar",
-     "lemma": "svangur",
-     "wrong": [
-      "svangir",
-      "svöng",
-      "svangur"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b05",
-    "type": "build",
-    "parts": [
-     "þeir",
-     "vera",
-     "þyrstur"
-    ],
-    "de": "Sie (zwei Männer) sind durstig.",
-    "accepted": [
-     "Þeir eru þyrstir."
-    ],
-    "explanation": "Mehrere Männer: Endung -ir.",
-    "gap": {
-     "word": "þyrstir",
-     "lemma": "þyrstur",
-     "wrong": [
-      "þyrstur",
-      "þyrstar",
-      "þyrst"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b06",
-    "type": "build",
-    "parts": [
-     "Anna",
-     "og",
-     "Jón",
-     "vera",
-     "upptekinn"
-    ],
-    "de": "Anna und Jón sind beschäftigt.",
-    "accepted": [
-     "Anna og Jón eru upptekin."
-    ],
-    "explanation": "Gemischte Gruppen stehen im sächlichen Plural: upptekin.",
-    "gap": {
-     "word": "upptekin",
-     "lemma": "upptekinn",
-     "wrong": [
-      "uppteknir",
-      "uppteknar",
-      "upptekinn"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b07",
-    "type": "build",
-    "parts": [
-     "við",
-     "vera",
-     "tilbúinn"
-    ],
-    "de": "Wir sind bereit.",
-    "accepted": [
-     "Við erum {tilbúnir|tilbúnar|tilbúin}."
-    ],
-    "explanation": "Männer: tilbúnir, Frauen: tilbúnar, gemischt: tilbúin. Alle drei gelten als richtig.",
-    "gap": {
-     "word": "erum",
-     "lemma": "vera",
-     "wrong": [
-      "eru",
-      "eruð",
-      "er"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b08",
-    "type": "build",
-    "parts": [
-     "Guðrún",
-     "vera",
-     "ekki",
-     "veikur"
-    ],
-    "de": "Guðrún ist nicht krank.",
-    "accepted": [
-     "Guðrún er ekki veik."
-    ],
-    "explanation": "Weiblich Singular: veikur verliert die Endung -ur.",
-    "gap": {
-     "word": "veik",
-     "lemma": "veikur",
-     "wrong": [
-      "veikur",
-      "veikt",
-      "veikar"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b09",
-    "type": "build",
-    "parts": [
-     "þessi",
-     "kennari",
-     "vera",
-     "ungur"
-    ],
-    "de": "Dieser Lehrer ist jung.",
-    "accepted": [
-     "Þessi kennari er ungur."
-    ],
-    "explanation": "„Kennari“ ist als Wort männlich, also „ungur“.",
-    "gap": {
-     "word": "ungur",
-     "lemma": "ungur",
-     "wrong": [
-      "ung",
-      "ungt",
-      "ungir"
-     ]
-    }
-   },
-   {
-    "id": "a1-03-b10",
-    "type": "build",
-    "parts": [
-     "ég",
-     "vera",
-     "alltaf",
-     "hress"
-    ],
-    "de": "Ich bin immer munter.",
-    "accepted": [
-     "Ég er alltaf {hress|hress|hresst}."
-    ],
-    "explanation": "„Hress“ ist männlich und weiblich gleich, sächlich heißt es „hresst“.",
-    "gap": {
-     "word": "er",
-     "lemma": "vera",
-     "wrong": [
-      "ert",
-      "erum",
-      "eru"
-     ]
-    }
+    "wrong": "Við eru hér.",
+    "right": "Við erum hér.",
+    "why": "Die Wir-Form endet auf -um."
    }
   ]
  },
  {
   "id": "pronunciation",
+  "order": 7,
   "title": "Aussprache und Buchstaben",
   "summary": "Isländisch wird ziemlich regelmäßig ausgesprochen. Diese Buchstaben brauchst du zuerst.",
   "sections": [
@@ -1322,604 +973,6 @@
     "right": "Þú ert",
     "why": "þ ist ein eigener Buchstabe. Die App bietet ihn unter dem Eingabefeld an."
    }
-  ],
-  "build": []
- },
- {
-  "id": "questions-and-negation",
-  "title": "Fragen und Verneinung",
-  "summary": "Beides funktioniert fast wie im Deutschen.",
-  "sections": [
-   {
-    "heading": "Ja-Nein-Fragen",
-    "paragraphs": [
-     "Das Verb rückt an die erste Stelle, danach kommt das Subjekt."
-    ],
-    "examples": [
-     {
-      "is": "Er Anna læknir?",
-      "de": "Ist Anna Ärztin?"
-     },
-     {
-      "is": "Eruð þið hér?",
-      "de": "Seid ihr hier?"
-     }
-    ]
-   },
-   {
-    "heading": "Fragen mit Fragewort",
-    "paragraphs": [
-     "Das Fragewort steht vorn, dann das Verb, dann das Subjekt. Alle „hv-“ klingen wie „kv“."
-    ],
-    "table": {
-     "title": "Fragewörter",
-     "columns": [
-      "Isländisch",
-      "Deutsch"
-     ],
-     "rows": [
-      {
-       "label": "hver",
-       "cells": [
-        {
-         "text": "wer",
-         "quiz": false
-        }
-       ]
-      },
-      {
-       "label": "hvað",
-       "cells": [
-        {
-         "text": "was",
-         "quiz": false
-        }
-       ]
-      },
-      {
-       "label": "hvar",
-       "cells": [
-        {
-         "text": "wo",
-         "quiz": false
-        }
-       ]
-      },
-      {
-       "label": "hvernig",
-       "cells": [
-        {
-         "text": "wie",
-         "quiz": false
-        }
-       ]
-      }
-     ]
-    },
-    "examples": [
-     {
-      "is": "Hver er þetta?",
-      "de": "Wer ist das?"
-     },
-     {
-      "is": "Hvar er Jón?",
-      "de": "Wo ist Jón?"
-     }
-    ]
-   },
-   {
-    "heading": "Verneinung mit ekki",
-    "paragraphs": [
-     "„Ekki“ heißt „nicht“ und steht direkt hinter dem gebeugten Verb. Auch „kein“ drückst du damit aus. In Fragen steht „ekki“ hinter dem Subjekt."
-    ],
-    "examples": [
-     {
-      "is": "Ég er ekki kennari.",
-      "de": "Ich bin kein Lehrer."
-     },
-     {
-      "is": "Er hann ekki hér?",
-      "de": "Ist er nicht hier?"
-     }
-    ]
-   }
-  ],
-  "pitfalls": [
-   {
-    "wrong": "Ég ekki er kennari.",
-    "right": "Ég er ekki kennari.",
-    "why": "Erst das Verb, dann „ekki“."
-   },
-   {
-    "wrong": "Hver heitir þú?",
-    "right": "Hvað heitir þú?",
-    "why": "„Hver“ heißt „wer“."
-   }
-  ],
-  "build": [
-   {
-    "id": "a1-02-b11",
-    "type": "build",
-    "parts": [
-     "þú",
-     "vera",
-     "kennari"
-    ],
-    "de": "Bist du Lehrer?",
-    "accepted": [
-     "Ert þú kennari?"
-    ],
-    "explanation": "In der Frage steht das Verb vorn. „Ertu kennari?“ ist genauso richtig.",
-    "gap": {
-     "word": "Ert",
-     "lemma": "vera",
-     "wrong": [
-      "Er",
-      "Eruð",
-      "Eru"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b12",
-    "type": "build",
-    "parts": [
-     "Páll",
-     "vera",
-     "ekki",
-     "læknir"
-    ],
-    "de": "Páll ist kein Arzt.",
-    "accepted": [
-     "Páll er ekki læknir."
-    ],
-    "explanation": "„Kein“ ist hier einfach „ekki“, direkt hinter dem Verb.",
-    "gap": {
-     "word": "læknir",
-     "wrong": [
-      "lækni",
-      "læknar",
-      "lækna"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b13",
-    "type": "build",
-    "parts": [
-     "hvar",
-     "vera",
-     "Guðrún"
-    ],
-    "de": "Wo ist Guðrún?",
-    "accepted": [
-     "Hvar er Guðrún?"
-    ],
-    "explanation": "Fragewort, Verb, Subjekt: wie im Deutschen.",
-    "gap": {
-     "word": "Hvar",
-     "wrong": [
-      "Hver",
-      "Hvað",
-      "Hvernig"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b14",
-    "type": "build",
-    "parts": [
-     "þið",
-     "vera",
-     "nemandi"
-    ],
-    "de": "Seid ihr Schüler?",
-    "accepted": [
-     "Eruð þið nemendur?"
-    ],
-    "explanation": "Der Plural von „nemandi“ ist unregelmäßig: nemendur.",
-    "gap": {
-     "word": "nemendur",
-     "lemma": "nemandi",
-     "wrong": [
-      "nemandi",
-      "nemanda",
-      "nemendum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b15",
-    "type": "build",
-    "parts": [
-     "þeir",
-     "heita",
-     "hvað"
-    ],
-    "de": "Wie heißen sie (zwei Männer)?",
-    "accepted": [
-     "Hvað heita þeir?"
-    ],
-    "explanation": "Das Fragewort „hvað“ steht vorn, dann folgt das Verb.",
-    "gap": {
-     "word": "heita",
-     "lemma": "heita",
-     "wrong": [
-      "heitir",
-      "heitið",
-      "heitum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b16",
-    "type": "build",
-    "parts": [
-     "hún",
-     "heita",
-     "ekki",
-     "Anna"
-    ],
-    "de": "Sie heißt nicht Anna.",
-    "accepted": [
-     "Hún heitir ekki Anna."
-    ],
-    "explanation": "„Ekki“ steht hinter dem gebeugten Verb.",
-    "gap": {
-     "word": "heitir",
-     "lemma": "heita",
-     "wrong": [
-      "heiti",
-      "heita",
-      "heitið"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b17",
-    "type": "build",
-    "parts": [
-     "hann",
-     "vera",
-     "ekki",
-     "hér"
-    ],
-    "de": "Ist er nicht hier?",
-    "accepted": [
-     "Er hann ekki hér?",
-     "Er hann ekki hérna?"
-    ],
-    "explanation": "In der Frage steht „ekki“ hinter dem Subjekt.",
-    "gap": {
-     "word": "hann",
-     "wrong": [
-      "hana",
-      "hún",
-      "honum"
-     ]
-    }
-   },
-   {
-    "id": "a1-02-b18",
-    "type": "build",
-    "parts": [
-     "þessi",
-     "maður",
-     "vera",
-     "hver"
-    ],
-    "de": "Wer ist dieser Mann?",
-    "accepted": [
-     "Hver er þessi maður?"
-    ],
-    "explanation": "„Hver“ fragt nach dem Nominativ: Wer?",
-    "gap": {
-     "word": "Hver",
-     "wrong": [
-      "Hvar",
-      "Hvað",
-      "Hvernig"
-     ]
-    }
-   }
   ]
- },
- {
-  "id": "verb-heita",
-  "title": "Das Verb að heita (heißen)",
-  "summary": "Mit „heita“ nennst du Namen. Es zeigt zugleich typische Verbendungen.",
-  "sections": [
-   {
-    "heading": "Konjugation im Präsens",
-    "paragraphs": [
-     "Die Endungen -i, -ir, -ir, -um, -ið, -a findest du bei vielen Verben wieder, zum Beispiel später bei „læra“ (lernen).",
-     "Der Name steht im Nominativ, also in der Grundform."
-    ],
-    "table": {
-     "title": "að heita im Präsens",
-     "columns": [
-      "Person",
-      "Pronomen",
-      "Verb"
-     ],
-     "rows": [
-      {
-       "label": "1. Singular",
-       "cells": [
-        {
-         "text": "ég",
-         "quiz": false
-        },
-        {
-         "text": "heiti",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "2. Singular",
-       "cells": [
-        {
-         "text": "þú",
-         "quiz": false
-        },
-        {
-         "text": "heitir",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "3. Singular",
-       "cells": [
-        {
-         "text": "hann / hún / það",
-         "quiz": false
-        },
-        {
-         "text": "heitir",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "1. Plural",
-       "cells": [
-        {
-         "text": "við",
-         "quiz": false
-        },
-        {
-         "text": "heitum",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "2. Plural",
-       "cells": [
-        {
-         "text": "þið",
-         "quiz": false
-        },
-        {
-         "text": "heitið",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "3. Plural",
-       "cells": [
-        {
-         "text": "þeir / þær / þau",
-         "quiz": false
-        },
-        {
-         "text": "heita",
-         "quiz": true
-        }
-       ]
-      }
-     ]
-    },
-    "examples": [
-     {
-      "is": "Ég heiti Guðrún.",
-      "de": "Ich heiße Guðrún."
-     },
-     {
-      "is": "Hvað heita þeir?",
-      "de": "Wie heißen sie?"
-     }
-    ]
-   },
-   {
-    "heading": "Nach dem Namen fragen",
-    "paragraphs": [
-     "Isländisch fragt „Was heißt du?“, nicht „Wie heißt du?“."
-    ],
-    "examples": [
-     {
-      "is": "Hvað heitir þú?",
-      "de": "Wie heißt du?"
-     },
-     {
-      "is": "Hvað heitir hann?",
-      "de": "Wie heißt er?"
-     }
-    ]
-   }
-  ],
-  "pitfalls": [
-   {
-    "wrong": "Hvernig heitir þú?",
-    "right": "Hvað heitir þú?",
-    "why": "Das Fragewort ist „hvað“ (was)."
-   },
-   {
-    "wrong": "Ég heitir Jón.",
-    "right": "Ég heiti Jón.",
-    "why": "Nur du, er, sie und es bekommen -r."
-   }
-  ],
-  "build": []
- },
- {
-  "id": "verb-vera",
-  "title": "Das Verb að vera (sein)",
-  "summary": "Das wichtigste Verb der Sprache. Es ist unregelmäßig, hat aber nur sechs Formen im Präsens.",
-  "sections": [
-   {
-    "heading": "Konjugation im Präsens",
-    "paragraphs": [
-     "Der Infinitiv heißt „að vera“; „að“ entspricht dem deutschen „zu“.",
-     "„Ég“ und „hann/hún/það“ teilen sich die Form „er“. Nur „þú“ hat im Singular eine eigene Form: „ert“."
-    ],
-    "table": {
-     "title": "að vera im Präsens",
-     "columns": [
-      "Person",
-      "Pronomen",
-      "Verb"
-     ],
-     "rows": [
-      {
-       "label": "1. Singular",
-       "cells": [
-        {
-         "text": "ég",
-         "quiz": false
-        },
-        {
-         "text": "er",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "2. Singular",
-       "cells": [
-        {
-         "text": "þú",
-         "quiz": false
-        },
-        {
-         "text": "ert",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "3. Singular",
-       "cells": [
-        {
-         "text": "hann / hún / það",
-         "quiz": false
-        },
-        {
-         "text": "er",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "1. Plural",
-       "cells": [
-        {
-         "text": "við",
-         "quiz": false
-        },
-        {
-         "text": "erum",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "2. Plural",
-       "cells": [
-        {
-         "text": "þið",
-         "quiz": false
-        },
-        {
-         "text": "eruð",
-         "quiz": true
-        }
-       ]
-      },
-      {
-       "label": "3. Plural",
-       "cells": [
-        {
-         "text": "þeir / þær / þau",
-         "quiz": false
-        },
-        {
-         "text": "eru",
-         "quiz": true
-        }
-       ]
-      }
-     ]
-    },
-    "examples": [
-     {
-      "is": "Ég er Anna.",
-      "de": "Ich bin Anna."
-     },
-     {
-      "is": "Við erum hér.",
-      "de": "Wir sind hier."
-     },
-     {
-      "is": "Eruð þið vinir?",
-      "de": "Seid ihr Freunde?"
-     }
-    ]
-   },
-   {
-    "heading": "Kurzformen",
-    "paragraphs": [
-     "In der Frage verschmilzt „ert þú“ zu „ertu“. Beides ist richtig; „ertu“ ist im Alltag häufiger."
-    ],
-    "examples": [
-     {
-      "is": "Ertu kennari?",
-      "de": "Bist du Lehrer?"
-     }
-    ]
-   },
-   {
-    "heading": "Wofür du es brauchst",
-    "paragraphs": [
-     "Mit „vera“ sagst du, wer oder was jemand ist, wo jemand ist und wie es jemandem geht. Berufe stehen ohne Artikel."
-    ],
-    "examples": [
-     {
-      "is": "Hún er læknir.",
-      "de": "Sie ist Ärztin."
-     },
-     {
-      "is": "Hann er heima.",
-      "de": "Er ist zu Hause."
-     }
-    ]
-   }
-  ],
-  "pitfalls": [
-   {
-    "wrong": "Ég ert Anna.",
-    "right": "Ég er Anna.",
-    "why": "„Ert“ gehört nur zu „þú“, auch wenn „er“ nach der dritten Person aussieht."
-   },
-   {
-    "wrong": "Við eru hér.",
-    "right": "Við erum hér.",
-    "why": "Die Wir-Form endet auf -um."
-   }
-  ],
-  "build": []
  }
 ]

@@ -13,7 +13,6 @@ import { t } from "@/lib/strings"
 import { ChoiceExercise } from "./choice-exercise"
 import { Feedback, type Result } from "./feedback"
 import { FlashCard } from "./flash-card"
-import { OrderExercise } from "./order-exercise"
 import { TypedExercise } from "./typed-exercise"
 
 function ExerciseBody({ view, ...rest }: { view: View; done: boolean; onResult: (r: Result) => void }) {
@@ -22,14 +21,12 @@ function ExerciseBody({ view, ...rest }: { view: View; done: boolean; onResult: 
       return <TypedExercise view={view} {...rest} />
     case "choice":
       return <ChoiceExercise view={view} {...rest} />
-    case "order":
-      return <OrderExercise exercise={view.exercise} {...rest} />
     case "card":
       return <FlashCard view={view} onResult={rest.onResult} />
   }
 }
 
-/** A screen without an answer to record, such as a dialogue. */
+/** A screen without an answer to record, such as a table. */
 export interface StaticStep {
   key: string
   render: (onDone: () => void) => ReactNode
@@ -46,7 +43,7 @@ export function ExerciseRunner({
   summary,
 }: {
   tasks: (Task | StaticStep)[]
-  mode: "lesson" | "review"
+  mode: "unit" | "review"
   /** Vocabulary from which wrong options for single words are drawn. */
   words?: Word[]
   /** Shown at the end, given how many answers were right the first time. */
@@ -96,14 +93,13 @@ export function ExerciseRunner({
     saved.current = recordAttempt(
       {
         exerciseId: item.id,
-        lessonId: item.lessonId,
         type: item.kind === "word" ? "word" : item.exercise.type,
         format,
         verdict: r.verdict,
         tags: [...new Set(r.issues.map((i) => i.tag))],
       },
       mode,
-      isEasy(item, format)
+      { easy: isEasy(item, format), reviewed: item.reviewed }
     )
   }
 

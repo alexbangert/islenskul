@@ -2,32 +2,25 @@ import Dexie, { type EntityTable } from "dexie"
 import type { LearnerGender } from "./answer/normalize"
 import type { Verdict } from "./answer/check"
 import type { ErrorTag, ExerciseType, Word } from "./content/schema"
-import { isReviewable, type Format } from "./exercise/formats"
+import type { Format } from "./exercise/formats"
 import { dueIn, firstReview, nextReview, type ReviewState } from "./review"
 
 export interface Attempt {
   id: number
+  /** A word ("hestur.noun-m") or one of its skills ("hestur.noun-m:ÞFET"). */
   exerciseId: string
-  lessonId: string
   type: ExerciseType | "word"
-  /** Missing on attempts from before formats existed. */
-  format?: Format
+  format: Format
   verdict: Verdict
   tags: ErrorTag[]
   at: number
 }
 export interface Review extends ReviewState {
   id: string
-  lessonId: string
 }
-export interface LessonProgress {
-  lessonId: string
-  /** Position in the former seven-step view; kept so that old backups stay readable. */
-  step: number
-  completedAt?: number
-  /** Finished bites. */
-  bites?: string[]
-  text?: string
+export interface FinishedUnit {
+  id: string
+  at: number
 }
 export interface Report {
   id: number
@@ -43,22 +36,22 @@ export interface Settings {
   moreTyping: boolean
 }
 
-export const db = new Dexie("islenska") as Dexie & {
+export const db = new Dexie("islenskul") as Dexie & {
   attempts: EntityTable<Attempt, "id">
   reviews: EntityTable<Review, "id">
-  lessonProgress: EntityTable<LessonProgress, "lessonId">
+  finished: EntityTable<FinishedUnit, "id">
   reports: EntityTable<Report, "id">
   settings: EntityTable<StoredSettings, "id">
 }
 db.version(1).stores({
-  attempts: "++id, exerciseId, lessonId, at",
-  reviews: "id, lessonId, due",
-  lessonProgress: "lessonId",
+  attempts: "++id, exerciseId, at",
+  reviews: "id, due",
+  finished: "id",
   reports: "++id, exerciseId",
   settings: "id",
 })
 
-/** The form is missing until the learner has chosen one. */
+/** Only what the learner has changed. */
 export type StoredSettings = Pick<Settings, "id"> & Partial<Settings>
 
 export const DEFAULT_SETTINGS: Settings = { id: "settings", gender: "m", slow: false, moreTyping: false }
@@ -70,74 +63,61 @@ export async function saveSettings(patch: Partial<Settings>) {
   })
 }
 
-export async function saveProgress(
-  lessonId: string,
-  patch: Partial<LessonProgress>
-) {
-  // One transaction, so that saving text and step at once loses neither.
-  await db.transaction("rw", db.lessonProgress, async () => {
-    const current = (await db.lessonProgress.get(lessonId)) ?? { lessonId, step: 0 }
-    await db.lessonProgress.put({ ...current, ...patch })
-  })
-}
-
 export interface Outcome {
   exerciseId: string
-  lessonId: string
   type: ExerciseType | "word"
   format: Format
   verdict: Verdict
   tags: ErrorTag[]
 }
 
-/** Stores an attempt and moves the exercise through the review schedule. */
-export async function recordAttempt(outcome: Outcome, mode: "lesson" | "review", easy: boolean) {
+/** Stores an attempt and, if the item is reviewed at all, moves it through the schedule. */
+export async function recordAttempt(
+  outcome: Outcome,
+  mode: "unit" | "review",
+  { easy, reviewed }: { easy: boolean; reviewed: boolean }
+) {
   const now = Date.now()
   return db.transaction("rw", db.attempts, db.reviews, async () => {
     const attemptId = await db.attempts.add({ ...outcome, at: now })
-    const { exerciseId: id, lessonId } = outcome
+    if (!reviewed) return { attemptId, previous: undefined }
+    const { exerciseId: id } = outcome
     const review = await db.reviews.get(id)
     const correct = outcome.verdict !== "wrong"
     if (!review) {
-      await db.reviews.put({ id, lessonId, ...firstReview(now) })
+      await db.reviews.put({ id, ...firstReview(now) })
     } else if (mode === "review" || !correct) {
-      await db.reviews.put({ id, lessonId, ...nextReview(review, correct, now, easy) })
+      await db.reviews.put({ id, ...nextReview(review, correct, now, easy) })
     }
     return { attemptId, previous: review }
   })
 }
 
-/** Marks a bite as finished, and the lesson with its last one. */
-export async function completeBite(lessonId: string, bite: string, all: string[], words: Word[]) {
-  await db.transaction("rw", db.lessonProgress, async () => {
-    const current = (await db.lessonProgress.get(lessonId)) ?? { lessonId, step: 0 }
-    const bites = [...new Set([...(current.bites ?? []), bite])]
-    const completedAt = current.completedAt ?? (all.every((b) => bites.includes(b)) ? Date.now() : undefined)
-    await db.lessonProgress.put({ ...current, bites, ...(completedAt && { completedAt }) })
-  })
+/** Marks a unit as finished and schedules its words. */
+export async function completeUnit(id: string, words: Word[]) {
+  await db.finished.put({ id, at: Date.now() })
   await enrolWords(words)
+}
+
+export async function finishedUnits(): Promise<Set<string>> {
+  return new Set(await db.finished.toCollection().primaryKeys())
 }
 
 const WORD_DAYS = 3
 
 /**
- * Schedules the words of completed lessons and bites, spread over a few days.
+ * Schedules the words of finished units, spread over a few days.
  * Words that are already scheduled keep their state.
  */
 export async function enrolWords(words: Word[]) {
   const now = Date.now()
-  await db.transaction("rw", db.lessonProgress, db.reviews, async () => {
-    const progress = await db.lessonProgress.toArray()
-    const byLesson = new Map(progress.map((p) => [p.lessonId, p]))
-    const learnt = (w: Word) => {
-      const p = byLesson.get(w.lesson)
-      return Boolean(p?.completedAt || (w.bite && p?.bites?.includes(w.bite)))
-    }
-    const candidates = words.filter((w) => learnt(w) && isReviewable(w))
+  await db.transaction("rw", db.finished, db.reviews, async () => {
+    const done = await finishedUnits()
+    const candidates = words.filter((w) => done.has(w.unit))
     const existing = await db.reviews.bulkGet(candidates.map((w) => w.id))
     await db.reviews.bulkPut(
       candidates.flatMap((w, i) =>
-        existing[i] ? [] : [{ id: w.id, lessonId: w.lesson, box: 0, due: dueIn(1 + (i % WORD_DAYS), now) }]
+        existing[i] ? [] : [{ id: w.id, box: 0, due: dueIn(1 + (i % WORD_DAYS), now) }]
       )
     )
   })
@@ -147,7 +127,7 @@ export async function enrolWords(words: Word[]) {
 export async function overrideAttempt(
   attemptId: number,
   previous: Review | undefined,
-  mode: "lesson" | "review",
+  mode: "unit" | "review",
   report: Omit<Report, "id" | "at">
 ) {
   const now = Date.now()
@@ -162,8 +142,8 @@ export async function overrideAttempt(
   })
 }
 
-const TABLES = ["attempts", "reviews", "lessonProgress", "reports", "settings"] as const
-const FORMAT = "islenska-backup-1"
+const TABLES = ["attempts", "reviews", "finished", "reports", "settings"] as const
+const FORMAT = "islenskul-backup-1"
 
 export async function exportData(): Promise<string> {
   const data: Record<string, unknown> = { format: FORMAT }

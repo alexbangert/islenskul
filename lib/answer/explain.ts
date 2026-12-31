@@ -55,7 +55,5 @@ export function explainIssue(issue: Issue): string {
         return `„Hver“ fragt nach Personen, „hvað“ nach Dingen. Hier passt „${expected}“.`
       }
       return `Hier passt „${expected}“ statt „${actual}“.`
-    case "comprehension":
-      return "Das passt inhaltlich nicht."
   }
 }

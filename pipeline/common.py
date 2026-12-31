@@ -24,7 +24,7 @@ CONTRACTIONS = json.loads((CONTENT / "contractions.json").read_text())
 # Course headwords that BÍN files under another lemma.
 ALIASES = {
     "við": "ég", "þið": "þú", "þeir": "hann", "þær": "hún", "þau": "það",
-    "hvað": "hver", "finnast": "finna", "seinna": "seint",
+    "hvað": "hver", "þetta": "þessi", "finnast": "finna", "seinna": "seint",
 }
 
 _bin = Bin()
@@ -73,20 +73,37 @@ def expand(text: str) -> list[str]:
     return list(dict.fromkeys(text.replace(m.group(0), p) for p in m.group(1).split("|")))
 
 
-def load_curriculum() -> list[dict]:
-    """Flat list of lessons in teaching order, with parsed words."""
-    data = json.loads((CONTENT / "curriculum.json").read_text())
-    lessons = []
-    for ch in data["chapters"]:
-        for l in ch["lessons"]:
-            words = [dict(zip(("is", "pos", "de"), w.split("|"))) for w in l["words"]]
-            lessons.append({**l, "chapter": ch["id"], "words": words})
-    return lessons
+def load_vocabulary() -> dict:
+    return json.loads((CONTENT / "vocabulary.json").read_text())
+
+
+def word_id(w: dict) -> str:
+    return f"{w['is']}.{w['pos']}"
+
+
+def load_names() -> list[dict]:
+    """Proper names, which sentences may use from the start."""
+    return [dict(zip(("is", "pos"), n.split("|"))) for n in load_vocabulary()["names"]]
+
+
+def load_frames() -> list[dict]:
+    return json.loads((CONTENT / "frames.json").read_text())
 
 
 def load_dir(name: str) -> list[dict]:
     return [json.loads(p.read_text()) for p in sorted((CONTENT / name).glob("*.json"))]
 
 
-def guesses(lesson: dict) -> list[dict]:
-    return [s for b in lesson.get("bites", []) for s in b["steps"] if s["type"] == "guess"]
+def load_units() -> list[tuple[dict, dict]]:
+    """(stage, unit) in teaching order."""
+    stages = sorted(load_dir("stages"), key=lambda s: s["number"])
+    return [(s, u) for s in stages for u in s["units"]]
+
+
+def steps(unit: dict, kind: str) -> list[dict]:
+    return [s for s in unit["steps"] if s["type"] == kind]
+
+
+def form_of(word: dict, tag: str) -> str:
+    """The first BÍN form of a word with exactly this tag."""
+    return next(f for f, t in paradigm(word["is"], word["pos"])[0][1] if t == tag)

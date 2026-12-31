@@ -1,0 +1,143 @@
+{
+ "id": "accusative",
+ "order": 4,
+ "skill": "ÞFET",
+ "title": "Der Akkusativ",
+ "summary": "Wen oder was? Das Objekt vieler Verben, zum Beispiel nach „sjá“, „eiga“ und „kaupa“.",
+ "sections": [
+  {
+   "heading": "Drei Verben mit Akkusativ",
+   "paragraphs": [
+    "Nach diesen Verben steht das, was du siehst, hast oder kaufst, im Akkusativ."
+   ],
+   "table": {
+    "title": "sjá, eiga, kaupa",
+    "columns": [
+     "Person",
+     "sehen",
+     "haben",
+     "kaufen"
+    ],
+    "rows": [
+     {
+      "label": "ég",
+      "cells": [
+       "sjá|verb|GM-FH-NT-1P-ET",
+       "eiga|verb|GM-FH-NT-1P-ET",
+       "kaupa|verb|GM-FH-NT-1P-ET"
+      ]
+     },
+     {
+      "label": "þú",
+      "cells": [
+       "sjá|verb|GM-FH-NT-2P-ET",
+       "eiga|verb|GM-FH-NT-2P-ET",
+       "kaupa|verb|GM-FH-NT-2P-ET"
+      ]
+     },
+     {
+      "label": "hann / hún / það",
+      "cells": [
+       "sjá|verb|GM-FH-NT-3P-ET",
+       "eiga|verb|GM-FH-NT-3P-ET",
+       "kaupa|verb|GM-FH-NT-3P-ET"
+      ]
+     }
+    ]
+   },
+   "examples": [
+    {
+     "is": "Ég sé hest.",
+     "de": "Ich sehe ein Pferd."
+    },
+    {
+     "is": "Hún á bók.",
+     "de": "Sie hat ein Buch."
+    },
+    {
+     "is": "Ég kaupi köku.",
+     "de": "Ich kaufe einen Kuchen."
+    }
+   ]
+  },
+  {
+   "heading": "So verändert sich das Nomen",
+   "paragraphs": [
+    "Sächliche Wörter und weibliche ohne Endung bleiben gleich. Bei den anderen ändert sich die Endung.",
+    "Kommt dabei ein -u ans Ende und ist der Vokal davor ein a, wird er zu ö: kaka, köku."
+   ],
+   "table": {
+    "title": "Vom Nominativ zum Akkusativ",
+    "columns": [
+     "Muster",
+     "Nominativ",
+     "Akkusativ"
+    ],
+    "rows": [
+     {
+      "label": "männlich, -ur",
+      "cells": [
+       "hestur|noun-m|NFET",
+       "hestur|noun-m|ÞFET"
+      ]
+     },
+     {
+      "label": "männlich, -ll",
+      "cells": [
+       "bíll|noun-m|NFET",
+       "bíll|noun-m|ÞFET"
+      ]
+     },
+     {
+      "label": "männlich, -i",
+      "cells": [
+       "penni|noun-m|NFET",
+       "penni|noun-m|ÞFET"
+      ]
+     },
+     {
+      "label": "weiblich, -a",
+      "cells": [
+       "kona|noun-f|NFET",
+       "kona|noun-f|ÞFET"
+      ]
+     },
+     {
+      "label": "weiblich, -a mit a davor",
+      "cells": [
+       "kaka|noun-f|NFET",
+       "kaka|noun-f|ÞFET"
+      ]
+     },
+     {
+      "label": "weiblich ohne Endung",
+      "cells": [
+       "bók|noun-f|NFET",
+       "bók|noun-f|ÞFET"
+      ]
+     },
+     {
+      "label": "sächlich",
+      "cells": [
+       "hús|noun-n|NFET",
+       "hús|noun-n|ÞFET"
+      ]
+     }
+    ]
+   },
+   "examples": []
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Ég sé hestur.",
+   "right": "Ég sé hest.",
+   "why": "„Sjá“ verlangt den Akkusativ, und dabei fällt -ur weg."
+  },
+  {
+   "wrong": "Ég kaupi kaka.",
+   "right": "Ég kaupi köku.",
+   "why": "Aus -a wird -u, und das a in der Silbe davor wird zu ö."
+  }
+ ]
+}

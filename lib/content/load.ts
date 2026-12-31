@@ -1,12 +1,13 @@
 import "server-only"
-import { existsSync, readFileSync } from "node:fs"
+import { readdirSync, readFileSync } from "node:fs"
 import path from "node:path"
 import {
-  curriculumSchema,
-  lessonSchema,
+  stageSchema,
+  vocabularySchema,
+  type Drill,
   type Exercise,
   type GrammarTopic,
-  type Lesson,
+  type Stage,
   type Word,
 } from "./schema"
 
@@ -19,51 +20,17 @@ const read = (file: string) =>
 /** "voice:text" -> URL */
 export type AudioMap = Record<string, string>
 
-export interface LessonMeta {
-  id: string
-  number: number
-  title: string
-  grammar: string[]
-  available: boolean
-  bites?: { id: string; title: string }[]
-}
-export interface Chapter {
-  id: number
-  title: string
-  lessons: LessonMeta[]
-}
+export const getStages = (): Stage[] =>
+  readdirSync(path.join(CONTENT, "stages"))
+    .map((file) => stageSchema.parse(read(`stages/${file}`)))
+    .sort((a, b) => a.number - b.number)
 
-const lessonFile = (id: string) => `lessons/${id}.json`
+/** All words in teaching order. */
+export const getWords = (): Word[] => read("generated/words.json")
 
-export function getChapters(): Chapter[] {
-  return curriculumSchema.parse(read("curriculum.json")).chapters.map((c) => ({
-    id: c.id,
-    title: c.title,
-    lessons: c.lessons.map((l) => ({
-      id: l.id,
-      number: Number(l.id.slice(3)),
-      title: l.title,
-      grammar: l.grammar,
-      ...(existsSync(path.join(CONTENT, lessonFile(l.id)))
-        ? { available: true, bites: getLesson(l.id).bites.map(({ id, title }) => ({ id, title })) }
-        : { available: false }),
-    })),
-  }))
-}
+export const getDrills = (): Drill[] => read("generated/drills.json")
 
-export const getLessonMetas = () => getChapters().flatMap((c) => c.lessons)
-export const getAvailableLessons = () =>
-  getLessonMetas().filter((l) => l.available)
-
-export const getLesson = (id: string): Lesson =>
-  lessonSchema.parse(read(lessonFile(id)))
-
-export const getWords = (lessonId: string): Word[] =>
-  (read("generated/words.json") as Word[]).filter((w) => w.lesson === lessonId)
-
-/** Vocabulary of all lessons that exist, in teaching order. */
-export const getAvailableWords = (): Word[] =>
-  getAvailableLessons().flatMap((l) => getWords(l.id))
+export const getPatterns = () => vocabularySchema.parse(read("vocabulary.json")).patterns
 
 export const getGrammarTopics = (): GrammarTopic[] =>
   read("generated/grammar.json")
@@ -74,19 +41,12 @@ export function getAudio(content: unknown): AudioMap {
   const collect = (value: unknown) => {
     if (typeof value === "string") {
       texts.add(value)
-      const slot = /\{([^}]*)\}/.exec(value)
-      if (slot) {
-        for (const p of slot[1].split("|")) texts.add(value.replace(slot[0], p))
-      }
     } else if (Array.isArray(value)) {
       value.forEach(collect)
     } else if (value && typeof value === "object") {
       const e = value as Partial<Exercise> & Record<string, unknown>
       if (typeof e.text === "string" && e.text.includes("___")) {
-        const fills = [
-          ...((e.accepted as string[]) ?? []),
-          ...((e.options as string[]) ?? []),
-        ]
+        const fills = (e.options as string[]) ?? []
         for (const f of fills) texts.add(e.text.replace("___", f))
       }
       Object.values(value).forEach(collect)

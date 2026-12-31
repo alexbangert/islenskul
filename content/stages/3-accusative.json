@@ -1,0 +1,410 @@
+{
+ "id": "accusative",
+ "number": 3,
+ "title": "Sätze im Akkusativ",
+ "goal": "Sagen, was du siehst, hast und kaufst",
+ "units": [
+  {
+   "id": "see-have-buy",
+   "title": "Sehen, haben, kaufen",
+   "can": "Du kennst drei Verben, die den Akkusativ verlangen.",
+   "topic": "accusative",
+   "words": [
+    {
+     "id": "ég.pron",
+     "example": {
+      "is": "Ég er hér.",
+      "de": "Ich bin hier."
+     }
+    },
+    {
+     "id": "sjá.verb",
+     "example": {
+      "is": "Ég sé hús.",
+      "de": "Ich sehe ein Haus."
+     }
+    },
+    {
+     "id": "eiga.verb",
+     "example": {
+      "is": "Ég á hjól.",
+      "de": "Ich habe ein Fahrrad."
+     }
+    },
+    {
+     "id": "kaupa.verb",
+     "example": {
+      "is": "Ég kaupi brauð.",
+      "de": "Ich kaufe ein Brot."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "table",
+     "topic": "accusative",
+     "section": 0,
+     "text": "In diesen Einheiten brauchst du nur „ich“ und „er/sie“."
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Ég sé hús.",
+       "de": "Ich sehe ein Haus."
+      },
+      {
+       "is": "Hann sér hús.",
+       "de": "Er sieht ein Haus."
+      }
+     ],
+     "question": "Wie sagst du „Sie hat ein Fahrrad“?",
+     "options": [
+      "Hún á hjól.",
+      "Hún sér hjól.",
+      "Hún er hjól."
+     ],
+     "answer": 0,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Hún á hjól.",
+      "de": "Sie hat ein Fahrrad."
+     },
+     "rule": "Bei „eiga“ heißt es für „ich“, „er“ und „sie“ gleich: „á“."
+    }
+   ]
+  },
+  {
+   "id": "neuter",
+   "title": "Sächlich: nichts ändert sich",
+   "can": "Du setzt sächliche Wörter in den Akkusativ.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hús.",
+       "de": "Das ist ein Haus."
+      },
+      {
+       "is": "Ég sé hús.",
+       "de": "Ich sehe ein Haus."
+      }
+     ],
+     "question": "Wie heißt „Ich kaufe ein Brot“?",
+     "options": [
+      "Ég kaupi brauði.",
+      "Ég kaupi brauð.",
+      "Ég kaupi brauðs."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég kaupi brauð.",
+      "de": "Ich kaufe ein Brot."
+     },
+     "rule": "Wen oder was siehst du? Danach steht der Akkusativ. Sächliche Wörter bleiben dabei gleich."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "hús.noun-n",
+      "borð.noun-n",
+      "epli.noun-n",
+      "barn.noun-n",
+      "hjól.noun-n",
+      "brauð.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "female-plain",
+   "title": "Weiblich ohne Endung: auch gleich",
+   "can": "Du setzt Wörter wie bók in den Akkusativ.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er bók.",
+       "de": "Das ist ein Buch."
+      },
+      {
+       "is": "Ég á ekki bók.",
+       "de": "Ich habe kein Buch."
+      }
+     ],
+     "question": "Wie heißt „Ich sehe eine Stadt“?",
+     "options": [
+      "Ég sé borgar.",
+      "Ég sé borg.",
+      "Ég sé borgir."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég sé borg.",
+      "de": "Ich sehe eine Stadt."
+     },
+     "rule": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "bók.noun-f",
+      "mynd.noun-f",
+      "hurð.noun-f",
+      "búð.noun-f",
+      "borg.noun-f",
+      "skál.noun-f"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "epli.noun-n",
+      "hús.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "female-a",
+   "title": "Weiblich: aus -a wird -u",
+   "can": "Du setzt Wörter wie kona in den Akkusativ.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er kona.",
+       "de": "Das ist eine Frau."
+      },
+      {
+       "is": "Ég sé konu.",
+       "de": "Ich sehe eine Frau."
+      }
+     ],
+     "question": "Wie heißt „Ich sehe ein Mädchen“?",
+     "options": [
+      "Ég sé stelpa.",
+      "Ég sé stelpu.",
+      "Ég sé stelpur."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég sé stelpu.",
+      "de": "Ich sehe ein Mädchen."
+     },
+     "rule": "Weibliche Wörter auf -a enden im Akkusativ auf -u."
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er kaka.",
+       "de": "Das ist ein Kuchen."
+      },
+      {
+       "is": "Ég kaupi köku.",
+       "de": "Ich kaufe einen Kuchen."
+      }
+     ],
+     "question": "Wie heißt „Ich kaufe eine Tasche“?",
+     "options": [
+      "Ég kaupi taska.",
+      "Ég kaupi töskur.",
+      "Ég kaupi tösku."
+     ],
+     "answer": 2,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég kaupi tösku.",
+      "de": "Ich kaufe eine Tasche."
+     },
+     "rule": "Ist der Vokal davor ein a, wird er zu ö: kaka wird köku, taska wird tösku."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "kona.noun-f",
+      "kaka.noun-f",
+      "taska.noun-f",
+      "stelpa.noun-f",
+      "tölva.noun-f",
+      "súpa.noun-f"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "borð.noun-n",
+      "mynd.noun-f"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "male-i",
+   "title": "Männlich: aus -i wird -a",
+   "can": "Du setzt Wörter wie penni in den Akkusativ.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er penni.",
+       "de": "Das ist ein Stift."
+      },
+      {
+       "is": "Ég á ekki penna.",
+       "de": "Ich habe keinen Stift."
+      }
+     ],
+     "question": "Wie heißt „Ich sehe einen Lehrer“?",
+     "options": [
+      "Ég sé kennari.",
+      "Ég sé kennarar.",
+      "Ég sé kennara."
+     ],
+     "answer": 2,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég sé kennara.",
+      "de": "Ich sehe einen Lehrer."
+     },
+     "rule": "Männliche Wörter auf -i enden im Akkusativ auf -a.",
+     "note": "„Penna“ sieht aus wie ein weibliches Wort auf -a. Deshalb lernst du die Grundform immer mit dem Geschlecht."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "penni.noun-m",
+      "sími.noun-m",
+      "banani.noun-m",
+      "kennari.noun-m",
+      "bolli.noun-m",
+      "afi.noun-m"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "kona.noun-f",
+      "epli.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "male-ur",
+   "title": "Männlich: die Endung fällt weg",
+   "can": "Du setzt Wörter wie hestur und bíll in den Akkusativ.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hestur.",
+       "de": "Das ist ein Pferd."
+      },
+      {
+       "is": "Ég sé hest.",
+       "de": "Ich sehe ein Pferd."
+      }
+     ],
+     "question": "Wie heißt „Ich sehe einen Hund“?",
+     "options": [
+      "Ég sé hundur.",
+      "Ég sé hundi.",
+      "Ég sé hund."
+     ],
+     "answer": 2,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Ég sé hund.",
+      "de": "Ich sehe einen Hund."
+     },
+     "rule": "Bei männlichen Wörtern auf -ur fällt im Akkusativ das -ur weg.",
+     "note": "Bei „bíll“ und „stóll“ fällt ein l weg: Ég á bíl."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "hestur.noun-m",
+      "hundur.noun-m",
+      "bíll.noun-m",
+      "strákur.noun-m",
+      "stóll.noun-m",
+      "fiskur.noun-m"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "penni.noun-m",
+      "taska.noun-f"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mixed",
+   "title": "Alles gemischt",
+   "can": "Du bildest den Akkusativ bei allen fünf Mustern.",
+   "topic": "accusative",
+   "words": [],
+   "steps": [
+    {
+     "type": "table",
+     "topic": "accusative",
+     "section": 1,
+     "text": "Fünf Muster. Zwei davon bleiben gleich."
+    },
+    {
+     "type": "drill",
+     "skill": "ÞFET",
+     "words": [
+      "hestur.noun-m",
+      "bíll.noun-m",
+      "sími.noun-m",
+      "bolli.noun-m",
+      "kaka.noun-f",
+      "tölva.noun-f",
+      "mynd.noun-f",
+      "búð.noun-f",
+      "barn.noun-n",
+      "epli.noun-n"
+     ]
+    }
+   ]
+  }
+ ]
+}

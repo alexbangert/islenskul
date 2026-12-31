@@ -1,0 +1,636 @@
+{
+ "id": "nouns",
+ "number": 1,
+ "title": "Nomen und Geschlecht",
+ "goal": "30 Alltagswörter mit ihrem Geschlecht",
+ "units": [
+  {
+   "id": "first-words",
+   "title": "Die ersten Bausteine",
+   "can": "Du kannst sagen, wer hier ist.",
+   "topic": "personal-pronouns",
+   "words": [
+    {
+     "id": "þetta.pron",
+     "example": {
+      "is": "Þetta er Anna.",
+      "de": "Das ist Anna."
+     }
+    },
+    {
+     "id": "vera.verb",
+     "example": {
+      "is": "Hún er hér.",
+      "de": "Sie ist hier."
+     }
+    },
+    {
+     "id": "hér.adv",
+     "example": {
+      "is": "Jón er hér.",
+      "de": "Jón ist hier."
+     }
+    },
+    {
+     "id": "hann.pron",
+     "example": {
+      "is": "Hann er hér.",
+      "de": "Er ist hier."
+     }
+    },
+    {
+     "id": "hún.pron",
+     "example": {
+      "is": "Þetta er hún.",
+      "de": "Das ist sie."
+     }
+    },
+    {
+     "id": "það.pron",
+     "example": {
+      "is": "Það er hér.",
+      "de": "Es ist hier."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er Anna. Hún er hér.",
+       "de": "Das ist Anna. Sie ist hier."
+      }
+     ],
+     "question": "Und wie geht es bei Jón weiter?",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 0,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er Jón. Hann er hér.",
+      "de": "Das ist Jón. Er ist hier."
+     },
+     "rule": "„Hann“ heißt „er“, „hún“ heißt „sie“ und „það“ heißt „es“.",
+     "note": "Achtung: Das isländische „er“ ist keine Person, sondern das Verb „ist“."
+    }
+   ]
+  },
+  {
+   "id": "three-genders",
+   "title": "Drei Geschlechter",
+   "can": "Du ersetzt ein Wort durch hann, hún oder það.",
+   "topic": "gender",
+   "words": [
+    {
+     "id": "hestur.noun-m",
+     "example": {
+      "is": "Þetta er hestur.",
+      "de": "Das ist ein Pferd."
+     }
+    },
+    {
+     "id": "penni.noun-m",
+     "example": {
+      "is": "Þetta er penni.",
+      "de": "Das ist ein Stift."
+     }
+    },
+    {
+     "id": "kona.noun-f",
+     "example": {
+      "is": "Þetta er kona.",
+      "de": "Das ist eine Frau."
+     }
+    },
+    {
+     "id": "bók.noun-f",
+     "example": {
+      "is": "Þetta er bók.",
+      "de": "Das ist ein Buch."
+     }
+    },
+    {
+     "id": "hús.noun-n",
+     "example": {
+      "is": "Þetta er hús.",
+      "de": "Das ist ein Haus."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hestur. Hann er hér.",
+       "de": "Das ist ein Pferd. Es ist hier."
+      },
+      {
+       "is": "Þetta er kona. Hún er hér.",
+       "de": "Das ist eine Frau. Sie ist hier."
+      },
+      {
+       "is": "Þetta er hús. Það er hér.",
+       "de": "Das ist ein Haus. Es ist hier."
+      }
+     ],
+     "question": "„Bók“ (Buch) ist weiblich. Wie geht es weiter: Þetta er bók. …",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er bók. Hún er hér.",
+      "de": "Das ist ein Buch. Es ist hier."
+     },
+     "rule": "Männliche Wörter ersetzt du durch „hann“, weibliche durch „hún“ und sächliche durch „það“.",
+     "note": "Es zählt das Geschlecht des isländischen Worts, nicht das des deutschen."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "hestur.noun-m",
+      "penni.noun-m",
+      "kona.noun-f",
+      "bók.noun-f",
+      "hús.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ending-i",
+   "title": "Wörter auf -i",
+   "can": "Du erkennst viele männliche Wörter am -i.",
+   "topic": "noun-patterns",
+   "words": [
+    {
+     "id": "hundur.noun-m",
+     "example": {
+      "is": "Þetta er hundur.",
+      "de": "Das ist ein Hund."
+     }
+    },
+    {
+     "id": "sími.noun-m",
+     "example": {
+      "is": "Þetta er sími.",
+      "de": "Das ist ein Telefon."
+     }
+    },
+    {
+     "id": "kaka.noun-f",
+     "example": {
+      "is": "Þetta er kaka.",
+      "de": "Das ist ein Kuchen."
+     }
+    },
+    {
+     "id": "mynd.noun-f",
+     "example": {
+      "is": "Þetta er mynd.",
+      "de": "Das ist ein Bild."
+     }
+    },
+    {
+     "id": "borð.noun-n",
+     "example": {
+      "is": "Þetta er borð.",
+      "de": "Das ist ein Tisch."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er penni. Hann er hér.",
+       "de": "Das ist ein Stift. Er ist hier."
+      }
+     ],
+     "question": "„Sími“ endet auch auf -i. Was passt: Þetta er sími. …",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 0,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er sími. Hann er hér.",
+      "de": "Das ist ein Telefon. Es ist hier."
+     },
+     "rule": "Wörter auf -i sind meist männlich.",
+     "note": "Meist heißt nicht immer. In der nächsten Einheit triffst du eine Ausnahme."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "hundur.noun-m",
+      "sími.noun-m",
+      "kaka.noun-f",
+      "mynd.noun-f",
+      "borð.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ending-a",
+   "title": "Wörter auf -a",
+   "can": "Du erkennst viele weibliche Wörter am -a.",
+   "topic": "noun-patterns",
+   "words": [
+    {
+     "id": "bíll.noun-m",
+     "example": {
+      "is": "Þetta er bíll.",
+      "de": "Das ist ein Auto."
+     }
+    },
+    {
+     "id": "banani.noun-m",
+     "example": {
+      "is": "Þetta er banani.",
+      "de": "Das ist eine Banane."
+     }
+    },
+    {
+     "id": "taska.noun-f",
+     "example": {
+      "is": "Þetta er taska.",
+      "de": "Das ist eine Tasche."
+     }
+    },
+    {
+     "id": "hurð.noun-f",
+     "example": {
+      "is": "Þetta er hurð.",
+      "de": "Das ist eine Tür."
+     }
+    },
+    {
+     "id": "epli.noun-n",
+     "example": {
+      "is": "Þetta er epli.",
+      "de": "Das ist ein Apfel."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er kona. Hún er hér.",
+       "de": "Das ist eine Frau. Sie ist hier."
+      },
+      {
+       "is": "Þetta er kaka. Hún er hér.",
+       "de": "Das ist ein Kuchen. Er ist hier."
+      }
+     ],
+     "question": "„Taska“ endet auch auf -a. Was passt: Þetta er taska. …",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er taska. Hún er hér.",
+      "de": "Das ist eine Tasche. Sie ist hier."
+     },
+     "rule": "Wörter auf -a sind meist weiblich.",
+     "note": "Und hier ist die Ausnahme zum -i: „Epli“ ist sächlich."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "bíll.noun-m",
+      "banani.noun-m",
+      "taska.noun-f",
+      "hurð.noun-f",
+      "epli.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ending-ur",
+   "title": "Wörter auf -ur und -ll",
+   "can": "Du erkennst männliche Wörter an -ur und -ll.",
+   "topic": "noun-patterns",
+   "words": [
+    {
+     "id": "strákur.noun-m",
+     "example": {
+      "is": "Þetta er strákur.",
+      "de": "Das ist ein Junge."
+     }
+    },
+    {
+     "id": "kennari.noun-m",
+     "example": {
+      "is": "Þetta er kennari.",
+      "de": "Das ist ein Lehrer."
+     }
+    },
+    {
+     "id": "stelpa.noun-f",
+     "example": {
+      "is": "Þetta er stelpa.",
+      "de": "Das ist ein Mädchen."
+     }
+    },
+    {
+     "id": "búð.noun-f",
+     "example": {
+      "is": "Þetta er búð.",
+      "de": "Das ist ein Laden."
+     }
+    },
+    {
+     "id": "barn.noun-n",
+     "example": {
+      "is": "Þetta er barn.",
+      "de": "Das ist ein Kind."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hestur. Hann er hér.",
+       "de": "Das ist ein Pferd. Es ist hier."
+      },
+      {
+       "is": "Þetta er bíll. Hann er hér.",
+       "de": "Das ist ein Auto. Es ist hier."
+      }
+     ],
+     "question": "Was passt: Þetta er strákur. …",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 0,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er strákur. Hann er hér.",
+      "de": "Das ist ein Junge. Er ist hier."
+     },
+     "rule": "Wörter auf -ur oder -ll sind meist männlich."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "strákur.noun-m",
+      "kennari.noun-m",
+      "stelpa.noun-f",
+      "búð.noun-f",
+      "barn.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-ending",
+   "title": "Wörter ohne Endung",
+   "can": "Du weißt, bei welchen Wörtern du das Geschlecht mitlernen musst.",
+   "topic": "noun-patterns",
+   "words": [
+    {
+     "id": "stóll.noun-m",
+     "example": {
+      "is": "Þetta er stóll.",
+      "de": "Das ist ein Stuhl."
+     }
+    },
+    {
+     "id": "bolli.noun-m",
+     "example": {
+      "is": "Þetta er bolli.",
+      "de": "Das ist eine Tasse."
+     }
+    },
+    {
+     "id": "tölva.noun-f",
+     "example": {
+      "is": "Þetta er tölva.",
+      "de": "Das ist ein Computer."
+     }
+    },
+    {
+     "id": "borg.noun-f",
+     "example": {
+      "is": "Þetta er borg.",
+      "de": "Das ist eine Stadt."
+     }
+    },
+    {
+     "id": "hjól.noun-n",
+     "example": {
+      "is": "Þetta er hjól.",
+      "de": "Das ist ein Fahrrad."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hús. Það er hér.",
+       "de": "Das ist ein Haus. Es ist hier."
+      },
+      {
+       "is": "Þetta er bók. Hún er hér.",
+       "de": "Das ist ein Buch. Es ist hier."
+      }
+     ],
+     "question": "Kannst du bei Wörtern wie „hús“ und „bók“ das Geschlecht an der Endung erkennen?",
+     "options": [
+      "Ja, sie sind sächlich",
+      "Ja, sie sind weiblich",
+      "Nein, man muss es mitlernen"
+     ],
+     "answer": 2,
+     "optionsLang": "de",
+     "solution": {
+      "is": "Þetta er borg. Hún er hér.",
+      "de": "Das ist eine Stadt. Sie ist hier."
+     },
+     "rule": "Ohne Endung ist ein Wort meist weiblich oder sächlich. Welches von beiden, lernst du mit."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "stóll.noun-m",
+      "bolli.noun-m",
+      "tölva.noun-f",
+      "borg.noun-f",
+      "hjól.noun-n"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "mynd.noun-f",
+      "hurð.noun-f",
+      "borð.noun-n",
+      "barn.noun-n"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "false-friends",
+   "title": "Anders als im Deutschen",
+   "can": "Du lässt dich vom deutschen Geschlecht nicht täuschen.",
+   "topic": "gender",
+   "words": [
+    {
+     "id": "fiskur.noun-m",
+     "example": {
+      "is": "Þetta er fiskur.",
+      "de": "Das ist ein Fisch."
+     }
+    },
+    {
+     "id": "afi.noun-m",
+     "example": {
+      "is": "Þetta er afi.",
+      "de": "Das ist ein Opa."
+     }
+    },
+    {
+     "id": "súpa.noun-f",
+     "example": {
+      "is": "Þetta er súpa.",
+      "de": "Das ist eine Suppe."
+     }
+    },
+    {
+     "id": "skál.noun-f",
+     "example": {
+      "is": "Þetta er skál.",
+      "de": "Das ist eine Schüssel."
+     }
+    },
+    {
+     "id": "brauð.noun-n",
+     "example": {
+      "is": "Þetta er brauð.",
+      "de": "Das ist ein Brot."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "pairs"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er tölva. Hún er hér.",
+       "de": "Das ist ein Computer. Er ist hier."
+      }
+     ],
+     "question": "Der Kuchen ist im Deutschen männlich. Was passt: Þetta er kaka. …",
+     "options": [
+      "Hann er hér.",
+      "Hún er hér.",
+      "Það er hér."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er kaka. Hún er hér.",
+      "de": "Das ist ein Kuchen. Er ist hier."
+     },
+     "rule": "Das deutsche Geschlecht hilft dir nicht. Achte auf die isländische Endung."
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "fiskur.noun-m",
+      "afi.noun-m",
+      "súpa.noun-f",
+      "skál.noun-f",
+      "brauð.noun-n"
+     ]
+    },
+    {
+     "type": "drill",
+     "skill": "gender",
+     "words": [
+      "bolli.noun-m",
+      "epli.noun-n",
+      "búð.noun-f",
+      "sími.noun-m"
+     ]
+    }
+   ]
+  }
+ ]
+}

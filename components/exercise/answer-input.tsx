@@ -3,7 +3,6 @@
 import { useRef, type ComponentProps } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
 
 const LETTERS = ["á", "é", "í", "ó", "ú", "ý", "ð", "þ", "æ", "ö"]
 
@@ -11,14 +10,12 @@ const LETTERS = ["á", "é", "í", "ó", "ú", "ý", "ð", "þ", "æ", "ö"]
 export function AnswerInput({
   value,
   onValueChange,
-  multiline = false,
   ...props
 }: {
   value: string
   onValueChange: (value: string) => void
-  multiline?: boolean
 } & Pick<ComponentProps<"input">, "id" | "disabled" | "autoFocus" | "aria-invalid">) {
-  const ref = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
+  const ref = useRef<HTMLInputElement>(null)
 
   const insert = (letter: string) => {
     const el = ref.current
@@ -35,23 +32,19 @@ export function AnswerInput({
     })
   }
 
-  const shared = {
-    ...props,
-    ref,
-    value,
-    lang: "is",
-    autoComplete: "off",
-    autoCorrect: "off",
-    autoCapitalize: "off",
-    spellCheck: false,
-  }
   return (
     <div className="flex flex-col gap-2">
-      {multiline ? (
-        <Textarea {...shared} rows={5} onChange={(e) => onValueChange(e.target.value)} />
-      ) : (
-        <Input {...shared} onChange={(e) => onValueChange(e.target.value)} />
-      )}
+      <Input
+        {...props}
+        ref={ref}
+        value={value}
+        lang="is"
+        autoComplete="off"
+        autoCorrect="off"
+        autoCapitalize="off"
+        spellCheck={false}
+        onChange={(e) => onValueChange(e.target.value)}
+      />
       <div className="flex flex-wrap gap-1" role="group" aria-label="Isländische Buchstaben">
         {LETTERS.map((l) => (
           <Button

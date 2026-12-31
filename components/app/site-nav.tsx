@@ -18,7 +18,7 @@ export function SiteNav() {
   return (
     <nav aria-label="Hauptnavigation" className="flex gap-1">
       {ITEMS.map(({ href, label, icon: Icon }) => {
-        const active = href === "/" ? path === "/" || path.startsWith("/lessons") : path.startsWith(href)
+        const active = href === "/" ? path === "/" || path.startsWith("/stages") : path.startsWith(href)
         return (
           <LinkButton
             key={href}

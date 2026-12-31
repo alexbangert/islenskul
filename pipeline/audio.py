@@ -13,7 +13,7 @@ from pathlib import Path
 
 from piper_tts import PiperVoice
 
-from common import GENERATED, ROOT, expand, guesses, load_curriculum, load_dir
+from common import GENERATED, ROOT, load_dir, load_units, load_vocabulary, steps
 
 OUT = ROOT / "public/audio"
 DEFAULT_VOICE = "salka"
@@ -21,43 +21,17 @@ DEFAULT_VOICE = "salka"
 
 def collect():
     """{(voice, text)} for everything that has a play button."""
-    jobs = set()
-    for lesson in load_dir("lessons"):
-        speakers = lesson["dialogue"]["speakers"]
-        for p in lesson["intro"]["phrases"]:
-            jobs.add((DEFAULT_VOICE, p["is"]))
-        for l in lesson["dialogue"]["lines"]:
-            jobs.add((speakers[l["speaker"]]["voice"], l["is"]))
-        for e in lesson["exercises"]:
-            if "accepted" in e and e["type"] != "inflect":
-                jobs |= {(DEFAULT_VOICE, s) for a in e["accepted"] for s in expand(a)}
-            elif e["type"] == "inflect":
-                jobs |= {(DEFAULT_VOICE, e["text"].replace("___", a)) for a in e["accepted"]}
-            elif e["type"] == "cloze":
-                jobs.add((DEFAULT_VOICE, e["text"].replace("___", e["options"][e["answer"]])))
-            else:
-                jobs.add((DEFAULT_VOICE, e["line"]["is"]))
-                jobs.add((DEFAULT_VOICE, e["options"][e["answer"]]))
-        jobs.add((DEFAULT_VOICE, lesson["writing"]["sample"]["is"]))
-        jobs |= {(DEFAULT_VOICE, w["example"]["is"]) for b in lesson["bites"] for w in b["words"] if "example" in w}
-        for step in guesses(lesson):
-            jobs |= {(DEFAULT_VOICE, p["is"]) for p in [*step["examples"], step["solution"]]}
-        sp = lesson["speaking"]
-        for t in sp["turns"]:
-            jobs.add((sp["partner"]["voice"], t["partner"]["is"]))
-            jobs |= {(DEFAULT_VOICE, o["is"]) for o in t["options"] if o["ok"]}
-        if sp.get("closing"):
-            jobs.add((sp["partner"]["voice"], sp["closing"]["is"]))
-    available = {l["id"] for l in load_dir("lessons")}
-    for entry in load_curriculum():
-        if entry["id"] in available:
-            jobs |= {(DEFAULT_VOICE, w["is"]) for w in entry["words"]}
+    texts = {w["is"] for w in load_vocabulary()["words"]}
+    for _, unit in load_units():
+        texts |= {w["example"]["is"] for w in unit["words"]}
+        for g in steps(unit, "guess"):
+            texts |= {p["is"] for p in [*g["examples"], g["solution"]]}
+    for drill in json.loads((GENERATED / "drills.json").read_text()):
+        for e in drill["exercises"]:
+            texts |= set(e["accepted"]) if e["type"] == "build" else {e["text"].replace("___", e["options"][e["answer"]])}
     for topic in load_dir("grammar"):
-        for s in topic["sections"]:
-            jobs |= {(DEFAULT_VOICE, e["is"]) for e in s.get("examples", [])}
-        for e in topic.get("build", []):
-            jobs |= {(DEFAULT_VOICE, s) for a in e["accepted"] for s in expand(a)}
-    return jobs
+        texts |= {e["is"] for s in topic["sections"] for e in s.get("examples", [])}
+    return {(DEFAULT_VOICE, t) for t in texts}
 
 
 def file_name(voice, text):

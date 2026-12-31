@@ -1,16 +1,15 @@
-import { PhraseList } from "@/components/lesson/phrase-list"
+import { PhraseList } from "@/components/stage/phrase-list"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import type { GrammarTopic } from "@/lib/content/schema"
+import type { Drill, GrammarTopic } from "@/lib/content/schema"
 import { t } from "@/lib/strings"
 import { GrammarTable } from "./grammar-table"
-import { SentenceBuilder } from "./sentence-builder"
+import { DrillPractice } from "./drill-practice"
 
-export function GrammarTopicView({ topic, level = "h2" }: { topic: GrammarTopic; level?: "h1" | "h2" }) {
-  const Heading = level
+export function GrammarTopicView({ topic, drills }: { topic: GrammarTopic; drills: Drill[] }) {
   return (
     <article className="flex flex-col gap-6">
       <header className="flex flex-col gap-1">
-        <Heading className="text-xl font-semibold">{topic.title}</Heading>
+        <h1 className="text-xl font-semibold">{topic.title}</h1>
         <p className="text-muted-foreground">{topic.summary}</p>
       </header>
       {topic.sections.map((s) => (
@@ -21,7 +20,7 @@ export function GrammarTopicView({ topic, level = "h2" }: { topic: GrammarTopic;
           {s.examples.length > 0 && <PhraseList items={s.examples} />}
         </section>
       ))}
-      {topic.build.length > 0 && <SentenceBuilder exercises={topic.build} />}
+      {topic.skill && <DrillPractice skill={topic.skill} drills={drills} />}
       <Card>
         <CardHeader>
           <CardTitle>{t.grammar.pitfalls}</CardTitle>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { AudioProvider } from "@/components/audio"
 import { GrammarTopicView } from "@/components/grammar/grammar-topic-view"
-import { getAudio, getGrammarTopics } from "@/lib/content/load"
+import { getAudio, getDrills, getGrammarTopics } from "@/lib/content/load"
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -19,9 +19,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const topic = await find(params)
+  const drills = getDrills().filter((d) => d.skill === topic.skill)
   return (
-    <AudioProvider audio={getAudio(topic)}>
-      <GrammarTopicView topic={topic} level="h1" />
+    <AudioProvider audio={getAudio([topic, drills])}>
+      <GrammarTopicView topic={topic} drills={drills} />
     </AudioProvider>
   )
 }

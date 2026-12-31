@@ -1,6 +1,10 @@
 import { HomeView } from "@/components/app/home-view"
-import { getAvailableWords, getChapters } from "@/lib/content/load"
+import { getStages } from "@/lib/content/load"
 
 export default function Page() {
-  return <HomeView chapters={getChapters()} words={getAvailableWords()} />
+  const stages = getStages().map(({ id, number, title, goal, units }) => ({
+    id, number, title, goal,
+    units: units.map((u) => ({ id: u.id, title: u.title })),
+  }))
+  return <HomeView stages={stages} />
 }

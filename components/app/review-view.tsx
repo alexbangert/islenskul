@@ -6,14 +6,15 @@ import { ExerciseRunner } from "@/components/exercise/exercise-runner"
 import { Button } from "@/components/ui/button"
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import type { AudioMap } from "@/lib/content/load"
-import type { Exercise, Word } from "@/lib/content/schema"
-import { db, DEFAULT_SETTINGS, enrolWords } from "@/lib/db"
-import { exerciseItem, pickFormat, shuffle, wordItem, type Task } from "@/lib/exercise/formats"
+import type { Drill, Word } from "@/lib/content/schema"
+import { db, DEFAULT_SETTINGS, enrolWords, finishedUnits } from "@/lib/db"
+import { drillItem } from "@/lib/exercise/drills"
+import { pickFormat, shuffle, wordItem, type Task } from "@/lib/exercise/formats"
 import { t } from "@/lib/strings"
 
 const SESSION_SIZE = 20
 
-export function ReviewView({ exercises, words, audio }: { exercises: Exercise[]; words: Word[]; audio: AudioMap }) {
+export function ReviewView({ drills, words, audio }: { drills: Drill[]; words: Word[]; audio: AudioMap }) {
   // A fixed snapshot: the session must not shrink while answers are being saved.
   const [session, setSession] = useState<Task[] | null>(null)
   const [round, setRound] = useState(0)
@@ -24,7 +25,9 @@ export function ReviewView({ exercises, words, audio }: { exercises: Exercise[];
     const rows = await (onlyDue
       ? db.reviews.where("due").belowOrEqual(Date.now()).sortBy("due")
       : db.reviews.orderBy("due").toArray())
-    const byId = new Map([...exercises.map(exerciseItem), ...words.map(wordItem)].map((i) => [i.id, i]))
+    const finished = await finishedUnits()
+    // A skill comes with another sentence each time.
+    const byId = new Map([...drills.map((d) => drillItem(d, finished, Math.random)), ...words.map(wordItem)].map((i) => [i.id, i]))
     // The longest overdue items make the session, in random order and format.
     const tasks = rows
       .flatMap(({ id, box }) => {

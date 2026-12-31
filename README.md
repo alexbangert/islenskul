@@ -1,6 +1,6 @@
 # Íslenska – Meine Isländisch-Akademie
 
-Icelandic course (A1) for German speakers. Installable PWA, works offline, no server logic and no LLM at runtime.
+Learn Icelandic grammar with everyday words, for German speakers. The grammar is the path (gender, nominative, accusative, ...), the vocabulary is its material. Installable PWA, works offline, no server logic and no LLM at runtime.
 
 ## Run
 
@@ -22,25 +22,27 @@ npm run typecheck && npm run lint
 
 | Path | Purpose |
 | --- | --- |
-| `content/curriculum.json` | Words and grammar topics per lesson, in teaching order |
-| `content/lessons/`, `content/grammar/` | Authored texts |
-| `build` in `content/grammar/*.json` | Sentence-building tasks; the id names the lesson whose vocabulary they need (`a1-03-b01`) |
-| `gap` in every exercise | One word of the solution plus wrong forms; choices and typed gaps are built from it |
-| `bites` in a lesson | Small portions (at most 5 new words, 10 screens) that refer to the texts of the lesson. Words come first, each with an `example`; the validator rejects anything, wrong options included, that uses a word before it was introduced. Dialogue, speaking and writing wait for the last bite |
-| `self` and `table` steps | Ask how learners speak of themselves (required before any `{m\|f\|n}` answer); show a grammar table |
+| `content/vocabulary.json` | All words with their level. Nouns also have a declension `pattern`, `groups` that decide which sentences make sense, and their German gender |
+| `content/frames.json` | Sentences with a place for a noun ("Ég sé ___."), the case they need and the `groups` that fit |
+| `content/stages/` | The path: stages made of small units (at most 6 new words, 10 steps). The validator rejects anything, wrong options included, that uses a word before it was introduced |
+| `drill` steps | One exercise per word for a skill: `gender`, `NFET` (nominative) or `ÞFET` (accusative). `frames` limits the sentences |
+| `content/generated/drills.json` | Every noun in every frame that fits, built by `pipeline/drills.py`. A skill (`hestur.noun-m:ÞFET`) is reviewed as a whole, with a changing sentence. The nominative is not reviewed, as it is the word itself (`isReviewed` in `lib/review.ts`) |
+| `content/grammar/` | Topics to look up; `skill` adds free practice with the nouns learnt so far |
 | `lib/exercise/formats.ts` | Which format an item is asked in, weighted by its review box |
 | `content/generated/`, `public/data/`, `public/audio/` | Generated, do not edit |
 | `lib/content/schema.ts` | Format of all content files |
 
-`npm run content` fills in forms from BÍN, validates every sentence and renders missing audio. Set up once:
+`npm run content` fills in forms from BÍN, builds the drills, validates every sentence and renders missing audio. Set up once:
 
 ```bash
 python3 -m venv pipeline/.venv
 pipeline/.venv/bin/pip install -r pipeline/requirements.txt
 mkdir -p pipeline/voices && cd pipeline/voices
-for v in salka steinn ugla bui; do for e in onnx onnx.json; do
+for v in salka; do for e in onnx onnx.json; do
   curl -fLO "https://huggingface.co/rhasspy/piper-voices/resolve/main/is/is_IS/$v/medium/is_IS-$v-medium.$e"
 done; done
 ```
 
-`pipeline/test_validate.py` proves that the validator catches typical mistakes.
+To add nouns: enter them in `vocabulary.json`, teach them in a unit, use them in `drill` steps and run `npm run content`.
+
+`pipeline/test_validate.py` proves that the validator catches typical mistakes. `pipeline/validate.py --list` prints every sentence with its translation, `--options` the wrong options that no rule proves wrong.

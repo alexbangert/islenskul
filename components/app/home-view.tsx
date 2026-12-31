@@ -1,31 +1,23 @@
 "use client"
 
-import { useEffect } from "react"
 import Link from "next/link"
 import { useLiveQuery } from "dexie-react-hooks"
 import { ArrowRightIcon, CheckIcon } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import type { Chapter } from "@/lib/content/load"
-import type { Word } from "@/lib/content/schema"
-import { db, enrolWords } from "@/lib/db"
+import type { Stage } from "@/lib/content/schema"
+import { db, finishedUnits } from "@/lib/db"
 import { t } from "@/lib/strings"
 import { LinkButton } from "./link-button"
 
-export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word[] }) {
-  useEffect(() => {
-    // Lessons finished before words were reviewed, or restored from a backup.
-    void enrolWords(words)
-  }, [words])
-  const progress = useLiveQuery(() => db.lessonProgress.toArray())
+type StageMeta = Pick<Stage, "id" | "number" | "title" | "goal"> & { units: { id: string; title: string }[] }
+
+export function HomeView({ stages }: { stages: StageMeta[] }) {
+  const finished = useLiveQuery(finishedUnits)
   const due = useLiveQuery(() => db.reviews.where("due").belowOrEqual(Date.now()).count())
-  const byId = new Map(progress?.map((p) => [p.lessonId, p]))
-  const next = chapters
-    .flatMap((c) => c.lessons)
-    .find((l) => l.available && !byId.get(l.id)?.completedAt)
-  const bites = next?.bites
-  const biteIndex = bites?.findIndex((b) => !byId.get(next!.id)?.bites?.includes(b.id)) ?? -1
-  const bite = bites?.[biteIndex]
+  const open = (s: StageMeta) => s.units.findIndex((u) => !finished?.has(u.id))
+  const next = stages.find((s) => open(s) >= 0)
+  const index = next ? open(next) : -1
 
   return (
     <div className="flex flex-col gap-8">
@@ -34,18 +26,18 @@ export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word
         <p className="text-muted-foreground">{t.motto}</p>
       </header>
 
-      {progress && (
+      {finished && (
         <div className="grid gap-4 md:grid-cols-2">
           <Card>
             <CardHeader>
               <CardDescription>{t.home.nextUp}</CardDescription>
-              <CardTitle>{next ? `${t.home.lesson(next.number)}: ${next.title}` : t.home.allDone}</CardTitle>
-              {bites && bite && <CardDescription>{t.bite.position(biteIndex + 1, bites.length, bite.title)}</CardDescription>}
+              <CardTitle>{next ? `${t.home.stage(next.number)}: ${next.title}` : t.home.allDone}</CardTitle>
+              {next && <CardDescription>{t.unit.position(index + 1, next.units.length, next.units[index].title)}</CardDescription>}
             </CardHeader>
             {next && (
               <CardFooter className="mt-auto">
-                <LinkButton href={`/lessons/${next.id}${bite ? `#${bite.id}` : ""}`}>
-                  {byId.has(next.id) ? t.common.continue : t.common.start}
+                <LinkButton href={`/stages/${next.id}#${next.units[index].id}`}>
+                  {finished.size > 0 ? t.common.continue : t.common.start}
                   <ArrowRightIcon data-icon="inline-end" />
                 </LinkButton>
               </CardFooter>
@@ -58,49 +50,38 @@ export function HomeView({ chapters, words }: { chapters: Chapter[]; words: Word
             </CardHeader>
             {Boolean(due) && (
               <CardFooter className="mt-auto">
-                <LinkButton variant="outline" href="/review">
-                  {t.nav.review}
-                </LinkButton>
+                <LinkButton variant="outline" href="/review">{t.nav.review}</LinkButton>
               </CardFooter>
             )}
           </Card>
         </div>
       )}
 
-      {chapters.map((c) => (
-        <section key={c.id} className="flex flex-col gap-3">
-          <h2 className="flex flex-col">
-            <span className="text-sm text-muted-foreground">{t.home.chapter(c.id)}</span>
-            <span className="text-lg font-medium">{c.title}</span>
-          </h2>
-          <ul className="flex flex-col divide-y rounded-2xl border">
-            {c.lessons.map((l) => {
-              const p = byId.get(l.id)
-              const row = (
-                <>
-                  <span className="w-6 text-muted-foreground">{l.number}</span>
-                  <span className="flex-1">{l.title}</span>
-                  {!l.available && <span className="text-sm text-muted-foreground">{t.home.planned}</span>}
-                  {p?.completedAt ? (
+      <section className="flex flex-col gap-3">
+        <h2 className="text-lg font-medium">{t.home.path}</h2>
+        <ol className="flex flex-col divide-y rounded-2xl border">
+          {stages.map((s) => {
+            const done = s.units.filter((u) => finished?.has(u.id)).length
+            return (
+              <li key={s.id}>
+                <Link href={`/stages/${s.id}`} className="flex items-center gap-3 px-4 py-3 hover:bg-muted">
+                  <span className="w-6 text-muted-foreground">{s.number}</span>
+                  <span className="flex min-w-0 flex-1 flex-col">
+                    <span className="font-medium">{s.title}</span>
+                    <span className="text-sm text-muted-foreground">{s.goal}</span>
+                  </span>
+                  {done === s.units.length ? (
                     <Badge variant="secondary"><CheckIcon data-icon="inline-start" />{t.home.done}</Badge>
                   ) : (
-                    p && <Badge variant="outline">{t.home.started}</Badge>
+                    done > 0 && <Badge variant="outline">{t.home.units(done, s.units.length)}</Badge>
                   )}
-                </>
-              )
-              return (
-                <li key={l.id}>
-                  {l.available ? (
-                    <Link href={`/lessons/${l.id}`} className="flex items-center gap-3 px-4 py-3 hover:bg-muted">{row}</Link>
-                  ) : (
-                    <div className="flex items-center gap-3 px-4 py-3 text-muted-foreground">{row}</div>
-                  )}
-                </li>
-              )
-            })}
-          </ul>
-        </section>
-      ))}
+                </Link>
+              </li>
+            )
+          })}
+        </ol>
+        <p className="text-sm text-muted-foreground">{t.home.later}</p>
+      </section>
     </div>
   )
 }

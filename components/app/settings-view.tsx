@@ -12,21 +12,18 @@ import { Field, FieldContent, FieldDescription, FieldLabel } from "@/components/
 import { useSettings } from "@/hooks/use-settings"
 import { db, exportData, importData, saveSettings } from "@/lib/db"
 import { t } from "@/lib/strings"
-import { GenderChoice } from "./gender-choice"
 
 const s = t.settings
 
 export function SettingsView({ audioUrls }: { audioUrls: string[] }) {
-  const { settings, isSet } = useSettings()
+  const { settings } = useSettings()
   return (
     <div className="flex flex-col gap-6">
       <Card>
         <CardHeader>
-          <CardTitle>{s.gender}</CardTitle>
-          <CardDescription>{s.genderText}</CardDescription>
+          <CardTitle>{s.learning}</CardTitle>
         </CardHeader>
         <CardContent className="flex flex-col gap-6">
-          <GenderChoice value={isSet ? settings.gender : null} />
           <Field orientation="horizontal">
             <Checkbox id="slow" checked={settings.slow} onCheckedChange={(slow) => void saveSettings({ slow })} />
             <FieldContent>
@@ -57,10 +54,10 @@ export function SettingsView({ audioUrls }: { audioUrls: string[] }) {
             Lizenz CC BY-SA 4.0. Für diese App auf den Kurswortschatz gekürzt.
           </p>
           <p>
-            Stimmen: Piper-Modelle Salka, Steinn, Ugla und Búi, trainiert mit dem Korpus Talrómur der Universität Reykjavík,{" "}
+            Stimmen: Piper-Modell Salka, trainiert mit dem Korpus Talrómur der Universität Reykjavík,{" "}
             <a className="underline" href="http://hdl.handle.net/20.500.12537/104">hdl.handle.net/20.500.12537/104</a>, Lizenz CC BY 4.0.
           </p>
-          <p>Lektionstexte und Erklärungen wurden mit KI erstellt und automatisch geprüft, aber nicht von Muttersprachlern redigiert.</p>
+          <p>Texte und Erklärungen wurden mit KI erstellt und automatisch geprüft, aber nicht von Muttersprachlern redigiert.</p>
         </CardContent>
       </Card>
     </div>

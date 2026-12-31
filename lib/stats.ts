@@ -1,4 +1,4 @@
-import type { ErrorTag } from "./content/schema"
+import type { Drill, ErrorTag, Pattern, Skill } from "./content/schema"
 import type { Attempt } from "./db"
 
 export function countTags(attempts: Attempt[]): { tag: ErrorTag; count: number }[] {
@@ -11,4 +11,16 @@ export function countTags(attempts: Attempt[]): { tag: ErrorTag; count: number }
 export function accuracy(attempts: Attempt[]): number {
   if (attempts.length === 0) return 0
   return Math.round((attempts.filter((a) => a.verdict !== "wrong").length / attempts.length) * 100)
+}
+
+/** Accuracy per pattern and skill; null where nothing was answered yet. */
+export function skillMatrix(attempts: Attempt[], drills: Pick<Drill, "id" | "pattern" | "skill">[]) {
+  const byId = new Map(drills.map((d) => [d.id, d]))
+  return (pattern: Pattern, skill: Skill): number | null => {
+    const own = attempts.filter((a) => {
+      const d = byId.get(a.exerciseId)
+      return d?.pattern === pattern && d.skill === skill
+    })
+    return own.length ? accuracy(own) : null
+  }
 }

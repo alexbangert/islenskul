@@ -1,0 +1,169 @@
+[
+ {
+  "id": "this",
+  "case": "NFET",
+  "is": "Þetta er ___.",
+  "de": "Das ist {ein}.",
+  "parts": [
+   "þetta",
+   "vera"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "here",
+  "case": "NFET",
+  "is": "Hér er ___.",
+  "de": "Hier ist {ein}.",
+  "parts": [
+   "hér",
+   "vera"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "question",
+  "case": "NFET",
+  "is": "Er þetta ___?",
+  "de": "Ist das {ein}?",
+  "parts": [
+   "þetta",
+   "vera"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "not",
+  "case": "NFET",
+  "is": "Þetta er ekki ___.",
+  "de": "Das ist {kein}.",
+  "parts": [
+   "þetta",
+   "vera",
+   "ekki"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "i-see",
+  "case": "ÞFET",
+  "is": "Ég sé ___.",
+  "de": "Ich sehe {ein}.",
+  "parts": [
+   "ég",
+   "sjá"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "he-sees",
+  "case": "ÞFET",
+  "is": "Hann sér ___.",
+  "de": "Er sieht {ein}.",
+  "parts": [
+   "hann",
+   "sjá"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "i-see-no",
+  "case": "ÞFET",
+  "is": "Ég sé ekki ___.",
+  "de": "Ich sehe {kein}.",
+  "parts": [
+   "ég",
+   "sjá",
+   "ekki"
+  ],
+  "groups": [
+   "person",
+   "animal",
+   "thing",
+   "food",
+   "place"
+  ]
+ },
+ {
+  "id": "she-has",
+  "case": "ÞFET",
+  "is": "Hún á ___.",
+  "de": "Sie hat {ein}.",
+  "parts": [
+   "hún",
+   "eiga"
+  ],
+  "groups": [
+   "animal",
+   "thing",
+   "family"
+  ]
+ },
+ {
+  "id": "i-have-no",
+  "case": "ÞFET",
+  "is": "Ég á ekki ___.",
+  "de": "Ich habe {kein}.",
+  "parts": [
+   "ég",
+   "eiga",
+   "ekki"
+  ],
+  "groups": [
+   "animal",
+   "thing",
+   "family"
+  ]
+ },
+ {
+  "id": "i-buy",
+  "case": "ÞFET",
+  "is": "Ég kaupi ___.",
+  "de": "Ich kaufe {ein}.",
+  "parts": [
+   "ég",
+   "kaupa"
+  ],
+  "groups": [
+   "animal",
+   "thing",
+   "food"
+  ]
+ }
+]

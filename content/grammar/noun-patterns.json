@@ -1,0 +1,83 @@
+{
+ "id": "noun-patterns",
+ "order": 2,
+ "title": "Fünf Muster für Nomen",
+ "summary": "An der Endung erkennst du oft das Geschlecht und wie sich das Wort verändert.",
+ "sections": [
+  {
+   "heading": "Die Endung verrät viel",
+   "paragraphs": [
+    "Diese fünf Muster decken sehr viele Alltagswörter ab. Es gibt Ausnahmen, zum Beispiel „epli“: Es endet auf -i und ist trotzdem sächlich."
+   ],
+   "table": {
+    "title": "Muster und Beispiele",
+    "columns": [
+     "Muster",
+     "Geschlecht",
+     "Beispiele"
+    ],
+    "rows": [
+     {
+      "label": "-ur, -ll",
+      "cells": [
+       "=männlich",
+       "=hestur, bíll"
+      ]
+     },
+     {
+      "label": "-i",
+      "cells": [
+       "=männlich",
+       "=penni, sími"
+      ]
+     },
+     {
+      "label": "-a",
+      "cells": [
+       "=weiblich",
+       "=kona, taska"
+      ]
+     },
+     {
+      "label": "ohne Endung",
+      "cells": [
+       "=weiblich",
+       "=bók, borg"
+      ]
+     },
+     {
+      "label": "ohne Endung ",
+      "cells": [
+       "=sächlich",
+       "=hús, borð"
+      ]
+     }
+    ]
+   },
+   "examples": []
+  },
+  {
+   "heading": "Ohne Endung: mitlernen",
+   "paragraphs": [
+    "Bei „bók“ und „hús“ siehst du dem Wort das Geschlecht nicht an. Lerne solche Wörter immer zusammen mit ihrem Geschlecht."
+   ],
+   "examples": [
+    {
+     "is": "Þetta er borg. Hún er hér.",
+     "de": "Das ist eine Stadt. Sie ist hier."
+    },
+    {
+     "is": "Þetta er borð. Það er hér.",
+     "de": "Das ist ein Tisch. Er ist hier."
+    }
+   ]
+  }
+ ],
+ "pitfalls": [
+  {
+   "wrong": "Þetta er epli. Hann er hér.",
+   "right": "Þetta er epli. Það er hér.",
+   "why": "„Epli“ endet auf -i, ist aber sächlich."
+  }
+ ]
+}

@@ -1,7 +1,6 @@
 "use client"
 
 import { useId, useState } from "react"
-import { AudioButton } from "@/components/audio"
 import { Button } from "@/components/ui/button"
 import { Field, FieldDescription, FieldGroup, FieldLabel } from "@/components/ui/field"
 import { useFormIndex } from "@/hooks/use-form-index"
@@ -46,22 +45,14 @@ export function TypedExercise({
       }}
     >
       <FieldGroup>
-        {view.audio && (
-          <div>
-            <AudioButton text={resolveGender(view.audio, settings.gender)} label={t.common.play} />
-          </div>
-        )}
-        {(given || view.de) && (
-          <div className="flex flex-col gap-1">
-            {given && <p className="text-xl font-medium" lang="is">{given}</p>}
-            {view.de && <p className={given ? "text-muted-foreground" : "text-xl font-medium"}>{view.de}</p>}
-          </div>
-        )}
+        <div className="flex flex-col gap-1">
+          {given && <p className="text-xl font-medium" lang="is">{given}</p>}
+          <p className={given ? "text-muted-foreground" : "text-xl font-medium"}>{view.de}</p>
+        </div>
         <Field data-disabled={done || undefined}>
           <FieldLabel htmlFor={id}>{t.exercise.answer}</FieldLabel>
           <AnswerInput id={id} value={value} onValueChange={setValue} disabled={done} autoFocus />
           {view.lemma && <FieldDescription>{t.exercise.lemma(view.lemma)}</FieldDescription>}
-          {view.hint && <FieldDescription>{view.hint}</FieldDescription>}
         </Field>
         {!done && (
           <Button type="submit" size="lg" className="self-start" disabled={!value.trim()}>

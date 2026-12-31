@@ -1,0 +1,7774 @@
+[
+ {
+  "id": "hestur.noun-m:gender",
+  "word": "hestur.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "three-genders",
+    "text": "Þetta er hestur. ___ er hér.",
+    "de": "Das ist ein Pferd. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„hestur“ ist männlich, also „hann“. Im Deutschen ist es anders: das Pferd."
+   }
+  ]
+ },
+ {
+  "id": "penni.noun-m:gender",
+  "word": "penni.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "three-genders",
+    "text": "Þetta er penni. ___ er hér.",
+    "de": "Das ist ein Stift. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„penni“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "kona.noun-f:gender",
+  "word": "kona.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "three-genders",
+    "text": "Þetta er kona. ___ er hér.",
+    "de": "Das ist eine Frau. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„kona“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "bók.noun-f:gender",
+  "word": "bók.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "three-genders",
+    "text": "Þetta er bók. ___ er hér.",
+    "de": "Das ist ein Buch. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„bók“ ist weiblich, also „hún“. Im Deutschen ist es anders: das Buch."
+   }
+  ]
+ },
+ {
+  "id": "hús.noun-n:gender",
+  "word": "hús.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "three-genders",
+    "text": "Þetta er hús. ___ er hér.",
+    "de": "Das ist ein Haus. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„hús“ ist sächlich, also „það“."
+   }
+  ]
+ },
+ {
+  "id": "hundur.noun-m:gender",
+  "word": "hundur.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-i",
+    "text": "Þetta er hundur. ___ er hér.",
+    "de": "Das ist ein Hund. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„hundur“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "sími.noun-m:gender",
+  "word": "sími.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-i",
+    "text": "Þetta er sími. ___ er hér.",
+    "de": "Das ist ein Telefon. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„sími“ ist männlich, also „hann“. Im Deutschen ist es anders: das Telefon."
+   }
+  ]
+ },
+ {
+  "id": "kaka.noun-f:gender",
+  "word": "kaka.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-i",
+    "text": "Þetta er kaka. ___ er hér.",
+    "de": "Das ist ein Kuchen. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„kaka“ ist weiblich, also „hún“. Im Deutschen ist es anders: der Kuchen."
+   }
+  ]
+ },
+ {
+  "id": "mynd.noun-f:gender",
+  "word": "mynd.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-i",
+    "text": "Þetta er mynd. ___ er hér.",
+    "de": "Das ist ein Bild. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„mynd“ ist weiblich, also „hún“. Im Deutschen ist es anders: das Bild."
+   }
+  ]
+ },
+ {
+  "id": "borð.noun-n:gender",
+  "word": "borð.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-i",
+    "text": "Þetta er borð. ___ er hér.",
+    "de": "Das ist ein Tisch. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„borð“ ist sächlich, also „það“. Im Deutschen ist es anders: der Tisch."
+   }
+  ]
+ },
+ {
+  "id": "bíll.noun-m:gender",
+  "word": "bíll.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-a",
+    "text": "Þetta er bíll. ___ er hér.",
+    "de": "Das ist ein Auto. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„bíll“ ist männlich, also „hann“. Im Deutschen ist es anders: das Auto."
+   }
+  ]
+ },
+ {
+  "id": "banani.noun-m:gender",
+  "word": "banani.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-a",
+    "text": "Þetta er banani. ___ er hér.",
+    "de": "Das ist eine Banane. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„banani“ ist männlich, also „hann“. Im Deutschen ist es anders: die Banane."
+   }
+  ]
+ },
+ {
+  "id": "taska.noun-f:gender",
+  "word": "taska.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-a",
+    "text": "Þetta er taska. ___ er hér.",
+    "de": "Das ist eine Tasche. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„taska“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "hurð.noun-f:gender",
+  "word": "hurð.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-a",
+    "text": "Þetta er hurð. ___ er hér.",
+    "de": "Das ist eine Tür. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„hurð“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "epli.noun-n:gender",
+  "word": "epli.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-a",
+    "text": "Þetta er epli. ___ er hér.",
+    "de": "Das ist ein Apfel. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„epli“ ist sächlich, also „það“. Im Deutschen ist es anders: der Apfel."
+   }
+  ]
+ },
+ {
+  "id": "strákur.noun-m:gender",
+  "word": "strákur.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-ur",
+    "text": "Þetta er strákur. ___ er hér.",
+    "de": "Das ist ein Junge. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„strákur“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "kennari.noun-m:gender",
+  "word": "kennari.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-ur",
+    "text": "Þetta er kennari. ___ er hér.",
+    "de": "Das ist ein Lehrer. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„kennari“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "stelpa.noun-f:gender",
+  "word": "stelpa.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-ur",
+    "text": "Þetta er stelpa. ___ er hér.",
+    "de": "Das ist ein Mädchen. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„stelpa“ ist weiblich, also „hún“. Im Deutschen ist es anders: das Mädchen."
+   }
+  ]
+ },
+ {
+  "id": "búð.noun-f:gender",
+  "word": "búð.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-ur",
+    "text": "Þetta er búð. ___ er hér.",
+    "de": "Das ist ein Laden. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„búð“ ist weiblich, also „hún“. Im Deutschen ist es anders: der Laden."
+   }
+  ]
+ },
+ {
+  "id": "barn.noun-n:gender",
+  "word": "barn.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "ending-ur",
+    "text": "Þetta er barn. ___ er hér.",
+    "de": "Das ist ein Kind. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„barn“ ist sächlich, also „það“."
+   }
+  ]
+ },
+ {
+  "id": "stóll.noun-m:gender",
+  "word": "stóll.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "no-ending",
+    "text": "Þetta er stóll. ___ er hér.",
+    "de": "Das ist ein Stuhl. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„stóll“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "bolli.noun-m:gender",
+  "word": "bolli.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "no-ending",
+    "text": "Þetta er bolli. ___ er hér.",
+    "de": "Das ist eine Tasse. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„bolli“ ist männlich, also „hann“. Im Deutschen ist es anders: die Tasse."
+   }
+  ]
+ },
+ {
+  "id": "tölva.noun-f:gender",
+  "word": "tölva.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "no-ending",
+    "text": "Þetta er tölva. ___ er hér.",
+    "de": "Das ist ein Computer. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„tölva“ ist weiblich, also „hún“. Im Deutschen ist es anders: der Computer."
+   }
+  ]
+ },
+ {
+  "id": "borg.noun-f:gender",
+  "word": "borg.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "no-ending",
+    "text": "Þetta er borg. ___ er hér.",
+    "de": "Das ist eine Stadt. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„borg“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "hjól.noun-n:gender",
+  "word": "hjól.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "no-ending",
+    "text": "Þetta er hjól. ___ er hér.",
+    "de": "Das ist ein Fahrrad. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„hjól“ ist sächlich, also „það“."
+   }
+  ]
+ },
+ {
+  "id": "fiskur.noun-m:gender",
+  "word": "fiskur.noun-m",
+  "skill": "gender",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "false-friends",
+    "text": "Þetta er fiskur. ___ er hér.",
+    "de": "Das ist ein Fisch. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„fiskur“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "afi.noun-m:gender",
+  "word": "afi.noun-m",
+  "skill": "gender",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "false-friends",
+    "text": "Þetta er afi. ___ er hér.",
+    "de": "Das ist ein Opa. Er ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 0,
+    "explanation": "„afi“ ist männlich, also „hann“."
+   }
+  ]
+ },
+ {
+  "id": "súpa.noun-f:gender",
+  "word": "súpa.noun-f",
+  "skill": "gender",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "false-friends",
+    "text": "Þetta er súpa. ___ er hér.",
+    "de": "Das ist eine Suppe. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„súpa“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "skál.noun-f:gender",
+  "word": "skál.noun-f",
+  "skill": "gender",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "false-friends",
+    "text": "Þetta er skál. ___ er hér.",
+    "de": "Das ist eine Schüssel. Sie ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 1,
+    "explanation": "„skál“ ist weiblich, also „hún“."
+   }
+  ]
+ },
+ {
+  "id": "brauð.noun-n:gender",
+  "word": "brauð.noun-n",
+  "skill": "gender",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "pronoun",
+    "type": "cloze",
+    "unit": "false-friends",
+    "text": "Þetta er brauð. ___ er hér.",
+    "de": "Das ist ein Brot. Es ist hier.",
+    "options": [
+     "Hann",
+     "Hún",
+     "Það"
+    ],
+    "answer": 2,
+    "explanation": "„brauð“ ist sächlich, also „það“."
+   }
+  ]
+ },
+ {
+  "id": "hestur.noun-m:NFET",
+  "word": "hestur.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hestur"
+    ],
+    "de": "Das ist ein Pferd.",
+    "accepted": [
+     "Þetta er hestur."
+    ],
+    "gap": {
+     "word": "hestur",
+     "lemma": "hestur",
+     "wrong": [
+      "hest",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hestur“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "hestur"
+    ],
+    "de": "Hier ist ein Pferd.",
+    "accepted": [
+     "Hér er hestur."
+    ],
+    "gap": {
+     "word": "hestur",
+     "lemma": "hestur",
+     "wrong": [
+      "hest",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hestur“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hestur"
+    ],
+    "de": "Ist das ein Pferd?",
+    "accepted": [
+     "Er þetta hestur?"
+    ],
+    "gap": {
+     "word": "hestur",
+     "lemma": "hestur",
+     "wrong": [
+      "hest",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hestur“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "hestur"
+    ],
+    "de": "Das ist kein Pferd.",
+    "accepted": [
+     "Þetta er ekki hestur."
+    ],
+    "gap": {
+     "word": "hestur",
+     "lemma": "hestur",
+     "wrong": [
+      "hest",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hestur“."
+   }
+  ]
+ },
+ {
+  "id": "bíll.noun-m:NFET",
+  "word": "bíll.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bíll"
+    ],
+    "de": "Das ist ein Auto.",
+    "accepted": [
+     "Þetta er bíll."
+    ],
+    "gap": {
+     "word": "bíll",
+     "lemma": "bíll",
+     "wrong": [
+      "bíl",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bíll“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "bíll"
+    ],
+    "de": "Hier ist ein Auto.",
+    "accepted": [
+     "Hér er bíll."
+    ],
+    "gap": {
+     "word": "bíll",
+     "lemma": "bíll",
+     "wrong": [
+      "bíl",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bíll“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bíll"
+    ],
+    "de": "Ist das ein Auto?",
+    "accepted": [
+     "Er þetta bíll?"
+    ],
+    "gap": {
+     "word": "bíll",
+     "lemma": "bíll",
+     "wrong": [
+      "bíl",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bíll“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "bíll"
+    ],
+    "de": "Das ist kein Auto.",
+    "accepted": [
+     "Þetta er ekki bíll."
+    ],
+    "gap": {
+     "word": "bíll",
+     "lemma": "bíll",
+     "wrong": [
+      "bíl",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bíll“."
+   }
+  ]
+ },
+ {
+  "id": "penni.noun-m:NFET",
+  "word": "penni.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "penni"
+    ],
+    "de": "Das ist ein Stift.",
+    "accepted": [
+     "Þetta er penni."
+    ],
+    "gap": {
+     "word": "penni",
+     "lemma": "penni",
+     "wrong": [
+      "penna",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „penni“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "penni"
+    ],
+    "de": "Hier ist ein Stift.",
+    "accepted": [
+     "Hér er penni."
+    ],
+    "gap": {
+     "word": "penni",
+     "lemma": "penni",
+     "wrong": [
+      "penna",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „penni“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "penni"
+    ],
+    "de": "Ist das ein Stift?",
+    "accepted": [
+     "Er þetta penni?"
+    ],
+    "gap": {
+     "word": "penni",
+     "lemma": "penni",
+     "wrong": [
+      "penna",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „penni“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "penni"
+    ],
+    "de": "Das ist kein Stift.",
+    "accepted": [
+     "Þetta er ekki penni."
+    ],
+    "gap": {
+     "word": "penni",
+     "lemma": "penni",
+     "wrong": [
+      "penna",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „penni“."
+   }
+  ]
+ },
+ {
+  "id": "kennari.noun-m:NFET",
+  "word": "kennari.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kennari"
+    ],
+    "de": "Das ist ein Lehrer.",
+    "accepted": [
+     "Þetta er kennari."
+    ],
+    "gap": {
+     "word": "kennari",
+     "lemma": "kennari",
+     "wrong": [
+      "kennara",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kennari“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "kennari"
+    ],
+    "de": "Hier ist ein Lehrer.",
+    "accepted": [
+     "Hér er kennari."
+    ],
+    "gap": {
+     "word": "kennari",
+     "lemma": "kennari",
+     "wrong": [
+      "kennara",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kennari“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kennari"
+    ],
+    "de": "Ist das ein Lehrer?",
+    "accepted": [
+     "Er þetta kennari?"
+    ],
+    "gap": {
+     "word": "kennari",
+     "lemma": "kennari",
+     "wrong": [
+      "kennara",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kennari“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "kennari"
+    ],
+    "de": "Das ist kein Lehrer.",
+    "accepted": [
+     "Þetta er ekki kennari."
+    ],
+    "gap": {
+     "word": "kennari",
+     "lemma": "kennari",
+     "wrong": [
+      "kennara",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kennari“."
+   }
+  ]
+ },
+ {
+  "id": "kona.noun-f:NFET",
+  "word": "kona.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kona"
+    ],
+    "de": "Das ist eine Frau.",
+    "accepted": [
+     "Þetta er kona."
+    ],
+    "gap": {
+     "word": "kona",
+     "lemma": "kona",
+     "wrong": [
+      "konu",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kona“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "kona"
+    ],
+    "de": "Hier ist eine Frau.",
+    "accepted": [
+     "Hér er kona."
+    ],
+    "gap": {
+     "word": "kona",
+     "lemma": "kona",
+     "wrong": [
+      "konu",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kona“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kona"
+    ],
+    "de": "Ist das eine Frau?",
+    "accepted": [
+     "Er þetta kona?"
+    ],
+    "gap": {
+     "word": "kona",
+     "lemma": "kona",
+     "wrong": [
+      "konu",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kona“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "kona"
+    ],
+    "de": "Das ist keine Frau.",
+    "accepted": [
+     "Þetta er ekki kona."
+    ],
+    "gap": {
+     "word": "kona",
+     "lemma": "kona",
+     "wrong": [
+      "konu",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kona“."
+   }
+  ]
+ },
+ {
+  "id": "taska.noun-f:NFET",
+  "word": "taska.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "taska"
+    ],
+    "de": "Das ist eine Tasche.",
+    "accepted": [
+     "Þetta er taska."
+    ],
+    "gap": {
+     "word": "taska",
+     "lemma": "taska",
+     "wrong": [
+      "tösku",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „taska“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "taska"
+    ],
+    "de": "Hier ist eine Tasche.",
+    "accepted": [
+     "Hér er taska."
+    ],
+    "gap": {
+     "word": "taska",
+     "lemma": "taska",
+     "wrong": [
+      "tösku",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „taska“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "taska"
+    ],
+    "de": "Ist das eine Tasche?",
+    "accepted": [
+     "Er þetta taska?"
+    ],
+    "gap": {
+     "word": "taska",
+     "lemma": "taska",
+     "wrong": [
+      "tösku",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „taska“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "taska"
+    ],
+    "de": "Das ist keine Tasche.",
+    "accepted": [
+     "Þetta er ekki taska."
+    ],
+    "gap": {
+     "word": "taska",
+     "lemma": "taska",
+     "wrong": [
+      "tösku",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „taska“."
+   }
+  ]
+ },
+ {
+  "id": "bók.noun-f:NFET",
+  "word": "bók.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bók"
+    ],
+    "de": "Das ist ein Buch.",
+    "accepted": [
+     "Þetta er bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bók“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "bók"
+    ],
+    "de": "Hier ist ein Buch.",
+    "accepted": [
+     "Hér er bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bók“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bók"
+    ],
+    "de": "Ist das ein Buch?",
+    "accepted": [
+     "Er þetta bók?"
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bók“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "bók"
+    ],
+    "de": "Das ist kein Buch.",
+    "accepted": [
+     "Þetta er ekki bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bók“."
+   }
+  ]
+ },
+ {
+  "id": "hurð.noun-f:NFET",
+  "word": "hurð.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hurð"
+    ],
+    "de": "Das ist eine Tür.",
+    "accepted": [
+     "Þetta er hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hurð“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "hurð"
+    ],
+    "de": "Hier ist eine Tür.",
+    "accepted": [
+     "Hér er hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hurð“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hurð"
+    ],
+    "de": "Ist das eine Tür?",
+    "accepted": [
+     "Er þetta hurð?"
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hurð“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "hurð"
+    ],
+    "de": "Das ist keine Tür.",
+    "accepted": [
+     "Þetta er ekki hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hurð“."
+   }
+  ]
+ },
+ {
+  "id": "hús.noun-n:NFET",
+  "word": "hús.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hús"
+    ],
+    "de": "Das ist ein Haus.",
+    "accepted": [
+     "Þetta er hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hús“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "hús"
+    ],
+    "de": "Hier ist ein Haus.",
+    "accepted": [
+     "Hér er hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hús“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hús"
+    ],
+    "de": "Ist das ein Haus?",
+    "accepted": [
+     "Er þetta hús?"
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hús“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "hús"
+    ],
+    "de": "Das ist kein Haus.",
+    "accepted": [
+     "Þetta er ekki hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hús“."
+   }
+  ]
+ },
+ {
+  "id": "epli.noun-n:NFET",
+  "word": "epli.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "epli"
+    ],
+    "de": "Das ist ein Apfel.",
+    "accepted": [
+     "Þetta er epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „epli“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "epli"
+    ],
+    "de": "Hier ist ein Apfel.",
+    "accepted": [
+     "Hér er epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „epli“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "epli"
+    ],
+    "de": "Ist das ein Apfel?",
+    "accepted": [
+     "Er þetta epli?"
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „epli“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "epli"
+    ],
+    "de": "Das ist kein Apfel.",
+    "accepted": [
+     "Þetta er ekki epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „epli“."
+   }
+  ]
+ },
+ {
+  "id": "hundur.noun-m:NFET",
+  "word": "hundur.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hundur"
+    ],
+    "de": "Das ist ein Hund.",
+    "accepted": [
+     "Þetta er hundur."
+    ],
+    "gap": {
+     "word": "hundur",
+     "lemma": "hundur",
+     "wrong": [
+      "hund",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hundur“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "hundur"
+    ],
+    "de": "Hier ist ein Hund.",
+    "accepted": [
+     "Hér er hundur."
+    ],
+    "gap": {
+     "word": "hundur",
+     "lemma": "hundur",
+     "wrong": [
+      "hund",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hundur“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hundur"
+    ],
+    "de": "Ist das ein Hund?",
+    "accepted": [
+     "Er þetta hundur?"
+    ],
+    "gap": {
+     "word": "hundur",
+     "lemma": "hundur",
+     "wrong": [
+      "hund",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hundur“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "hundur"
+    ],
+    "de": "Das ist kein Hund.",
+    "accepted": [
+     "Þetta er ekki hundur."
+    ],
+    "gap": {
+     "word": "hundur",
+     "lemma": "hundur",
+     "wrong": [
+      "hund",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hundur“."
+   }
+  ]
+ },
+ {
+  "id": "strákur.noun-m:NFET",
+  "word": "strákur.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "strákur"
+    ],
+    "de": "Das ist ein Junge.",
+    "accepted": [
+     "Þetta er strákur."
+    ],
+    "gap": {
+     "word": "strákur",
+     "lemma": "strákur",
+     "wrong": [
+      "strák",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „strákur“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "strákur"
+    ],
+    "de": "Hier ist ein Junge.",
+    "accepted": [
+     "Hér er strákur."
+    ],
+    "gap": {
+     "word": "strákur",
+     "lemma": "strákur",
+     "wrong": [
+      "strák",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „strákur“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "strákur"
+    ],
+    "de": "Ist das ein Junge?",
+    "accepted": [
+     "Er þetta strákur?"
+    ],
+    "gap": {
+     "word": "strákur",
+     "lemma": "strákur",
+     "wrong": [
+      "strák",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „strákur“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "strákur"
+    ],
+    "de": "Das ist kein Junge.",
+    "accepted": [
+     "Þetta er ekki strákur."
+    ],
+    "gap": {
+     "word": "strákur",
+     "lemma": "strákur",
+     "wrong": [
+      "strák",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „strákur“."
+   }
+  ]
+ },
+ {
+  "id": "sími.noun-m:NFET",
+  "word": "sími.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "sími"
+    ],
+    "de": "Das ist ein Telefon.",
+    "accepted": [
+     "Þetta er sími."
+    ],
+    "gap": {
+     "word": "sími",
+     "lemma": "sími",
+     "wrong": [
+      "síma",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „sími“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "sími"
+    ],
+    "de": "Hier ist ein Telefon.",
+    "accepted": [
+     "Hér er sími."
+    ],
+    "gap": {
+     "word": "sími",
+     "lemma": "sími",
+     "wrong": [
+      "síma",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „sími“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "sími"
+    ],
+    "de": "Ist das ein Telefon?",
+    "accepted": [
+     "Er þetta sími?"
+    ],
+    "gap": {
+     "word": "sími",
+     "lemma": "sími",
+     "wrong": [
+      "síma",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „sími“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "sími"
+    ],
+    "de": "Das ist kein Telefon.",
+    "accepted": [
+     "Þetta er ekki sími."
+    ],
+    "gap": {
+     "word": "sími",
+     "lemma": "sími",
+     "wrong": [
+      "síma",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „sími“."
+   }
+  ]
+ },
+ {
+  "id": "bolli.noun-m:NFET",
+  "word": "bolli.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bolli"
+    ],
+    "de": "Das ist eine Tasse.",
+    "accepted": [
+     "Þetta er bolli."
+    ],
+    "gap": {
+     "word": "bolli",
+     "lemma": "bolli",
+     "wrong": [
+      "bolla",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bolli“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "bolli"
+    ],
+    "de": "Hier ist eine Tasse.",
+    "accepted": [
+     "Hér er bolli."
+    ],
+    "gap": {
+     "word": "bolli",
+     "lemma": "bolli",
+     "wrong": [
+      "bolla",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bolli“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "bolli"
+    ],
+    "de": "Ist das eine Tasse?",
+    "accepted": [
+     "Er þetta bolli?"
+    ],
+    "gap": {
+     "word": "bolli",
+     "lemma": "bolli",
+     "wrong": [
+      "bolla",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bolli“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "bolli"
+    ],
+    "de": "Das ist keine Tasse.",
+    "accepted": [
+     "Þetta er ekki bolli."
+    ],
+    "gap": {
+     "word": "bolli",
+     "lemma": "bolli",
+     "wrong": [
+      "bolla",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „bolli“."
+   }
+  ]
+ },
+ {
+  "id": "kaka.noun-f:NFET",
+  "word": "kaka.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kaka"
+    ],
+    "de": "Das ist ein Kuchen.",
+    "accepted": [
+     "Þetta er kaka."
+    ],
+    "gap": {
+     "word": "kaka",
+     "lemma": "kaka",
+     "wrong": [
+      "köku",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kaka“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "kaka"
+    ],
+    "de": "Hier ist ein Kuchen.",
+    "accepted": [
+     "Hér er kaka."
+    ],
+    "gap": {
+     "word": "kaka",
+     "lemma": "kaka",
+     "wrong": [
+      "köku",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kaka“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "kaka"
+    ],
+    "de": "Ist das ein Kuchen?",
+    "accepted": [
+     "Er þetta kaka?"
+    ],
+    "gap": {
+     "word": "kaka",
+     "lemma": "kaka",
+     "wrong": [
+      "köku",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kaka“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "kaka"
+    ],
+    "de": "Das ist kein Kuchen.",
+    "accepted": [
+     "Þetta er ekki kaka."
+    ],
+    "gap": {
+     "word": "kaka",
+     "lemma": "kaka",
+     "wrong": [
+      "köku",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „kaka“."
+   }
+  ]
+ },
+ {
+  "id": "stelpa.noun-f:NFET",
+  "word": "stelpa.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "stelpa"
+    ],
+    "de": "Das ist ein Mädchen.",
+    "accepted": [
+     "Þetta er stelpa."
+    ],
+    "gap": {
+     "word": "stelpa",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpu",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stelpa“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "stelpa"
+    ],
+    "de": "Hier ist ein Mädchen.",
+    "accepted": [
+     "Hér er stelpa."
+    ],
+    "gap": {
+     "word": "stelpa",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpu",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stelpa“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "stelpa"
+    ],
+    "de": "Ist das ein Mädchen?",
+    "accepted": [
+     "Er þetta stelpa?"
+    ],
+    "gap": {
+     "word": "stelpa",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpu",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stelpa“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "stelpa"
+    ],
+    "de": "Das ist kein Mädchen.",
+    "accepted": [
+     "Þetta er ekki stelpa."
+    ],
+    "gap": {
+     "word": "stelpa",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpu",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stelpa“."
+   }
+  ]
+ },
+ {
+  "id": "mynd.noun-f:NFET",
+  "word": "mynd.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "mynd"
+    ],
+    "de": "Das ist ein Bild.",
+    "accepted": [
+     "Þetta er mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „mynd“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "mynd"
+    ],
+    "de": "Hier ist ein Bild.",
+    "accepted": [
+     "Hér er mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „mynd“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "mynd"
+    ],
+    "de": "Ist das ein Bild?",
+    "accepted": [
+     "Er þetta mynd?"
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „mynd“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "mynd"
+    ],
+    "de": "Das ist kein Bild.",
+    "accepted": [
+     "Þetta er ekki mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „mynd“."
+   }
+  ]
+ },
+ {
+  "id": "búð.noun-f:NFET",
+  "word": "búð.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "búð"
+    ],
+    "de": "Das ist ein Laden.",
+    "accepted": [
+     "Þetta er búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „búð“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "búð"
+    ],
+    "de": "Hier ist ein Laden.",
+    "accepted": [
+     "Hér er búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „búð“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "búð"
+    ],
+    "de": "Ist das ein Laden?",
+    "accepted": [
+     "Er þetta búð?"
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „búð“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "búð"
+    ],
+    "de": "Das ist kein Laden.",
+    "accepted": [
+     "Þetta er ekki búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „búð“."
+   }
+  ]
+ },
+ {
+  "id": "borð.noun-n:NFET",
+  "word": "borð.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "borð"
+    ],
+    "de": "Das ist ein Tisch.",
+    "accepted": [
+     "Þetta er borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borð“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "borð"
+    ],
+    "de": "Hier ist ein Tisch.",
+    "accepted": [
+     "Hér er borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borð“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "borð"
+    ],
+    "de": "Ist das ein Tisch?",
+    "accepted": [
+     "Er þetta borð?"
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borð“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "borð"
+    ],
+    "de": "Das ist kein Tisch.",
+    "accepted": [
+     "Þetta er ekki borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borð“."
+   }
+  ]
+ },
+ {
+  "id": "barn.noun-n:NFET",
+  "word": "barn.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "barn"
+    ],
+    "de": "Das ist ein Kind.",
+    "accepted": [
+     "Þetta er barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „barn“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "barn"
+    ],
+    "de": "Hier ist ein Kind.",
+    "accepted": [
+     "Hér er barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „barn“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "barn"
+    ],
+    "de": "Ist das ein Kind?",
+    "accepted": [
+     "Er þetta barn?"
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „barn“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "barn"
+    ],
+    "de": "Das ist kein Kind.",
+    "accepted": [
+     "Þetta er ekki barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „barn“."
+   }
+  ]
+ },
+ {
+  "id": "stóll.noun-m:NFET",
+  "word": "stóll.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "stóll"
+    ],
+    "de": "Das ist ein Stuhl.",
+    "accepted": [
+     "Þetta er stóll."
+    ],
+    "gap": {
+     "word": "stóll",
+     "lemma": "stóll",
+     "wrong": [
+      "stól",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stóll“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "stóll"
+    ],
+    "de": "Hier ist ein Stuhl.",
+    "accepted": [
+     "Hér er stóll."
+    ],
+    "gap": {
+     "word": "stóll",
+     "lemma": "stóll",
+     "wrong": [
+      "stól",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stóll“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "stóll"
+    ],
+    "de": "Ist das ein Stuhl?",
+    "accepted": [
+     "Er þetta stóll?"
+    ],
+    "gap": {
+     "word": "stóll",
+     "lemma": "stóll",
+     "wrong": [
+      "stól",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stóll“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "stóll"
+    ],
+    "de": "Das ist kein Stuhl.",
+    "accepted": [
+     "Þetta er ekki stóll."
+    ],
+    "gap": {
+     "word": "stóll",
+     "lemma": "stóll",
+     "wrong": [
+      "stól",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „stóll“."
+   }
+  ]
+ },
+ {
+  "id": "fiskur.noun-m:NFET",
+  "word": "fiskur.noun-m",
+  "skill": "NFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "fiskur"
+    ],
+    "de": "Das ist ein Fisch.",
+    "accepted": [
+     "Þetta er fiskur."
+    ],
+    "gap": {
+     "word": "fiskur",
+     "lemma": "fiskur",
+     "wrong": [
+      "fisk",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „fiskur“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "fiskur"
+    ],
+    "de": "Hier ist ein Fisch.",
+    "accepted": [
+     "Hér er fiskur."
+    ],
+    "gap": {
+     "word": "fiskur",
+     "lemma": "fiskur",
+     "wrong": [
+      "fisk",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „fiskur“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "fiskur"
+    ],
+    "de": "Ist das ein Fisch?",
+    "accepted": [
+     "Er þetta fiskur?"
+    ],
+    "gap": {
+     "word": "fiskur",
+     "lemma": "fiskur",
+     "wrong": [
+      "fisk",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „fiskur“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "fiskur"
+    ],
+    "de": "Das ist kein Fisch.",
+    "accepted": [
+     "Þetta er ekki fiskur."
+    ],
+    "gap": {
+     "word": "fiskur",
+     "lemma": "fiskur",
+     "wrong": [
+      "fisk",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „fiskur“."
+   }
+  ]
+ },
+ {
+  "id": "banani.noun-m:NFET",
+  "word": "banani.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "banani"
+    ],
+    "de": "Das ist eine Banane.",
+    "accepted": [
+     "Þetta er banani."
+    ],
+    "gap": {
+     "word": "banani",
+     "lemma": "banani",
+     "wrong": [
+      "banana",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „banani“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "banani"
+    ],
+    "de": "Hier ist eine Banane.",
+    "accepted": [
+     "Hér er banani."
+    ],
+    "gap": {
+     "word": "banani",
+     "lemma": "banani",
+     "wrong": [
+      "banana",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „banani“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "banani"
+    ],
+    "de": "Ist das eine Banane?",
+    "accepted": [
+     "Er þetta banani?"
+    ],
+    "gap": {
+     "word": "banani",
+     "lemma": "banani",
+     "wrong": [
+      "banana",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „banani“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "banani"
+    ],
+    "de": "Das ist keine Banane.",
+    "accepted": [
+     "Þetta er ekki banani."
+    ],
+    "gap": {
+     "word": "banani",
+     "lemma": "banani",
+     "wrong": [
+      "banana",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „banani“."
+   }
+  ]
+ },
+ {
+  "id": "afi.noun-m:NFET",
+  "word": "afi.noun-m",
+  "skill": "NFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "afi"
+    ],
+    "de": "Das ist ein Opa.",
+    "accepted": [
+     "Þetta er afi."
+    ],
+    "gap": {
+     "word": "afi",
+     "lemma": "afi",
+     "wrong": [
+      "afa",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „afi“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "afi"
+    ],
+    "de": "Hier ist ein Opa.",
+    "accepted": [
+     "Hér er afi."
+    ],
+    "gap": {
+     "word": "afi",
+     "lemma": "afi",
+     "wrong": [
+      "afa",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „afi“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "afi"
+    ],
+    "de": "Ist das ein Opa?",
+    "accepted": [
+     "Er þetta afi?"
+    ],
+    "gap": {
+     "word": "afi",
+     "lemma": "afi",
+     "wrong": [
+      "afa",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „afi“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "afi"
+    ],
+    "de": "Das ist kein Opa.",
+    "accepted": [
+     "Þetta er ekki afi."
+    ],
+    "gap": {
+     "word": "afi",
+     "lemma": "afi",
+     "wrong": [
+      "afa",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „afi“."
+   }
+  ]
+ },
+ {
+  "id": "tölva.noun-f:NFET",
+  "word": "tölva.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "tölva"
+    ],
+    "de": "Das ist ein Computer.",
+    "accepted": [
+     "Þetta er tölva."
+    ],
+    "gap": {
+     "word": "tölva",
+     "lemma": "tölva",
+     "wrong": [
+      "tölvu",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „tölva“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "tölva"
+    ],
+    "de": "Hier ist ein Computer.",
+    "accepted": [
+     "Hér er tölva."
+    ],
+    "gap": {
+     "word": "tölva",
+     "lemma": "tölva",
+     "wrong": [
+      "tölvu",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „tölva“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "tölva"
+    ],
+    "de": "Ist das ein Computer?",
+    "accepted": [
+     "Er þetta tölva?"
+    ],
+    "gap": {
+     "word": "tölva",
+     "lemma": "tölva",
+     "wrong": [
+      "tölvu",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „tölva“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "tölva"
+    ],
+    "de": "Das ist kein Computer.",
+    "accepted": [
+     "Þetta er ekki tölva."
+    ],
+    "gap": {
+     "word": "tölva",
+     "lemma": "tölva",
+     "wrong": [
+      "tölvu",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „tölva“."
+   }
+  ]
+ },
+ {
+  "id": "súpa.noun-f:NFET",
+  "word": "súpa.noun-f",
+  "skill": "NFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "súpa"
+    ],
+    "de": "Das ist eine Suppe.",
+    "accepted": [
+     "Þetta er súpa."
+    ],
+    "gap": {
+     "word": "súpa",
+     "lemma": "súpa",
+     "wrong": [
+      "súpu",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „súpa“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "súpa"
+    ],
+    "de": "Hier ist eine Suppe.",
+    "accepted": [
+     "Hér er súpa."
+    ],
+    "gap": {
+     "word": "súpa",
+     "lemma": "súpa",
+     "wrong": [
+      "súpu",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „súpa“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "súpa"
+    ],
+    "de": "Ist das eine Suppe?",
+    "accepted": [
+     "Er þetta súpa?"
+    ],
+    "gap": {
+     "word": "súpa",
+     "lemma": "súpa",
+     "wrong": [
+      "súpu",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „súpa“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "súpa"
+    ],
+    "de": "Das ist keine Suppe.",
+    "accepted": [
+     "Þetta er ekki súpa."
+    ],
+    "gap": {
+     "word": "súpa",
+     "lemma": "súpa",
+     "wrong": [
+      "súpu",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „súpa“."
+   }
+  ]
+ },
+ {
+  "id": "borg.noun-f:NFET",
+  "word": "borg.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "borg"
+    ],
+    "de": "Das ist eine Stadt.",
+    "accepted": [
+     "Þetta er borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borg“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "borg"
+    ],
+    "de": "Hier ist eine Stadt.",
+    "accepted": [
+     "Hér er borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borg“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "borg"
+    ],
+    "de": "Ist das eine Stadt?",
+    "accepted": [
+     "Er þetta borg?"
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borg“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "borg"
+    ],
+    "de": "Das ist keine Stadt.",
+    "accepted": [
+     "Þetta er ekki borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „borg“."
+   }
+  ]
+ },
+ {
+  "id": "skál.noun-f:NFET",
+  "word": "skál.noun-f",
+  "skill": "NFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "skál"
+    ],
+    "de": "Das ist eine Schüssel.",
+    "accepted": [
+     "Þetta er skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „skál“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "skál"
+    ],
+    "de": "Hier ist eine Schüssel.",
+    "accepted": [
+     "Hér er skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „skál“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "skál"
+    ],
+    "de": "Ist das eine Schüssel?",
+    "accepted": [
+     "Er þetta skál?"
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „skál“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "skál"
+    ],
+    "de": "Das ist keine Schüssel.",
+    "accepted": [
+     "Þetta er ekki skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „skál“."
+   }
+  ]
+ },
+ {
+  "id": "hjól.noun-n:NFET",
+  "word": "hjól.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hjól"
+    ],
+    "de": "Das ist ein Fahrrad.",
+    "accepted": [
+     "Þetta er hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hjól“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "hjól"
+    ],
+    "de": "Hier ist ein Fahrrad.",
+    "accepted": [
+     "Hér er hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hjól“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "hjól"
+    ],
+    "de": "Ist das ein Fahrrad?",
+    "accepted": [
+     "Er þetta hjól?"
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hjól“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "hjól"
+    ],
+    "de": "Das ist kein Fahrrad.",
+    "accepted": [
+     "Þetta er ekki hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „hjól“."
+   }
+  ]
+ },
+ {
+  "id": "brauð.noun-n:NFET",
+  "word": "brauð.noun-n",
+  "skill": "NFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "this",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "brauð"
+    ],
+    "de": "Das ist ein Brot.",
+    "accepted": [
+     "Þetta er brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „brauð“."
+   },
+   {
+    "id": "here",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "hér",
+     "vera",
+     "brauð"
+    ],
+    "de": "Hier ist ein Brot.",
+    "accepted": [
+     "Hér er brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „brauð“."
+   },
+   {
+    "id": "question",
+    "type": "build",
+    "unit": "first-words",
+    "parts": [
+     "þetta",
+     "vera",
+     "brauð"
+    ],
+    "de": "Ist das ein Brot?",
+    "accepted": [
+     "Er þetta brauð?"
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „brauð“."
+   },
+   {
+    "id": "not",
+    "type": "build",
+    "unit": "ask-and-deny",
+    "parts": [
+     "þetta",
+     "vera",
+     "ekki",
+     "brauð"
+    ],
+    "de": "Das ist kein Brot.",
+    "accepted": [
+     "Þetta er ekki brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Nach „er“ (ist) steht der Nominativ, also die Grundform „brauð“."
+   }
+  ]
+ },
+ {
+  "id": "hús.noun-n:ÞFET",
+  "word": "hús.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "hús"
+    ],
+    "de": "Ich sehe ein Haus.",
+    "accepted": [
+     "Ég sé hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "hús"
+    ],
+    "de": "Er sieht ein Haus.",
+    "accepted": [
+     "Hann sér hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "hús"
+    ],
+    "de": "Ich sehe kein Haus.",
+    "accepted": [
+     "Ég sé ekki hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "hús"
+    ],
+    "de": "Sie hat ein Haus.",
+    "accepted": [
+     "Hún á hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "hús"
+    ],
+    "de": "Ich habe kein Haus.",
+    "accepted": [
+     "Ég á ekki hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "hús"
+    ],
+    "de": "Ich kaufe ein Haus.",
+    "accepted": [
+     "Ég kaupi hús."
+    ],
+    "gap": {
+     "word": "hús",
+     "lemma": "hús",
+     "wrong": [
+      "húsi",
+      "húss",
+      "húsum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hús, hús."
+   }
+  ]
+ },
+ {
+  "id": "borð.noun-n:ÞFET",
+  "word": "borð.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "borð"
+    ],
+    "de": "Ich sehe einen Tisch.",
+    "accepted": [
+     "Ég sé borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "borð"
+    ],
+    "de": "Er sieht einen Tisch.",
+    "accepted": [
+     "Hann sér borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "borð"
+    ],
+    "de": "Ich sehe keinen Tisch.",
+    "accepted": [
+     "Ég sé ekki borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "borð"
+    ],
+    "de": "Sie hat einen Tisch.",
+    "accepted": [
+     "Hún á borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "borð"
+    ],
+    "de": "Ich habe keinen Tisch.",
+    "accepted": [
+     "Ég á ekki borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "borð"
+    ],
+    "de": "Ich kaufe einen Tisch.",
+    "accepted": [
+     "Ég kaupi borð."
+    ],
+    "gap": {
+     "word": "borð",
+     "lemma": "borð",
+     "wrong": [
+      "borði",
+      "borðs",
+      "borðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: borð, borð."
+   }
+  ]
+ },
+ {
+  "id": "epli.noun-n:ÞFET",
+  "word": "epli.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "epli"
+    ],
+    "de": "Ich sehe einen Apfel.",
+    "accepted": [
+     "Ég sé epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: epli, epli."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "epli"
+    ],
+    "de": "Er sieht einen Apfel.",
+    "accepted": [
+     "Hann sér epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: epli, epli."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "epli"
+    ],
+    "de": "Ich sehe keinen Apfel.",
+    "accepted": [
+     "Ég sé ekki epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: epli, epli."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "epli"
+    ],
+    "de": "Ich kaufe einen Apfel.",
+    "accepted": [
+     "Ég kaupi epli."
+    ],
+    "gap": {
+     "word": "epli",
+     "lemma": "epli",
+     "wrong": [
+      "eplis",
+      "eplum",
+      "epla"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: epli, epli."
+   }
+  ]
+ },
+ {
+  "id": "barn.noun-n:ÞFET",
+  "word": "barn.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "barn"
+    ],
+    "de": "Ich sehe ein Kind.",
+    "accepted": [
+     "Ég sé barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: barn, barn."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "barn"
+    ],
+    "de": "Er sieht ein Kind.",
+    "accepted": [
+     "Hann sér barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: barn, barn."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "barn"
+    ],
+    "de": "Ich sehe kein Kind.",
+    "accepted": [
+     "Ég sé ekki barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: barn, barn."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "barn"
+    ],
+    "de": "Sie hat ein Kind.",
+    "accepted": [
+     "Hún á barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: barn, barn."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "barn"
+    ],
+    "de": "Ich habe kein Kind.",
+    "accepted": [
+     "Ég á ekki barn."
+    ],
+    "gap": {
+     "word": "barn",
+     "lemma": "barn",
+     "wrong": [
+      "barni",
+      "barns",
+      "börn"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: barn, barn."
+   }
+  ]
+ },
+ {
+  "id": "hjól.noun-n:ÞFET",
+  "word": "hjól.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "hjól"
+    ],
+    "de": "Ich sehe ein Fahrrad.",
+    "accepted": [
+     "Ég sé hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "hjól"
+    ],
+    "de": "Er sieht ein Fahrrad.",
+    "accepted": [
+     "Hann sér hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "hjól"
+    ],
+    "de": "Ich sehe kein Fahrrad.",
+    "accepted": [
+     "Ég sé ekki hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "hjól"
+    ],
+    "de": "Sie hat ein Fahrrad.",
+    "accepted": [
+     "Hún á hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "hjól"
+    ],
+    "de": "Ich habe kein Fahrrad.",
+    "accepted": [
+     "Ég á ekki hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "hjól"
+    ],
+    "de": "Ich kaufe ein Fahrrad.",
+    "accepted": [
+     "Ég kaupi hjól."
+    ],
+    "gap": {
+     "word": "hjól",
+     "lemma": "hjól",
+     "wrong": [
+      "hjóli",
+      "hjóls",
+      "hjólum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: hjól, hjól."
+   }
+  ]
+ },
+ {
+  "id": "brauð.noun-n:ÞFET",
+  "word": "brauð.noun-n",
+  "skill": "ÞFET",
+  "pattern": "n",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "brauð"
+    ],
+    "de": "Ich sehe ein Brot.",
+    "accepted": [
+     "Ég sé brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: brauð, brauð."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "brauð"
+    ],
+    "de": "Er sieht ein Brot.",
+    "accepted": [
+     "Hann sér brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: brauð, brauð."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "brauð"
+    ],
+    "de": "Ich sehe kein Brot.",
+    "accepted": [
+     "Ég sé ekki brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: brauð, brauð."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "brauð"
+    ],
+    "de": "Ich kaufe ein Brot.",
+    "accepted": [
+     "Ég kaupi brauð."
+    ],
+    "gap": {
+     "word": "brauð",
+     "lemma": "brauð",
+     "wrong": [
+      "brauði",
+      "brauðs",
+      "brauðum"
+     ]
+    },
+    "explanation": "Sächliche Wörter sind im Akkusativ gleich wie im Nominativ: brauð, brauð."
+   }
+  ]
+ },
+ {
+  "id": "bók.noun-f:ÞFET",
+  "word": "bók.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "bók"
+    ],
+    "de": "Ich sehe ein Buch.",
+    "accepted": [
+     "Ég sé bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "bók"
+    ],
+    "de": "Er sieht ein Buch.",
+    "accepted": [
+     "Hann sér bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "bók"
+    ],
+    "de": "Ich sehe kein Buch.",
+    "accepted": [
+     "Ég sé ekki bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "bók"
+    ],
+    "de": "Sie hat ein Buch.",
+    "accepted": [
+     "Hún á bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "bók"
+    ],
+    "de": "Ich habe kein Buch.",
+    "accepted": [
+     "Ég á ekki bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "bók"
+    ],
+    "de": "Ich kaufe ein Buch.",
+    "accepted": [
+     "Ég kaupi bók."
+    ],
+    "gap": {
+     "word": "bók",
+     "lemma": "bók",
+     "wrong": [
+      "bókar",
+      "bækur",
+      "bókum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: bók, bók."
+   }
+  ]
+ },
+ {
+  "id": "mynd.noun-f:ÞFET",
+  "word": "mynd.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "mynd"
+    ],
+    "de": "Ich sehe ein Bild.",
+    "accepted": [
+     "Ég sé mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "mynd"
+    ],
+    "de": "Er sieht ein Bild.",
+    "accepted": [
+     "Hann sér mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "mynd"
+    ],
+    "de": "Ich sehe kein Bild.",
+    "accepted": [
+     "Ég sé ekki mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "mynd"
+    ],
+    "de": "Sie hat ein Bild.",
+    "accepted": [
+     "Hún á mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "mynd"
+    ],
+    "de": "Ich habe kein Bild.",
+    "accepted": [
+     "Ég á ekki mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "mynd"
+    ],
+    "de": "Ich kaufe ein Bild.",
+    "accepted": [
+     "Ég kaupi mynd."
+    ],
+    "gap": {
+     "word": "mynd",
+     "lemma": "mynd",
+     "wrong": [
+      "myndar",
+      "myndir",
+      "myndum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: mynd, mynd."
+   }
+  ]
+ },
+ {
+  "id": "hurð.noun-f:ÞFET",
+  "word": "hurð.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "hurð"
+    ],
+    "de": "Ich sehe eine Tür.",
+    "accepted": [
+     "Ég sé hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "hurð"
+    ],
+    "de": "Er sieht eine Tür.",
+    "accepted": [
+     "Hann sér hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "hurð"
+    ],
+    "de": "Ich sehe keine Tür.",
+    "accepted": [
+     "Ég sé ekki hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "hurð"
+    ],
+    "de": "Sie hat eine Tür.",
+    "accepted": [
+     "Hún á hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "hurð"
+    ],
+    "de": "Ich habe keine Tür.",
+    "accepted": [
+     "Ég á ekki hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "hurð"
+    ],
+    "de": "Ich kaufe eine Tür.",
+    "accepted": [
+     "Ég kaupi hurð."
+    ],
+    "gap": {
+     "word": "hurð",
+     "lemma": "hurð",
+     "wrong": [
+      "hurðar",
+      "hurðir",
+      "hurðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: hurð, hurð."
+   }
+  ]
+ },
+ {
+  "id": "búð.noun-f:ÞFET",
+  "word": "búð.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "búð"
+    ],
+    "de": "Ich sehe einen Laden.",
+    "accepted": [
+     "Ég sé búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "búð"
+    ],
+    "de": "Er sieht einen Laden.",
+    "accepted": [
+     "Hann sér búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "búð"
+    ],
+    "de": "Ich sehe keinen Laden.",
+    "accepted": [
+     "Ég sé ekki búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "búð"
+    ],
+    "de": "Sie hat einen Laden.",
+    "accepted": [
+     "Hún á búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "búð"
+    ],
+    "de": "Ich habe keinen Laden.",
+    "accepted": [
+     "Ég á ekki búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "búð"
+    ],
+    "de": "Ich kaufe einen Laden.",
+    "accepted": [
+     "Ég kaupi búð."
+    ],
+    "gap": {
+     "word": "búð",
+     "lemma": "búð",
+     "wrong": [
+      "búðar",
+      "búðir",
+      "búðum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: búð, búð."
+   }
+  ]
+ },
+ {
+  "id": "borg.noun-f:ÞFET",
+  "word": "borg.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "borg"
+    ],
+    "de": "Ich sehe eine Stadt.",
+    "accepted": [
+     "Ég sé borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: borg, borg."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "borg"
+    ],
+    "de": "Er sieht eine Stadt.",
+    "accepted": [
+     "Hann sér borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: borg, borg."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "borg"
+    ],
+    "de": "Ich sehe keine Stadt.",
+    "accepted": [
+     "Ég sé ekki borg."
+    ],
+    "gap": {
+     "word": "borg",
+     "lemma": "borg",
+     "wrong": [
+      "borgar",
+      "borgir",
+      "borgum"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: borg, borg."
+   }
+  ]
+ },
+ {
+  "id": "skál.noun-f:ÞFET",
+  "word": "skál.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-none",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "skál"
+    ],
+    "de": "Ich sehe eine Schüssel.",
+    "accepted": [
+     "Ég sé skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "skál"
+    ],
+    "de": "Er sieht eine Schüssel.",
+    "accepted": [
+     "Hann sér skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "skál"
+    ],
+    "de": "Ich sehe keine Schüssel.",
+    "accepted": [
+     "Ég sé ekki skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "skál"
+    ],
+    "de": "Sie hat eine Schüssel.",
+    "accepted": [
+     "Hún á skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "skál"
+    ],
+    "de": "Ich habe keine Schüssel.",
+    "accepted": [
+     "Ég á ekki skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "skál"
+    ],
+    "de": "Ich kaufe eine Schüssel.",
+    "accepted": [
+     "Ég kaupi skál."
+    ],
+    "gap": {
+     "word": "skál",
+     "lemma": "skál",
+     "wrong": [
+      "skálar",
+      "skálum",
+      "skála"
+     ]
+    },
+    "explanation": "Weibliche Wörter ohne Endung bleiben im Akkusativ meist gleich: skál, skál."
+   }
+  ]
+ },
+ {
+  "id": "kona.noun-f:ÞFET",
+  "word": "kona.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "kona"
+    ],
+    "de": "Ich sehe eine Frau.",
+    "accepted": [
+     "Ég sé konu."
+    ],
+    "gap": {
+     "word": "konu",
+     "lemma": "kona",
+     "wrong": [
+      "kona",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: kona, konu."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "kona"
+    ],
+    "de": "Er sieht eine Frau.",
+    "accepted": [
+     "Hann sér konu."
+    ],
+    "gap": {
+     "word": "konu",
+     "lemma": "kona",
+     "wrong": [
+      "kona",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: kona, konu."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "kona"
+    ],
+    "de": "Ich sehe keine Frau.",
+    "accepted": [
+     "Ég sé ekki konu."
+    ],
+    "gap": {
+     "word": "konu",
+     "lemma": "kona",
+     "wrong": [
+      "kona",
+      "konur",
+      "konum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: kona, konu."
+   }
+  ]
+ },
+ {
+  "id": "kaka.noun-f:ÞFET",
+  "word": "kaka.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "kaka"
+    ],
+    "de": "Ich sehe einen Kuchen.",
+    "accepted": [
+     "Ég sé köku."
+    ],
+    "gap": {
+     "word": "köku",
+     "lemma": "kaka",
+     "wrong": [
+      "kaka",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: kaka, köku."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "kaka"
+    ],
+    "de": "Er sieht einen Kuchen.",
+    "accepted": [
+     "Hann sér köku."
+    ],
+    "gap": {
+     "word": "köku",
+     "lemma": "kaka",
+     "wrong": [
+      "kaka",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: kaka, köku."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "kaka"
+    ],
+    "de": "Ich sehe keinen Kuchen.",
+    "accepted": [
+     "Ég sé ekki köku."
+    ],
+    "gap": {
+     "word": "köku",
+     "lemma": "kaka",
+     "wrong": [
+      "kaka",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: kaka, köku."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "kaka"
+    ],
+    "de": "Ich kaufe einen Kuchen.",
+    "accepted": [
+     "Ég kaupi köku."
+    ],
+    "gap": {
+     "word": "köku",
+     "lemma": "kaka",
+     "wrong": [
+      "kaka",
+      "kökur",
+      "kökum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: kaka, köku."
+   }
+  ]
+ },
+ {
+  "id": "taska.noun-f:ÞFET",
+  "word": "taska.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "taska"
+    ],
+    "de": "Ich sehe eine Tasche.",
+    "accepted": [
+     "Ég sé tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "taska"
+    ],
+    "de": "Er sieht eine Tasche.",
+    "accepted": [
+     "Hann sér tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "taska"
+    ],
+    "de": "Ich sehe keine Tasche.",
+    "accepted": [
+     "Ég sé ekki tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "taska"
+    ],
+    "de": "Sie hat eine Tasche.",
+    "accepted": [
+     "Hún á tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "taska"
+    ],
+    "de": "Ich habe keine Tasche.",
+    "accepted": [
+     "Ég á ekki tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "taska"
+    ],
+    "de": "Ich kaufe eine Tasche.",
+    "accepted": [
+     "Ég kaupi tösku."
+    ],
+    "gap": {
+     "word": "tösku",
+     "lemma": "taska",
+     "wrong": [
+      "taska",
+      "töskur",
+      "töskum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u und das a davor zu ö: taska, tösku."
+   }
+  ]
+ },
+ {
+  "id": "stelpa.noun-f:ÞFET",
+  "word": "stelpa.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "stelpa"
+    ],
+    "de": "Ich sehe ein Mädchen.",
+    "accepted": [
+     "Ég sé stelpu."
+    ],
+    "gap": {
+     "word": "stelpu",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpa",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: stelpa, stelpu."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "stelpa"
+    ],
+    "de": "Er sieht ein Mädchen.",
+    "accepted": [
+     "Hann sér stelpu."
+    ],
+    "gap": {
+     "word": "stelpu",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpa",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: stelpa, stelpu."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "stelpa"
+    ],
+    "de": "Ich sehe kein Mädchen.",
+    "accepted": [
+     "Ég sé ekki stelpu."
+    ],
+    "gap": {
+     "word": "stelpu",
+     "lemma": "stelpa",
+     "wrong": [
+      "stelpa",
+      "stelpur",
+      "stelpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: stelpa, stelpu."
+   }
+  ]
+ },
+ {
+  "id": "tölva.noun-f:ÞFET",
+  "word": "tölva.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "tölva"
+    ],
+    "de": "Ich sehe einen Computer.",
+    "accepted": [
+     "Ég sé tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "tölva"
+    ],
+    "de": "Er sieht einen Computer.",
+    "accepted": [
+     "Hann sér tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "tölva"
+    ],
+    "de": "Ich sehe keinen Computer.",
+    "accepted": [
+     "Ég sé ekki tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "tölva"
+    ],
+    "de": "Sie hat einen Computer.",
+    "accepted": [
+     "Hún á tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "tölva"
+    ],
+    "de": "Ich habe keinen Computer.",
+    "accepted": [
+     "Ég á ekki tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "tölva"
+    ],
+    "de": "Ich kaufe einen Computer.",
+    "accepted": [
+     "Ég kaupi tölvu."
+    ],
+    "gap": {
+     "word": "tölvu",
+     "lemma": "tölva",
+     "wrong": [
+      "tölva",
+      "tölvur",
+      "tölvum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: tölva, tölvu."
+   }
+  ]
+ },
+ {
+  "id": "súpa.noun-f:ÞFET",
+  "word": "súpa.noun-f",
+  "skill": "ÞFET",
+  "pattern": "f-a",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "súpa"
+    ],
+    "de": "Ich sehe eine Suppe.",
+    "accepted": [
+     "Ég sé súpu."
+    ],
+    "gap": {
+     "word": "súpu",
+     "lemma": "súpa",
+     "wrong": [
+      "súpa",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: súpa, súpu."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "súpa"
+    ],
+    "de": "Er sieht eine Suppe.",
+    "accepted": [
+     "Hann sér súpu."
+    ],
+    "gap": {
+     "word": "súpu",
+     "lemma": "súpa",
+     "wrong": [
+      "súpa",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: súpa, súpu."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "súpa"
+    ],
+    "de": "Ich sehe keine Suppe.",
+    "accepted": [
+     "Ég sé ekki súpu."
+    ],
+    "gap": {
+     "word": "súpu",
+     "lemma": "súpa",
+     "wrong": [
+      "súpa",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: súpa, súpu."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "súpa"
+    ],
+    "de": "Ich kaufe eine Suppe.",
+    "accepted": [
+     "Ég kaupi súpu."
+    ],
+    "gap": {
+     "word": "súpu",
+     "lemma": "súpa",
+     "wrong": [
+      "súpa",
+      "súpur",
+      "súpum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -a ein -u: súpa, súpu."
+   }
+  ]
+ },
+ {
+  "id": "penni.noun-m:ÞFET",
+  "word": "penni.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "penni"
+    ],
+    "de": "Ich sehe einen Stift.",
+    "accepted": [
+     "Ég sé penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "penni"
+    ],
+    "de": "Er sieht einen Stift.",
+    "accepted": [
+     "Hann sér penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "penni"
+    ],
+    "de": "Ich sehe keinen Stift.",
+    "accepted": [
+     "Ég sé ekki penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "penni"
+    ],
+    "de": "Sie hat einen Stift.",
+    "accepted": [
+     "Hún á penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "penni"
+    ],
+    "de": "Ich habe keinen Stift.",
+    "accepted": [
+     "Ég á ekki penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "penni"
+    ],
+    "de": "Ich kaufe einen Stift.",
+    "accepted": [
+     "Ég kaupi penna."
+    ],
+    "gap": {
+     "word": "penna",
+     "lemma": "penni",
+     "wrong": [
+      "penni",
+      "pennar",
+      "pennum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: penni, penna."
+   }
+  ]
+ },
+ {
+  "id": "sími.noun-m:ÞFET",
+  "word": "sími.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "sími"
+    ],
+    "de": "Ich sehe ein Telefon.",
+    "accepted": [
+     "Ég sé síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "sími"
+    ],
+    "de": "Er sieht ein Telefon.",
+    "accepted": [
+     "Hann sér síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "sími"
+    ],
+    "de": "Ich sehe kein Telefon.",
+    "accepted": [
+     "Ég sé ekki síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "sími"
+    ],
+    "de": "Sie hat ein Telefon.",
+    "accepted": [
+     "Hún á síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "sími"
+    ],
+    "de": "Ich habe kein Telefon.",
+    "accepted": [
+     "Ég á ekki síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "sími"
+    ],
+    "de": "Ich kaufe ein Telefon.",
+    "accepted": [
+     "Ég kaupi síma."
+    ],
+    "gap": {
+     "word": "síma",
+     "lemma": "sími",
+     "wrong": [
+      "sími",
+      "símar",
+      "símum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: sími, síma."
+   }
+  ]
+ },
+ {
+  "id": "banani.noun-m:ÞFET",
+  "word": "banani.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "banani"
+    ],
+    "de": "Ich sehe eine Banane.",
+    "accepted": [
+     "Ég sé banana."
+    ],
+    "gap": {
+     "word": "banana",
+     "lemma": "banani",
+     "wrong": [
+      "banani",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: banani, banana."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "banani"
+    ],
+    "de": "Er sieht eine Banane.",
+    "accepted": [
+     "Hann sér banana."
+    ],
+    "gap": {
+     "word": "banana",
+     "lemma": "banani",
+     "wrong": [
+      "banani",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: banani, banana."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "banani"
+    ],
+    "de": "Ich sehe keine Banane.",
+    "accepted": [
+     "Ég sé ekki banana."
+    ],
+    "gap": {
+     "word": "banana",
+     "lemma": "banani",
+     "wrong": [
+      "banani",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: banani, banana."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "banani"
+    ],
+    "de": "Ich kaufe eine Banane.",
+    "accepted": [
+     "Ég kaupi banana."
+    ],
+    "gap": {
+     "word": "banana",
+     "lemma": "banani",
+     "wrong": [
+      "banani",
+      "bananar",
+      "banönum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: banani, banana."
+   }
+  ]
+ },
+ {
+  "id": "kennari.noun-m:ÞFET",
+  "word": "kennari.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "kennari"
+    ],
+    "de": "Ich sehe einen Lehrer.",
+    "accepted": [
+     "Ég sé kennara."
+    ],
+    "gap": {
+     "word": "kennara",
+     "lemma": "kennari",
+     "wrong": [
+      "kennari",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: kennari, kennara."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "kennari"
+    ],
+    "de": "Er sieht einen Lehrer.",
+    "accepted": [
+     "Hann sér kennara."
+    ],
+    "gap": {
+     "word": "kennara",
+     "lemma": "kennari",
+     "wrong": [
+      "kennari",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: kennari, kennara."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "kennari"
+    ],
+    "de": "Ich sehe keinen Lehrer.",
+    "accepted": [
+     "Ég sé ekki kennara."
+    ],
+    "gap": {
+     "word": "kennara",
+     "lemma": "kennari",
+     "wrong": [
+      "kennari",
+      "kennarar",
+      "kennurum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: kennari, kennara."
+   }
+  ]
+ },
+ {
+  "id": "bolli.noun-m:ÞFET",
+  "word": "bolli.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "bolli"
+    ],
+    "de": "Ich sehe eine Tasse.",
+    "accepted": [
+     "Ég sé bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "bolli"
+    ],
+    "de": "Er sieht eine Tasse.",
+    "accepted": [
+     "Hann sér bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "bolli"
+    ],
+    "de": "Ich sehe keine Tasse.",
+    "accepted": [
+     "Ég sé ekki bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "bolli"
+    ],
+    "de": "Sie hat eine Tasse.",
+    "accepted": [
+     "Hún á bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "bolli"
+    ],
+    "de": "Ich habe keine Tasse.",
+    "accepted": [
+     "Ég á ekki bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "bolli"
+    ],
+    "de": "Ich kaufe eine Tasse.",
+    "accepted": [
+     "Ég kaupi bolla."
+    ],
+    "gap": {
+     "word": "bolla",
+     "lemma": "bolli",
+     "wrong": [
+      "bolli",
+      "bollar",
+      "bollum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: bolli, bolla."
+   }
+  ]
+ },
+ {
+  "id": "afi.noun-m:ÞFET",
+  "word": "afi.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-i",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "afi"
+    ],
+    "de": "Ich sehe einen Opa.",
+    "accepted": [
+     "Ég sé afa."
+    ],
+    "gap": {
+     "word": "afa",
+     "lemma": "afi",
+     "wrong": [
+      "afi",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: afi, afa."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "afi"
+    ],
+    "de": "Er sieht einen Opa.",
+    "accepted": [
+     "Hann sér afa."
+    ],
+    "gap": {
+     "word": "afa",
+     "lemma": "afi",
+     "wrong": [
+      "afi",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: afi, afa."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "afi"
+    ],
+    "de": "Ich sehe keinen Opa.",
+    "accepted": [
+     "Ég sé ekki afa."
+    ],
+    "gap": {
+     "word": "afa",
+     "lemma": "afi",
+     "wrong": [
+      "afi",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: afi, afa."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "afi"
+    ],
+    "de": "Sie hat einen Opa.",
+    "accepted": [
+     "Hún á afa."
+    ],
+    "gap": {
+     "word": "afa",
+     "lemma": "afi",
+     "wrong": [
+      "afi",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: afi, afa."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "afi"
+    ],
+    "de": "Ich habe keinen Opa.",
+    "accepted": [
+     "Ég á ekki afa."
+    ],
+    "gap": {
+     "word": "afa",
+     "lemma": "afi",
+     "wrong": [
+      "afi",
+      "afar",
+      "öfum"
+     ]
+    },
+    "explanation": "Im Akkusativ wird aus -i ein -a: afi, afa."
+   }
+  ]
+ },
+ {
+  "id": "hestur.noun-m:ÞFET",
+  "word": "hestur.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "hestur"
+    ],
+    "de": "Ich sehe ein Pferd.",
+    "accepted": [
+     "Ég sé hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "hestur"
+    ],
+    "de": "Er sieht ein Pferd.",
+    "accepted": [
+     "Hann sér hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "hestur"
+    ],
+    "de": "Ich sehe kein Pferd.",
+    "accepted": [
+     "Ég sé ekki hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "hestur"
+    ],
+    "de": "Sie hat ein Pferd.",
+    "accepted": [
+     "Hún á hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "hestur"
+    ],
+    "de": "Ich habe kein Pferd.",
+    "accepted": [
+     "Ég á ekki hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "hestur"
+    ],
+    "de": "Ich kaufe ein Pferd.",
+    "accepted": [
+     "Ég kaupi hest."
+    ],
+    "gap": {
+     "word": "hest",
+     "lemma": "hestur",
+     "wrong": [
+      "hestur",
+      "hesti",
+      "hests"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hestur, hest."
+   }
+  ]
+ },
+ {
+  "id": "hundur.noun-m:ÞFET",
+  "word": "hundur.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "hundur"
+    ],
+    "de": "Ich sehe einen Hund.",
+    "accepted": [
+     "Ég sé hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "hundur"
+    ],
+    "de": "Er sieht einen Hund.",
+    "accepted": [
+     "Hann sér hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "hundur"
+    ],
+    "de": "Ich sehe keinen Hund.",
+    "accepted": [
+     "Ég sé ekki hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "hundur"
+    ],
+    "de": "Sie hat einen Hund.",
+    "accepted": [
+     "Hún á hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "hundur"
+    ],
+    "de": "Ich habe keinen Hund.",
+    "accepted": [
+     "Ég á ekki hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "hundur"
+    ],
+    "de": "Ich kaufe einen Hund.",
+    "accepted": [
+     "Ég kaupi hund."
+    ],
+    "gap": {
+     "word": "hund",
+     "lemma": "hundur",
+     "wrong": [
+      "hundur",
+      "hundi",
+      "hunds"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: hundur, hund."
+   }
+  ]
+ },
+ {
+  "id": "bíll.noun-m:ÞFET",
+  "word": "bíll.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "bíll"
+    ],
+    "de": "Ich sehe ein Auto.",
+    "accepted": [
+     "Ég sé bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "bíll"
+    ],
+    "de": "Er sieht ein Auto.",
+    "accepted": [
+     "Hann sér bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "bíll"
+    ],
+    "de": "Ich sehe kein Auto.",
+    "accepted": [
+     "Ég sé ekki bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "bíll"
+    ],
+    "de": "Sie hat ein Auto.",
+    "accepted": [
+     "Hún á bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "bíll"
+    ],
+    "de": "Ich habe kein Auto.",
+    "accepted": [
+     "Ég á ekki bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "bíll"
+    ],
+    "de": "Ich kaufe ein Auto.",
+    "accepted": [
+     "Ég kaupi bíl."
+    ],
+    "gap": {
+     "word": "bíl",
+     "lemma": "bíll",
+     "wrong": [
+      "bíll",
+      "bíls",
+      "bílar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: bíll, bíl."
+   }
+  ]
+ },
+ {
+  "id": "strákur.noun-m:ÞFET",
+  "word": "strákur.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "strákur"
+    ],
+    "de": "Ich sehe einen Jungen.",
+    "accepted": [
+     "Ég sé strák."
+    ],
+    "gap": {
+     "word": "strák",
+     "lemma": "strákur",
+     "wrong": [
+      "strákur",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: strákur, strák."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "strákur"
+    ],
+    "de": "Er sieht einen Jungen.",
+    "accepted": [
+     "Hann sér strák."
+    ],
+    "gap": {
+     "word": "strák",
+     "lemma": "strákur",
+     "wrong": [
+      "strákur",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: strákur, strák."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "strákur"
+    ],
+    "de": "Ich sehe keinen Jungen.",
+    "accepted": [
+     "Ég sé ekki strák."
+    ],
+    "gap": {
+     "word": "strák",
+     "lemma": "strákur",
+     "wrong": [
+      "strákur",
+      "stráks",
+      "strákar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: strákur, strák."
+   }
+  ]
+ },
+ {
+  "id": "stóll.noun-m:ÞFET",
+  "word": "stóll.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "stóll"
+    ],
+    "de": "Ich sehe einen Stuhl.",
+    "accepted": [
+     "Ég sé stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "stóll"
+    ],
+    "de": "Er sieht einen Stuhl.",
+    "accepted": [
+     "Hann sér stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "stóll"
+    ],
+    "de": "Ich sehe keinen Stuhl.",
+    "accepted": [
+     "Ég sé ekki stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "stóll"
+    ],
+    "de": "Sie hat einen Stuhl.",
+    "accepted": [
+     "Hún á stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "stóll"
+    ],
+    "de": "Ich habe keinen Stuhl.",
+    "accepted": [
+     "Ég á ekki stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "stóll"
+    ],
+    "de": "Ich kaufe einen Stuhl.",
+    "accepted": [
+     "Ég kaupi stól."
+    ],
+    "gap": {
+     "word": "stól",
+     "lemma": "stóll",
+     "wrong": [
+      "stóll",
+      "stóls",
+      "stólar"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt ein l weg: stóll, stól."
+   }
+  ]
+ },
+ {
+  "id": "fiskur.noun-m:ÞFET",
+  "word": "fiskur.noun-m",
+  "skill": "ÞFET",
+  "pattern": "m-strong",
+  "exercises": [
+   {
+    "id": "i-see",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "fiskur"
+    ],
+    "de": "Ich sehe einen Fisch.",
+    "accepted": [
+     "Ég sé fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   },
+   {
+    "id": "he-sees",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hann",
+     "sjá",
+     "fiskur"
+    ],
+    "de": "Er sieht einen Fisch.",
+    "accepted": [
+     "Hann sér fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   },
+   {
+    "id": "i-see-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "sjá",
+     "ekki",
+     "fiskur"
+    ],
+    "de": "Ich sehe keinen Fisch.",
+    "accepted": [
+     "Ég sé ekki fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   },
+   {
+    "id": "she-has",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "hún",
+     "eiga",
+     "fiskur"
+    ],
+    "de": "Sie hat einen Fisch.",
+    "accepted": [
+     "Hún á fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   },
+   {
+    "id": "i-have-no",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "eiga",
+     "ekki",
+     "fiskur"
+    ],
+    "de": "Ich habe keinen Fisch.",
+    "accepted": [
+     "Ég á ekki fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   },
+   {
+    "id": "i-buy",
+    "type": "build",
+    "unit": "see-have-buy",
+    "parts": [
+     "ég",
+     "kaupa",
+     "fiskur"
+    ],
+    "de": "Ich kaufe einen Fisch.",
+    "accepted": [
+     "Ég kaupi fisk."
+    ],
+    "gap": {
+     "word": "fisk",
+     "lemma": "fiskur",
+     "wrong": [
+      "fiskur",
+      "fiski",
+      "fisks"
+     ]
+    },
+    "explanation": "Im Akkusativ fällt das -ur weg: fiskur, fisk."
+   }
+  ]
+ }
+]

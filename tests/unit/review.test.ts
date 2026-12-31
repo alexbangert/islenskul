@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { firstReview, INTERVALS, nextReview, unlocked } from "@/lib/review"
+import { firstReview, INTERVALS, nextReview } from "@/lib/review"
 
 const now = new Date(2026, 11, 29, 15, 30).getTime()
 const days = (due: number) =>
@@ -18,14 +18,6 @@ describe("review schedule", () => {
   it("falls back to one day after a mistake", () => {
     const s = nextReview({ box: 3, due: now }, false, now)
     expect([s.box, days(s.due)]).toEqual([0, 1])
-  })
-})
-
-describe("unlocked sentences", () => {
-  const all = ["a1-02-b01", "a1-03-b01", "a1-07-b01"].map((id) => ({ id }))
-  it("opens the topic's own lesson and completed later ones", () => {
-    expect(unlocked(all, []).map((e) => e.id)).toEqual(["a1-02-b01"])
-    expect(unlocked(all, ["a1-07"]).map((e) => e.id)).toEqual(["a1-02-b01", "a1-07-b01"])
   })
 })
 

@@ -1,0 +1,185 @@
+{
+ "id": "nominative",
+ "number": 2,
+ "title": "Sätze im Nominativ",
+ "goal": "Sagen und fragen, was etwas ist",
+ "units": [
+  {
+   "id": "this-is",
+   "title": "Das ist ein …",
+   "can": "Du sagst, was etwas ist.",
+   "topic": "nominative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er bók.",
+       "de": "Das ist ein Buch."
+      },
+      {
+       "is": "Hér er penni.",
+       "de": "Hier ist ein Stift."
+      }
+     ],
+     "question": "Welcher Satz heißt „Das ist ein Pferd“?",
+     "options": [
+      "Þetta er hest.",
+      "Þetta er hestur.",
+      "Þetta er hesti."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Þetta er hestur.",
+      "de": "Das ist ein Pferd."
+     },
+     "rule": "Nach „er“ (ist) steht der Nominativ. Das ist die Form, die du gelernt hast.",
+     "note": "„Hest“ und „hesti“ gibt es auch. Das sind andere Fälle desselben Worts."
+    },
+    {
+     "type": "drill",
+     "skill": "NFET",
+     "words": [
+      "hestur.noun-m",
+      "bíll.noun-m",
+      "penni.noun-m",
+      "kennari.noun-m",
+      "kona.noun-f",
+      "taska.noun-f",
+      "bók.noun-f",
+      "hurð.noun-f",
+      "hús.noun-n",
+      "epli.noun-n"
+     ],
+     "frames": [
+      "this",
+      "here"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-article",
+   "title": "Kein Wort für „ein“",
+   "can": "Du bildest Sätze ohne „ein“ und „eine“.",
+   "topic": "nominative",
+   "words": [],
+   "steps": [
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er hundur.",
+       "de": "Das ist ein Hund."
+      },
+      {
+       "is": "Hér er kaka.",
+       "de": "Hier ist ein Kuchen."
+      }
+     ],
+     "question": "Wo steckt das deutsche „ein“?",
+     "options": [
+      "In „er“",
+      "In der Endung",
+      "Nirgends"
+     ],
+     "answer": 2,
+     "optionsLang": "de",
+     "solution": {
+      "is": "Þetta er barn.",
+      "de": "Das ist ein Kind."
+     },
+     "rule": "Isländisch hat kein Wort für „ein“ oder „eine“. Du lässt es einfach weg."
+    },
+    {
+     "type": "drill",
+     "skill": "NFET",
+     "words": [
+      "hundur.noun-m",
+      "strákur.noun-m",
+      "sími.noun-m",
+      "bolli.noun-m",
+      "kaka.noun-f",
+      "stelpa.noun-f",
+      "mynd.noun-f",
+      "búð.noun-f",
+      "borð.noun-n",
+      "barn.noun-n"
+     ],
+     "frames": [
+      "this",
+      "here"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ask-and-deny",
+   "title": "Fragen und verneinen",
+   "can": "Du fragst, was etwas ist, und sagst, was es nicht ist.",
+   "topic": "nominative",
+   "words": [
+    {
+     "id": "ekki.adv",
+     "example": {
+      "is": "Þetta er ekki hestur.",
+      "de": "Das ist kein Pferd."
+     }
+    }
+   ],
+   "steps": [
+    {
+     "type": "words"
+    },
+    {
+     "type": "guess",
+     "examples": [
+      {
+       "is": "Þetta er bíll.",
+       "de": "Das ist ein Auto."
+      },
+      {
+       "is": "Er þetta bíll?",
+       "de": "Ist das ein Auto?"
+      }
+     ],
+     "question": "Wie fragst du „Ist das ein Haus?“",
+     "options": [
+      "Þetta hús er?",
+      "Er þetta hús?",
+      "Þetta er ekki hús."
+     ],
+     "answer": 1,
+     "optionsLang": "is",
+     "solution": {
+      "is": "Er þetta hús?",
+      "de": "Ist das ein Haus?"
+     },
+     "rule": "In der Frage steht das Verb vorn, wie im Deutschen. Mit „ekki“ verneinst du."
+    },
+    {
+     "type": "drill",
+     "skill": "NFET",
+     "words": [
+      "stóll.noun-m",
+      "fiskur.noun-m",
+      "banani.noun-m",
+      "afi.noun-m",
+      "tölva.noun-f",
+      "súpa.noun-f",
+      "borg.noun-f",
+      "skál.noun-f",
+      "hjól.noun-n",
+      "brauð.noun-n"
+     ],
+     "frames": [
+      "question",
+      "not"
+     ]
+    }
+   ]
+  }
+ ]
+}

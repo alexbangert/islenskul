@@ -1,13 +1,11 @@
 "use client"
 
 import { useState } from "react"
-import { AudioButton } from "@/components/audio"
 import { useFormIndex } from "@/hooks/use-form-index"
 import { useSettings } from "@/hooks/use-settings"
 import { checkAnswer } from "@/lib/answer/check"
 import { expandAnswers, resolveGender } from "@/lib/answer/normalize"
 import type { ChoiceView } from "@/lib/exercise/formats"
-import { t } from "@/lib/strings"
 import { ChoiceList } from "./choice-list"
 import type { Result } from "./feedback"
 
@@ -34,30 +32,15 @@ export function ChoiceExercise({
     onResult({
       verdict: "wrong",
       solution,
-      issues: view.accepted
-        ? checkAnswer(sentence(i), expandAnswers(view.accepted, settings.gender), forms).issues
-        : [{ tag: "comprehension" }],
+      issues: checkAnswer(sentence(i), expandAnswers(view.accepted, settings.gender), forms).issues,
     })
   }
   return (
     <div className="flex flex-col gap-5">
-      {view.audio && (
-        <div>
-          <AudioButton text={resolve(view.audio)} label={t.common.play} />
-        </div>
-      )}
-      {view.line && (
-        <div className="flex items-center gap-1">
-          <AudioButton text={view.line} />
-          <p className="text-xl font-medium" lang="is">{view.line}</p>
-        </div>
-      )}
-      {(view.frame || view.de) && (
-        <div className="flex flex-col gap-1">
-          {view.frame && <p className="text-xl font-medium" lang="is">{resolve(view.frame)}</p>}
-          {view.de && <p className={view.frame ? "text-muted-foreground" : "text-xl font-medium"}>{view.de}</p>}
-        </div>
-      )}
+      <div className="flex flex-col gap-1">
+        {view.frame && <p className="text-xl font-medium" lang="is">{resolve(view.frame)}</p>}
+        <p className={view.frame ? "text-muted-foreground" : "text-xl font-medium"}>{view.de}</p>
+      </div>
       <ChoiceList options={options} answer={view.answer} chosen={done ? chosen : null} onChoose={choose} lang="is" />
     </div>
   )

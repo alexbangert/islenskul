@@ -1,0 +1,432 @@
+{
+ "patterns": {
+  "m-strong": {
+   "title": "männlich auf -ur, -ll",
+   "example": "hestur"
+  },
+  "m-i": {
+   "title": "männlich auf -i",
+   "example": "penni"
+  },
+  "f-a": {
+   "title": "weiblich auf -a",
+   "example": "kona"
+  },
+  "f-none": {
+   "title": "weiblich ohne Endung",
+   "example": "bók"
+  },
+  "n": {
+   "title": "sächlich",
+   "example": "hús"
+  }
+ },
+ "names": [
+  "Anna|name-f",
+  "Jón|name-m"
+ ],
+ "words": [
+  {
+   "is": "þetta",
+   "pos": "pron",
+   "de": "das, das hier",
+   "level": "A1"
+  },
+  {
+   "is": "vera",
+   "pos": "verb",
+   "de": "sein",
+   "level": "A1"
+  },
+  {
+   "is": "hér",
+   "pos": "adv",
+   "de": "hier",
+   "level": "A1"
+  },
+  {
+   "is": "hann",
+   "pos": "pron",
+   "de": "er",
+   "level": "A1"
+  },
+  {
+   "is": "hún",
+   "pos": "pron",
+   "de": "sie",
+   "level": "A1"
+  },
+  {
+   "is": "það",
+   "pos": "pron",
+   "de": "es",
+   "level": "A1"
+  },
+  {
+   "is": "ekki",
+   "pos": "adv",
+   "de": "nicht, kein",
+   "level": "A1"
+  },
+  {
+   "is": "ég",
+   "pos": "pron",
+   "de": "ich",
+   "level": "A1"
+  },
+  {
+   "is": "sjá",
+   "pos": "verb",
+   "de": "sehen",
+   "level": "A1"
+  },
+  {
+   "is": "eiga",
+   "pos": "verb",
+   "de": "haben, besitzen",
+   "level": "A1"
+  },
+  {
+   "is": "kaupa",
+   "pos": "verb",
+   "de": "kaufen",
+   "level": "A1"
+  },
+  {
+   "is": "hestur",
+   "pos": "noun-m",
+   "de": "Pferd",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "animal"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "hundur",
+   "pos": "noun-m",
+   "de": "Hund",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "animal"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "bíll",
+   "pos": "noun-m",
+   "de": "Auto",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "strákur",
+   "pos": "noun-m",
+   "de": "Junge",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "person"
+   ],
+   "deGender": "m",
+   "deAcc": "Jungen"
+  },
+  {
+   "is": "stóll",
+   "pos": "noun-m",
+   "de": "Stuhl",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "fiskur",
+   "pos": "noun-m",
+   "de": "Fisch",
+   "level": "A1",
+   "pattern": "m-strong",
+   "groups": [
+    "animal",
+    "food"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "penni",
+   "pos": "noun-m",
+   "de": "Stift",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "sími",
+   "pos": "noun-m",
+   "de": "Telefon",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "banani",
+   "pos": "noun-m",
+   "de": "Banane",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "food"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "kennari",
+   "pos": "noun-m",
+   "de": "Lehrer",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "person"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "bolli",
+   "pos": "noun-m",
+   "de": "Tasse",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "afi",
+   "pos": "noun-m",
+   "de": "Opa",
+   "level": "A1",
+   "pattern": "m-i",
+   "groups": [
+    "person",
+    "family"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "kona",
+   "pos": "noun-f",
+   "de": "Frau",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "person"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "kaka",
+   "pos": "noun-f",
+   "de": "Kuchen",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "food"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "taska",
+   "pos": "noun-f",
+   "de": "Tasche",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "stelpa",
+   "pos": "noun-f",
+   "de": "Mädchen",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "person"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "tölva",
+   "pos": "noun-f",
+   "de": "Computer",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "súpa",
+   "pos": "noun-f",
+   "de": "Suppe",
+   "level": "A1",
+   "pattern": "f-a",
+   "groups": [
+    "food"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "bók",
+   "pos": "noun-f",
+   "de": "Buch",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "mynd",
+   "pos": "noun-f",
+   "de": "Bild",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "hurð",
+   "pos": "noun-f",
+   "de": "Tür",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "búð",
+   "pos": "noun-f",
+   "de": "Laden",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "place",
+    "thing"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "borg",
+   "pos": "noun-f",
+   "de": "Stadt",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "place"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "skál",
+   "pos": "noun-f",
+   "de": "Schüssel",
+   "level": "A1",
+   "pattern": "f-none",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "f"
+  },
+  {
+   "is": "hús",
+   "pos": "noun-n",
+   "de": "Haus",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "place",
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "borð",
+   "pos": "noun-n",
+   "de": "Tisch",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "epli",
+   "pos": "noun-n",
+   "de": "Apfel",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "food"
+   ],
+   "deGender": "m"
+  },
+  {
+   "is": "barn",
+   "pos": "noun-n",
+   "de": "Kind",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "person",
+    "family"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "hjól",
+   "pos": "noun-n",
+   "de": "Fahrrad",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "thing"
+   ],
+   "deGender": "n"
+  },
+  {
+   "is": "brauð",
+   "pos": "noun-n",
+   "de": "Brot",
+   "level": "A1",
+   "pattern": "n",
+   "groups": [
+    "food"
+   ],
+   "deGender": "n"
+  }
+ ]
+}

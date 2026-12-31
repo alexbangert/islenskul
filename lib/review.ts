@@ -1,3 +1,5 @@
+import type { Skill } from "./content/schema"
+
 /** Leitner boxes: days until an exercise comes back. */
 export const INTERVALS = [1, 3, 7, 16, 35] as const
 /** Recognition alone does not lift an item beyond this box. */
@@ -34,11 +36,7 @@ export function nextReview(
 }
 
 /**
- * Exercises whose vocabulary is known. Ids start with the lesson they need;
- * the earliest lesson of a topic is the one that teaches it, so it is always open.
+ * Whether a skill comes back for review. The nominative of a noun is the word
+ * itself, which is reviewed anyway. To be reconsidered once adjectives join in.
  */
-export function unlocked<T extends { id: string }>(exercises: T[], completed: string[]): T[] {
-  const lessonOf = (e: T) => e.id.slice(0, 5)
-  const first = exercises.map(lessonOf).sort()[0]
-  return exercises.filter((e) => lessonOf(e) === first || completed.includes(lessonOf(e)))
-}
+export const isReviewed = (skill: Skill) => skill !== "NFET"

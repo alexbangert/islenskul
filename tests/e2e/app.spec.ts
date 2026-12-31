@@ -1,154 +1,111 @@
-import { readFileSync } from "node:fs"
+import { readdirSync, readFileSync } from "node:fs"
 import { expect, test, type Page } from "@playwright/test"
-import type { Bite, BiteStep, Exercise, Lesson, Word } from "../../lib/content/schema"
-import { isReviewable, lessonFormat } from "../../lib/exercise/formats"
+import type { Drill, Exercise, Stage, Unit, UnitStep, Word } from "../../lib/content/schema"
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"))
-const lessons: Lesson[] = ["a1-01", "a1-02", "a1-03"].map((id) => read(`content/lessons/${id}.json`))
-const biteOf = (lesson: Lesson, id: string) => lesson.bites.find((b) => b.id === id)!
+const stages: Stage[] = readdirSync("content/stages").sort().map((f) => read(`content/stages/${f}`))
 const words: Word[] = read("content/generated/words.json")
-const exercises = new Map<string, Exercise>(
-  [
-    ...lessons.flatMap((l) => l.exercises),
-    ...["nominative", "predicate-adjectives", "questions-and-negation"].flatMap((id) => read(`content/grammar/${id}.json`).build),
-  ].map((e: Exercise) => [e.id, e])
-)
+const drills = new Map<string, Drill>(read("content/generated/drills.json").map((d: Drill) => [d.id, d]))
+const audio: Record<string, string> = read("content/generated/audio.json")
+const wordOf = (id: string) => words.find((w) => w.id === id)!
+const unitOf = (id: string) => stages.flatMap((s) => s.units).find((u) => u.id === id)!
+
+const nounOf = (e: Exercise) => (e.type === "cloze" ? e.text : e.parts.join(" · "))
+/** The solution on screen: the drill is known by its id, the sentence by its German text. */
+async function current(page: Page) {
+  const card = page.locator("[data-item]")
+  const id = (await card.getAttribute("data-item"))!
+  const format = (await card.getAttribute("data-format"))!
+  const drill = drills.get(id)
+  if (!drill) return { card, id, format, right: wordOf(id).is }
+  if (format === "card") return { card, id, format, right: "" }
+  const text = await card.innerText()
+  const e = drill.exercises.find((x) => text.includes(x.de))!
+  expect(e, `${id}: ${text}`).toBeTruthy()
+  const right = e.type === "cloze" ? e.options[e.answer] : format === "gap" ? e.gap.word : e.accepted[0]
+  return { card, id, format, right, exercise: e }
+}
 
 /** Answers whatever is on screen, in whatever format it appears. */
 async function solve(page: Page, { answer, wrong = false }: { answer?: string; wrong?: boolean } = {}) {
-  const card = page.locator("[data-item]")
-  const id = (await card.getAttribute("data-item"))!
-  const format = await card.getAttribute("data-format")
-  const e = exercises.get(id)
-  const feminine = (s: string) => s.replace(/\{[^|]*\|([^|]*)\|[^}]*\}/, "$1")
+  const { card, id, format, right } = await current(page)
   if (format === "card") {
     await card.getByRole("button", { name: "Aufdecken" }).click()
     await card.getByRole("button", { name: wrong ? "Nicht gewusst" : "Gewusst", exact: true }).click()
-    return { id, format }
+    return { id, format, right }
   }
-  const right = !e ? words.find((w) => w.id === id)!.is
-    : "options" in e ? e.options[e.answer]
-    : e.type === "inflect" ? e.accepted[0]
-    : format === "gap" ? e.gap.word : feminine(e.accepted[0])
   if (format === "choose") {
-    const options = card.locator("button[lang=is]")
-    const target = card.getByRole("button", { name: right, exact: true })
-    if (wrong) await options.filter({ hasNotText: right }).first().click()
-    else await target.click()
-  } else if (format === "order") {
-    for (const w of right.replace(/[.,?!]/g, "").split(" ")) {
-      await card.getByRole("button", { name: new RegExp(`^${w}$`, "i") }).and(page.locator(":enabled")).last().click()
-    }
-    await card.getByRole("button", { name: "Prüfen" }).click()
+    if (wrong) {
+      const names = await card.locator("button[lang=is]").allInnerTexts()
+      await card.getByRole("button", { name: names.find((n) => n !== right)!, exact: true }).click()
+    } else await card.getByRole("button", { name: right, exact: true }).click()
   } else {
-    // In a sentence the inflected word replaces the gap.
-    const full = e?.type === "inflect" && format === "type" ? e.text.replace("___", right) : right
-    await card.getByLabel("Deine Antwort").fill(answer ?? (wrong ? "xx" : full))
+    await card.getByLabel("Deine Antwort").fill(answer ?? (wrong ? "xx" : right))
     await card.getByRole("button", { name: "Prüfen" }).click()
   }
   await expect(page.getByText(wrong || answer ? "Noch nicht ganz" : "Richtig!")).toBeVisible()
-  return { id, format }
+  return { id, format, right }
 }
 const next = (page: Page) => page.getByRole("button", { name: "Weiter", exact: true }).click()
 
-const storedText = (page: Page, lessonId: string) =>
+const store = (page: Page, name: string) =>
   page.evaluate(
-    (id) =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open("islenska")
+    (name) =>
+      new Promise<unknown[]>((resolve, reject) => {
+        const open = indexedDB.open("islenskul")
         open.onerror = () => reject(open.error)
         open.onsuccess = () => {
-          const get = open.result.transaction("lessonProgress").objectStore("lessonProgress").get(id)
-          get.onsuccess = () => {
+          const all = open.result.transaction(name).objectStore(name).getAll()
+          all.onsuccess = () => {
             open.result.close()
-            resolve(get.result?.text)
+            resolve(all.result)
           }
         }
       }),
-    lessonId
+    name
   )
+const reviewCount = async (page: Page) => (await store(page, "reviews")).length
 
-const reviewCount = (page: Page) =>
+/** Stores data as an earlier visit would have left it. */
+const seed = (page: Page, name: string, records: object[]) =>
   page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open("islenska")
-        open.onerror = () => reject(open.error)
-        open.onsuccess = () => {
-          const count = open.result.transaction("reviews").objectStore("reviews").count()
-          count.onsuccess = () => {
-            open.result.close()
-            resolve(count.result)
-          }
-        }
-      })
-  )
-
-/** Stores progress as an earlier visit would have left it. */
-const seedProgress = (page: Page, records: { lessonId: string; step: number; completedAt?: number; text?: string }[]) =>
-  page.evaluate(
-    (list) =>
+    ([name, list]) =>
       new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open("islenska")
+        const open = indexedDB.open("islenskul")
         open.onerror = () => reject(open.error)
         open.onsuccess = () => {
-          const tx = open.result.transaction("lessonProgress", "readwrite")
-          for (const r of list) tx.objectStore("lessonProgress").put(r)
+          const tx = open.result.transaction(name as string, "readwrite")
+          for (const r of list as object[]) tx.objectStore(name as string).put(r)
           tx.oncomplete = () => { open.result.close(); resolve() }
         }
       }),
-    records
+    [name, records] as const
   )
+const home = async (page: Page) => {
+  await page.goto("/")
+  await expect(page.getByText("Als Nächstes")).toBeVisible()
+}
+const finish = (page: Page, list: Stage[]) =>
+  seed(page, "finished", list.flatMap((s) => s.units.map((u) => ({ id: u.id, at: 1 }))))
 
-test("review mixes words and sentences in several formats @mobile", async ({ page }) => {
-  await page.goto("/settings")
-  await page.getByRole("button", { name: "weiblich: þreytt" }).click()
-  await seedProgress(page, [{ lessonId: "a1-01", step: 6, completedAt: 1 }])
-  // Words of lessons finished earlier are added on the next visit.
-  await page.goto("/review")
-  await expect(page.getByText("Nichts fällig")).toBeVisible()
-  const seen = new Set<string | null>()
-  // Three sessions of 20 make it practically certain that cards and choices both appear.
-  for (let round = 0; round < 3; round++) {
-    await page.goto("/review")
-    await page.getByRole("button", { name: "Trotzdem üben" }).click()
-    for (let i = 0; i < 20; i++) {
-      await expect(page.getByText(`Übung ${i + 1} von 20`)).toBeVisible()
-      const { format } = await solve(page)
-      seen.add(format)
-      if (format !== "card") await next(page)
-    }
-    await expect(page.getByText("20 von 20 Einträgen")).toBeVisible()
-  }
-  expect([...seen]).toEqual(expect.arrayContaining(["card", "choose"]))
-})
-
-/** Plays one step; exercises may be answered wrongly, other mistakes are shown and then corrected. */
-async function playStep(page: Page, lesson: Lesson, bite: Bite, s: BiteStep, mistakes = false) {
-  const own = bite.words.map(({ id, example }) => ({ ...words.find((w) => w.id === id)!, example }))
-  const step = (type: string) => page.locator(`[data-step=${type}]`)
-  if (s.type === "exercise") {
-    const { format } = await solve(page, { wrong: mistakes })
-    await next(page)
-    return format
-  } else if (s.type === "guess") {
-    await step("guess").getByRole("button", { name: s.options[mistakes ? (s.answer + 1) % s.options.length : s.answer], exact: true }).click()
+/** Plays one step without a mistake, or with one that is shown and then corrected. */
+async function playStep(page: Page, unit: Unit, s: Exclude<UnitStep, { type: "drill" }>, mistakes = false) {
+  const own = unit.words.map(({ id, example }) => ({ ...wordOf(id), example }))
+  const step = page.locator(`[data-step=${s.type}]`)
+  if (s.type === "guess") {
+    await expect(step.getByText(s.question)).toBeVisible()
+    await step.getByRole("button", { name: s.options[mistakes ? (s.answer + 1) % s.options.length : s.answer], exact: true }).click()
     await expect(page.getByText(s.rule)).toBeVisible()
-    await next(page)
   } else if (s.type === "words") {
     for (const w of own) {
-      await expect(step("words").getByRole("button", { name: "Weiter", exact: true })).toBeHidden()
-      await step("words").getByRole("button", { name: new RegExp(`^${w.is}`) }).click()
-      await expect(step("words").getByText(w.de, { exact: true })).toBeVisible()
-      if (w.example) {
-        await expect(step("words").getByText(w.example.de, { exact: true })).toBeVisible()
-        await expect(step("words").getByRole("button", { name: `Anhören: ${w.example.is}`, exact: true })).toBeVisible()
-      }
+      await expect(step.getByRole("button", { name: "Weiter", exact: true })).toBeHidden()
+      await step.getByRole("button", { name: new RegExp(`^${w.is}`) }).click()
+      await expect(step.getByText(w.example.de, { exact: true })).toBeVisible()
+      await expect(step.getByRole("button", { name: `Anhören: ${w.example.is}`, exact: true })).toBeVisible()
     }
-    await next(page)
   } else if (s.type === "pairs") {
-    const is = step("pairs").getByRole("group", { name: "Isländisch" })
-    const de = step("pairs").getByRole("group", { name: "Deutsch" })
+    const is = step.getByRole("group", { name: "Isländisch" })
+    const de = step.getByRole("group", { name: "Deutsch" })
     if (mistakes) {
       await is.getByRole("button", { name: own[0].is, exact: true }).click()
       await de.getByRole("button", { name: own[1].de, exact: true }).click()
@@ -158,154 +115,166 @@ async function playStep(page: Page, lesson: Lesson, bite: Bite, s: BiteStep, mis
       await is.getByRole("button", { name: w.is, exact: true }).click()
       await de.getByRole("button", { name: w.de, exact: true }).click()
     }
-    await next(page)
-  } else if (s.type === "self") {
-    await step("self").getByRole("button", { name: "weiblich: þreytt" }).click()
-    await next(page)
-  } else if (s.type === "table") {
-    await expect(step("table").getByRole("cell", { name: "svöng", exact: true })).toHaveCount(2)
-    await next(page)
-  } else if (s.type === "chat") {
-    for (const [i, wrong] of Object.entries(s.wrong)) {
-      const right = step("chat").getByRole("button", { name: lesson.dialogue.lines[Number(i)].is, exact: true })
-      await expect(right).toBeVisible({ timeout: 15_000 })
-      if (mistakes) {
-        await step("chat").getByRole("button", { name: wrong[0].is, exact: true }).click()
-        await expect(page.getByText(wrong[0].why)).toBeVisible()
-      }
-      await right.click()
-    }
-    await step("chat").getByRole("button", { name: "Weiter", exact: true }).click({ timeout: 25_000 })
   } else {
-    await step(s.type).getByRole("button", { name: "Weiter zum nächsten Schritt" }).click()
+    await expect(step.getByRole("table")).toBeVisible()
   }
+  await next(page)
 }
 
-/** Plays one bite to its end. With mistakes, the first exercise is missed and comes back. */
-async function playBite(page: Page, lesson: Lesson, bite: Bite, mistakes = false) {
+/** Plays one unit to its end. With mistakes, the first exercise is missed and comes back. */
+async function playUnit(page: Page, unit: Unit, mistakes = false) {
   let missed = false
-  for (const s of bite.steps) {
-    await playStep(page, lesson, bite, s, mistakes && !(s.type === "exercise" && missed))
-    missed ||= s.type === "exercise"
+  for (const s of unit.steps) {
+    if (s.type !== "drill") {
+      await playStep(page, unit, s, mistakes)
+      continue
+    }
+    for (let i = 0; i < s.words.length; i++) {
+      await solve(page, { wrong: mistakes && !missed })
+      missed ||= mistakes
+      await next(page)
+    }
   }
-  if (mistakes && missed) {
+  if (missed) {
     await solve(page)
     await next(page)
   }
-  await expect(page.getByText("Häppchen geschafft")).toBeVisible()
+  await expect(page.getByText("Einheit geschafft")).toBeVisible()
 }
 
-for (const [n, lesson] of lessons.entries()) {
-  test(`all bites complete lesson ${n + 1} @mobile`, async ({ page }) => {
+for (const [n, stage] of stages.entries()) {
+  test(`all units complete stage ${n + 1} @mobile`, async ({ page }) => {
     test.setTimeout(180_000)
-    await page.goto("/")
-    await expect(page.getByRole("link", { name: "Beginnen" })).toBeVisible()
-    await expect(page.getByRole("button", { name: "weiblich: þreytt" })).toHaveCount(0)
-    await page.goto(`/lessons/${lesson.id}#${lesson.bites[0].id}`)
-    for (const [i, bite] of lesson.bites.entries()) {
-      await playBite(page, lesson, bite)
-      const following = lesson.bites[i + 1]
+    await home(page)
+    await finish(page, stages.slice(0, n))
+    await page.goto(`/stages/${stage.id}#${stage.units[0].id}`)
+    for (const [i, unit] of stage.units.entries()) {
+      await playUnit(page, unit)
+      const following = stage.units[i + 1]
       if (following) await page.getByRole("button", { name: `Weiter: ${following.title}` }).click()
     }
-    await expect(page.getByRole("link", { name: "Nächste Lektion" })).toHaveCount(n < lessons.length - 1 ? 1 : 0)
-    // All words except names, next to the sentences.
-    const vocabulary = words.filter((w) => w.lesson === lesson.id && isReviewable(w)).length
-    await expect.poll(() => reviewCount(page)).toBe(vocabulary + lesson.exercises.length)
+    await expect(page.getByRole("link", { name: "Nächste Stufe" })).toHaveCount(n < stages.length - 1 ? 1 : 0)
+    // The words of the stage and the 30 nouns in the skill it teaches; the nominative is not reviewed.
+    const own = words.filter((w) => w.stage === stage.id).length
+    await expect.poll(() => reviewCount(page)).toBe(own + (stage.id === "nominative" ? 0 : 30))
 
-    await page.goto("/")
-    await expect(page.getByText("Abgeschlossen")).toBeVisible()
+    await home(page)
+    await expect(page.getByText("Abgeschlossen", { exact: true })).toHaveCount(n + 1)
     await page.goto("/progress")
-    await expect(page.getByText("1 / 3")).toBeVisible()
-    await expect(page.getByText(`${lesson.exercises.length}`, { exact: true })).toBeVisible()
-    await expect(page.getByText("Auswählen")).toBeVisible()
+    const units = stages.map((s) => s.units.length)
+    const sum = (list: number[]) => list.reduce((a, b) => a + b, 0)
+    await expect(page.getByText(`${sum(units.slice(0, n + 1))} / ${sum(units)}`)).toBeVisible()
+    await expect(page.getByRole("row", { name: /^hestur/ }).getByRole("cell").nth(n)).toHaveText("100 %")
+    await expect(page.getByRole("row", { name: /^hestur/ }).getByText("–")).toHaveCount(2)
   })
 }
 
-test("one bite: mistakes, example audio, back gesture, reload, home @mobile", async ({ page }) => {
-  const lesson = lessons[1]
-  await page.goto("/lessons/a1-02")
-  await page.getByRole("button", { name: "Beginnen: Wie heißt du?" }).click()
-  await expect(page).toHaveURL(/#names$/)
-  await expect(page.getByText("Neue Wörter", { exact: true })).toBeVisible()
-  await expect(page.getByText("Ég heiti Páll.")).toBeHidden()
-  await page.getByRole("button", { name: /^heita/ }).click()
-  const url = read("content/generated/audio.json")["salka:Ég heiti Páll."]
-  const played = page.waitForRequest((r) => r.url().endsWith(url))
-  await page.getByRole("button", { name: "Anhören: Ég heiti Páll." }).click()
+test("one unit: mistakes, example audio, back gesture, reload, home @mobile", async ({ page }) => {
+  const unit = unitOf("first-words")
+  await page.goto("/stages/nouns")
+  await page.getByRole("button", { name: `Beginnen: ${unit.title}` }).click()
+  await expect(page).toHaveURL(/#first-words$/)
+  await page.getByRole("button", { name: /^þetta/ }).click()
+  const played = page.waitForRequest((r) => r.url().endsWith(audio["salka:Þetta er Anna."]))
+  await page.getByRole("button", { name: "Anhören: Þetta er Anna." }).click()
   await played
   await page.goBack()
-  await expect(page.getByText("6 kleine Häppchen.")).toBeVisible()
-  await page.getByRole("button", { name: "Beginnen: Wie heißt du?" }).click()
-  await playBite(page, lesson, lesson.bites[0], true)
-  // Three words and three sentences.
-  await expect.poll(() => reviewCount(page)).toBe(6)
-
+  await expect(page.getByText("7 kleine Einheiten.")).toBeVisible()
+  await page.goto("/stages/nouns#three-genders")
   await page.reload()
-  await page.goto("/lessons/a1-02")
+  await playUnit(page, unitOf("three-genders"), true)
+  // Five words and their genders.
+  await expect.poll(() => reviewCount(page)).toBe(10)
+  await page.goto("/stages/nouns")
+  await page.reload()
   await expect(page.getByText("Geschafft", { exact: true })).toHaveCount(1)
-  // Lesson 1 comes first at home; from there on the bite is named.
-  await seedProgress(page, [{ lessonId: "a1-01", step: 6, completedAt: 1 }])
-  await page.goto("/")
-  await expect(page.getByText("Häppchen 2 von 6: Was machst du?")).toBeVisible()
+  await home(page)
+  await expect(page.getByText(`Einheit 1 von 7: ${unit.title}`)).toBeVisible()
+  await expect(page.getByText("1 von 7", { exact: true })).toBeVisible()
   await page.getByRole("link", { name: "Fortsetzen" }).click()
-  await expect(page.getByRole("heading", { name: "Was machst du?" })).toBeVisible()
+  await expect(page.getByRole("heading", { name: unit.title })).toBeVisible()
 })
 
-test("the own form: asked in lesson 3, by keyboard, kept in the settings", async ({ page }) => {
-  // Another setting does not count as a choice.
-  await page.goto("/settings")
-  await page.getByRole("checkbox", { name: "Langsame Wiedergabe" }).click()
-  await expect(page.getByRole("checkbox", { name: "Langsame Wiedergabe" })).toBeChecked()
-
-  const bite = biteOf(lessons[2], "tired")
-  const at = bite.steps.findIndex((s) => s.type === "self")
-  const reach = async () => {
-    await page.goto("/lessons/a1-03#tired")
-    for (const s of bite.steps.slice(0, at)) await playStep(page, lessons[2], bite, s)
+test("review mixes words and skills in several formats, with changing sentences @mobile", async ({ page }) => {
+  test.setTimeout(120_000)
+  await home(page)
+  await finish(page, stages)
+  await seed(page, "reviews", [...drills.values()].filter((d) => d.skill === "ÞFET").map((d) => ({ id: d.id, box: 1, due: 1 })))
+  const formats = new Set<string>()
+  const kinds = new Set<string>()
+  for (let round = 0; round < 3; round++) {
+    await page.goto("/review")
+    if (round > 0) {
+      const more = page.getByRole("button", { name: "Trotzdem üben" })
+      await expect(more.or(page.locator("[data-item]"))).toBeVisible()
+      if (await more.isVisible()) await more.click()
+    }
+    const total = Number((await page.getByText(/^Übung 1 von/).innerText()).split(" ").at(-1))
+    for (let i = 0; i < total; i++) {
+      await expect(page.getByText(`Übung ${i + 1} von ${total}`)).toBeVisible()
+      const { id, format } = await solve(page)
+      formats.add(format)
+      kinds.add(drills.has(id) ? "skill" : "word")
+      if (format !== "card") await next(page)
+    }
+    await expect(page.getByText(`${total} von ${total} Einträgen`)).toBeVisible()
   }
-  await reach()
-  const self = page.locator("[data-step=self]")
-  const female = self.getByRole("button", { name: "weiblich: þreytt" })
-  await expect(female).toHaveAttribute("aria-pressed", "false")
-  await expect(self.getByRole("button", { name: "Weiter", exact: true })).toBeHidden()
-  await page.keyboard.press("Tab")
-  await page.keyboard.press("ArrowRight")
-  await expect(female).toBeFocused()
-  await page.keyboard.press("Enter")
-  await expect(self.getByRole("button", { name: "Weiter", exact: true })).toBeVisible()
-
-  await page.goto("/settings")
-  await expect(page.getByRole("button", { name: "weiblich: þreytt" })).toHaveAttribute("aria-pressed", "true")
-  await page.goto("/")
-  await reach()
-  await expect(female).toHaveAttribute("aria-pressed", "true")
-  await next(page)
-  // After a mistake the solution comes in the chosen form.
-  for (const s of bite.steps.slice(at + 1, -1)) await playStep(page, lessons[2], bite, s)
-  await solve(page, { wrong: true })
-  await expect(page.getByRole("status").getByText("Ég er þreytt.")).toBeVisible()
+  expect([...formats]).toEqual(expect.arrayContaining(["card", "choose", "gap"]))
+  expect([...kinds].sort()).toEqual(["skill", "word"])
 })
 
-test("more typing", async ({ page }) => {
+test("free practice: locked at first, then diagnosis and override", async ({ page }) => {
+  await page.goto("/grammar/accusative")
+  await expect(page.getByText("Lerne zuerst ein paar Nomen")).toBeVisible()
+  await finish(page, stages)
+  await seed(page, "reviews", [{ id: "hestur.noun-m", box: 0, due: 1 }])
+  await page.reload()
+  await page.getByRole("button", { name: "Beginnen" }).click()
+  const { exercise } = await current(page)
+  await expect(page.getByText(nounOf(exercise!))).toBeVisible()
+  const right = (exercise as Extract<Exercise, { type: "build" }>).accepted[0]
+  const typed = right.replace(/hest(?=\.)/, "hestur")
+  await solve(page, { answer: typed })
+  const status = page.getByRole("status")
+  await expect(status.getByText("falscher Fall")).toContainText("Akkusativ")
+  await expect(status.getByText("fällt das -ur weg")).toBeVisible()
+  await expect(status.getByRole("button", { name: `Anhören: ${right}` })).toBeVisible()
+  await page.getByRole("button", { name: "Meine Antwort war auch richtig" }).click()
+  await expect(page.getByText("Als richtig gewertet")).toBeVisible()
+  await page.goto("/settings")
+  await expect(page.getByText(typed, { exact: true })).toBeVisible()
+})
+
+test("free practice of the nominative: a full round, nothing scheduled", async ({ page }) => {
+  await home(page)
+  await finish(page, stages)
+  const nouns = words.filter((w) => w.pos.startsWith("noun-"))
+  await seed(page, "reviews", nouns.map((w) => ({ id: w.id, box: 0, due: 1 })))
+  await page.goto("/grammar/nominative")
+  await page.getByRole("button", { name: "Beginnen" }).click()
+  for (let i = 0; i < 10; i++) {
+    await solve(page)
+    await next(page)
+  }
+  await expect(page.getByText("10 von 10 auf Anhieb richtig.", { exact: true })).toBeVisible()
+  expect(await reviewCount(page)).toBe(nouns.length)
+})
+
+test("more typing, and keys for Icelandic letters", async ({ page }) => {
   await page.goto("/settings")
   await page.getByRole("checkbox", { name: "Mehr tippen" }).click()
   await expect(page.getByRole("checkbox", { name: "Mehr tippen" })).toBeChecked()
-  const lesson = lessons[2]
-  const bite = biteOf(lesson, "tired")
-  await page.goto("/lessons/a1-03#tired")
-  const formats = []
-  for (const s of bite.steps) {
-    const format = await playStep(page, lesson, bite, s)
-    if (s.type === "exercise") {
-      expect(format).toBe(lessonFormat(exercises.get(s.id)!, true))
-      formats.push(format)
-    }
-  }
-  expect(formats).toEqual(["gap", "type", "type"])
+  const unit = unitOf("this-is")
+  await page.goto("/stages/nominative#this-is")
+  await playStep(page, unit, unit.steps[0] as Extract<UnitStep, { type: "guess" }>)
+  expect((await current(page)).format).toBe("type")
+  await page.getByRole("button", { name: "þ", exact: true }).click()
+  await expect(page.getByLabel("Deine Antwort")).toHaveValue("Þ")
+  await solve(page)
 })
 
-test("a bite by keyboard alone", async ({ page }) => {
-  await page.goto("/lessons/a1-02#they")
+test("a unit by keyboard alone", async ({ page }) => {
+  await page.goto("/stages/accusative#see-have-buy")
   const card = page.locator("[data-step], [data-item]")
   const press = async (name: string | RegExp) => {
     const target = card.getByRole("button", { name, exact: true })
@@ -316,7 +285,7 @@ test("a bite by keyboard alone", async ({ page }) => {
     await expect(target).toBeFocused()
     await page.keyboard.press("Enter")
   }
-  const own = biteOf(lessons[1], "they").words.map(({ id }) => words.find((w) => w.id === id)!)
+  const own = unitOf("see-have-buy").words.map(({ id }) => wordOf(id))
   for (const w of own) await press(new RegExp(`^${w.is}`))
   await press("Weiter")
   for (const w of own) {
@@ -324,75 +293,10 @@ test("a bite by keyboard alone", async ({ page }) => {
     await press(w.de)
   }
   await press("Weiter")
-  await press("Þau")
   await press("Weiter")
-  await expect(page.locator("[data-item]")).toBeVisible()
-})
-
-test("diagnosis and override", async ({ page }) => {
-  // Only typed answers can be disputed, and lessons ask for them on request only.
-  await page.goto("/settings")
-  await page.getByRole("checkbox", { name: "Mehr tippen" }).click()
-  await expect(page.getByRole("checkbox", { name: "Mehr tippen" })).toBeChecked()
-  const bite = biteOf(lessons[0], "you-and-me")
-  await page.goto("/lessons/a1-01#you-and-me")
-  for (const s of bite.steps) {
-    if (s.type === "exercise" && s.id === "a1-01-e04") break
-    await playStep(page, lessons[0], bite, s)
-  }
-  await solve(page, { answer: "Ég ert Jón" })
-  await expect(page.getByText("1. Person Singular")).toBeVisible()
-  await page.getByRole("button", { name: "Meine Antwort war auch richtig" }).click()
-  await expect(page.getByText("Als richtig gewertet")).toBeVisible()
-  await page.goto("/settings")
-  await expect(page.getByText("Ég ert Jón")).toBeVisible()
-})
-
-test("a lesson begun in the former view: starts at bite 1, keeps the text", async ({ page }) => {
-  await page.goto("/")
-  await expect(page.getByRole("link", { name: "Beginnen" })).toBeVisible()
-  await seedProgress(page, [
-    { lessonId: "a1-01", step: 6, completedAt: 1 },
-    { lessonId: "a1-02", step: 0, completedAt: 1 },
-    { lessonId: "a1-03", step: 4, text: "Hæ" },
-  ])
-  await page.reload()
-  await expect(page.getByText("Häppchen 1 von 6: Müde?")).toBeVisible()
-  await page.goto("/lessons/a1-02")
-  await expect(page.getByText("Geschafft", { exact: true })).toHaveCount(6)
-
-  await page.goto("/lessons/a1-03")
-  await expect(page.getByText("Geschafft", { exact: true })).toHaveCount(0)
-  await page.getByRole("button", { name: "Erste Wendungen" }).click()
-  await expect(page.getByText(lessons[2].intro.phrases[0].is)).toBeVisible()
-  await page.getByRole("button", { name: "Beginnen: Alles zusammen" }).click()
-  const on = () => page.getByRole("button", { name: "Weiter zum nächsten Schritt" }).click()
-  await on()
-  await on()
-  await expect(page.getByLabel("Dein Text")).toHaveValue("Hæ")
-})
-
-test("letter keys, dialogue, writing and speaking", async ({ page }) => {
-  await page.goto("/lessons/a1-03#together")
-  const on = () => page.getByRole("button", { name: "Weiter zum nächsten Schritt" }).click()
-  await page.getByRole("button", { name: "Deutsch einblenden" }).click()
-  await expect(page.getByText("Hi, Guðrún! Wie geht es dir?")).toBeVisible()
-  await on()
-
-  for (const answer of ["Því miður er ég veik.", "Já, ég er heima. Ég er mjög þreytt.", "Nei, ég er ekki svöng en ég er þyrst."]) {
-    await page.getByRole("button", { name: answer, exact: true }).click()
-    await page.getByRole("button", { name: "Weiter", exact: true }).click()
-  }
-  await expect(page.getByText("Láttu þér batna!")).toBeVisible()
-  await on()
-
-  await page.getByRole("button", { name: "é", exact: true }).click()
-  await expect(page.getByLabel("Dein Text")).toHaveValue("É")
-  await expect.poll(() => storedText(page, "a1-03")).toBe("É")
-  await page.reload()
-  await on()
-  await on()
-  await expect(page.getByLabel("Dein Text")).toHaveValue("É")
+  await press("Hún á hjól.")
+  await press("Weiter")
+  await expect(page.getByText("Einheit geschafft")).toBeVisible()
 })
 
 test("grammar table practice", async ({ page }) => {
@@ -403,73 +307,46 @@ test("grammar table practice", async ({ page }) => {
   await expect(page.getByText("1 von 6 richtig")).toBeVisible()
 })
 
-test("sentence building: diagnosis, full round, review @mobile", async ({ page }) => {
-  const topic = read("content/grammar/predicate-adjectives.json")
-  const nominative = read("content/grammar/nominative.json")
-  await page.goto("/grammar/nominative")
-  await page.getByRole("button", { name: "Beginnen" }).click()
-  await expect(page.getByText(nominative.build[0].parts.join(" · "))).toBeVisible()
-  await solve(page, { answer: "Hún er kennara" })
-  await expect(page.getByRole("status").getByText(/Nominativ/).first()).toBeVisible()
-  await expect(page.getByRole("status").getByRole("button", { name: "Anhören: Hún er kennari." })).toBeVisible()
-
-  await expect.poll(() => reviewCount(page)).toBe(1)
-
-  // A whole round on another topic, including both slot answers.
-  await page.goto("/grammar/predicate-adjectives")
-  await page.getByRole("button", { name: "Beginnen" }).click()
-  for (let i = 0; i < topic.build.length; i++) {
-    await solve(page)
-    await next(page)
-  }
-  await expect(page.getByText(`${topic.build.length} von ${topic.build.length} auf Anhieb`)).toBeVisible()
-
-  await expect.poll(() => reviewCount(page)).toBe(topic.build.length + 1)
-  await page.goto("/review")
-  await page.getByRole("button", { name: "Trotzdem üben" }).click()
-  await expect(page.getByText(`Übung 1 von ${topic.build.length + 1}`)).toBeVisible()
-})
-
 test("works offline, including audio", async ({ page, context }) => {
-  await page.goto("/lessons/a1-01")
+  await page.goto("/stages/nouns")
   await page.evaluate(() => navigator.serviceWorker.ready)
-  await expect.poll(() => page.evaluate(async () => (await (await caches.open("audio")).keys()).length)).toBeGreaterThan(20)
-  // Recordings of single words come with the review page.
-  const wordUrl = `/audio/${read("content/generated/audio.json")["salka:góður"]}`
-  await page.goto("/review")
-  await expect.poll(() => page.evaluate(async (u) => Boolean(await caches.match(u)), wordUrl)).toBe(true)
+  const cached = (text: string) => page.evaluate(async (u) => Boolean(await caches.match(u)), `/audio/${audio[`salka:${text}`]}`)
+  await expect.poll(() => cached("Þetta er hestur.")).toBe(true)
+  await expect.poll(() => cached("þetta")).toBe(true)
+  await expect.poll(() => cached("Þetta er Anna.")).toBe(true)
   await context.setOffline(true)
-  expect(await page.evaluate(async (u) => (await fetch(u)).ok, wordUrl)).toBe(true)
-  // Lesson 2 was never opened, but is precached.
-  for (const [path, heading] of [["/lessons/a1-01", "Hallo!"], ["/lessons/a1-02", "Wie heißt du?"], ["/grammar/verb-vera", "Das Verb að vera (sein)"]]) {
+  // Stage 2 was never opened, but is precached.
+  for (const [path, heading] of [["/stages/nouns", stages[0].title], ["/stages/nominative", stages[1].title], ["/grammar/verb-vera", "Das Verb að vera (sein)"]]) {
     await page.goto(path)
     await expect(page.getByRole("heading", { name: heading })).toBeVisible()
   }
   // Client-side navigation has to survive as well.
   await page.getByRole("link", { name: "Lernen" }).click()
-  await page.getByRole("link", { name: /Wie heißt du\?/ }).click()
-  await page.getByRole("button", { name: "Beginnen: Dreimal" }).click()
+  await page.getByRole("link", { name: new RegExp(stages[2].title) }).click()
+  await page.getByRole("button", { name: "Beginnen: Sehen, haben, kaufen" }).click()
   await expect(page.getByText("Neue Wörter", { exact: true })).toBeVisible()
-  // The recordings of lesson 1 were stored on its first visit.
-  await page.goto("/lessons/a1-01#you-and-me")
-  await page.getByRole("button", { name: /^ég/ }).click()
-  const played = page.waitForResponse((r) => r.url().includes("/audio/") && r.ok())
-  await page.getByRole("button", { name: "Anhören: Ég er Anna." }).click()
+  await page.goto("/stages/nouns#first-words")
+  await page.getByRole("button", { name: /^þetta/ }).click()
+  const played = page.waitForResponse((r) => r.url().endsWith(audio["salka:Þetta er Anna."]) && r.ok())
+  await page.getByRole("button", { name: "Anhören: Þetta er Anna." }).click()
   expect((await played).fromServiceWorker()).toBe(true)
 })
 
 test("backup round trip rejects foreign files", async ({ page }) => {
+  const box = page.getByRole("checkbox", { name: "Mehr tippen" })
   await page.goto("/settings")
-  await page.getByRole("button", { name: "weiblich: þreytt" }).click()
+  await box.click()
+  await expect(box).toBeChecked()
   const download = page.waitForEvent("download")
   await page.getByRole("button", { name: "Sicherung herunterladen" }).click()
   const file = await (await download).path()
-  await page.getByRole("button", { name: "männlich: þreyttur" }).click()
+  await box.click()
+  await expect(box).not.toBeChecked()
   const input = page.locator('input[type="file"]')
   await input.setInputFiles({ name: "x.json", mimeType: "application/json", buffer: Buffer.from("{}") })
   await page.getByRole("button", { name: "Ersetzen" }).click()
   await expect(page.getByText("keine gültige Sicherung")).toBeVisible()
   await input.setInputFiles(file)
   await page.getByRole("button", { name: "Ersetzen" }).click()
-  await expect(page.getByRole("button", { name: "weiblich: þreytt" })).toHaveAttribute("aria-pressed", "true")
+  await expect(box).toBeChecked()
 })

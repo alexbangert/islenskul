@@ -6,7 +6,7 @@ import { expandAnswers } from "@/lib/answer/normalize"
 import type { FormIndex } from "@/lib/content/schema"
 
 const forms: FormIndex = JSON.parse(
-  readFileSync("public/data/form-index.json", "utf8")
+  readFileSync("tests/unit/fixtures/forms.json", "utf8")
 )
 
 const check = (input: string, ...accepted: string[]) =>

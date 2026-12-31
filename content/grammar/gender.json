@@ -1,129 +1,76 @@
 {
  "id": "gender",
+ "order": 1,
+ "skill": "gender",
  "title": "Männlich, weiblich, sächlich",
- "summary": "Jedes Substantiv hat ein Geschlecht, und andere Wörter richten sich danach.",
+ "summary": "Jedes Nomen hat ein Geschlecht. Es bestimmt, wie das Wort sich verändert.",
  "sections": [
   {
-   "heading": "Wörter haben ein Geschlecht",
+   "heading": "Hann, hún, það",
    "paragraphs": [
-    "Wie im Deutschen ist jedes Substantiv männlich, weiblich oder sächlich. Lerne es am besten gleich mit, denn oft ist es anders als im Deutschen: „Der Abend“ ist männlich, „kvöld“ ist sächlich.",
-    "Einen Artikel wie „der, die, das“ siehst du vor dem Wort nicht. Du merkst das Geschlecht aber an den Wörtern, die sich anpassen, zum Beispiel an „gut“.",
-    "In Grüßen stehen „góðan“ und „góða“ im Akkusativ. Nach „sein“ heißt es góður, góð, gott."
+    "Männliche Wörter ersetzt du durch „hann“, weibliche durch „hún“, sächliche durch „það“. Das gilt auch für Dinge.",
+    "Einen Artikel wie „der, die, das“ siehst du vor dem Wort nicht. Lerne das Geschlecht deshalb gleich mit."
    ],
    "table": {
-    "title": "Dreimal „gut“",
+    "title": "Womit du ein Wort ersetzt",
     "columns": [
-     "",
-     "männlich",
-     "weiblich",
-     "sächlich"
+     "Geschlecht",
+     "Beispiel",
+     "Pronomen"
     ],
     "rows": [
      {
-      "label": "Wort",
+      "label": "männlich",
       "cells": [
-       "=dagur",
-       "=nótt",
-       "=kvöld"
+       "=hestur",
+       "hann|pron|NFET"
       ]
      },
      {
-      "label": "Gruß",
+      "label": "weiblich",
       "cells": [
-       "=Góðan dag!",
-       "=Góða nótt!",
-       "=Gott kvöld!"
+       "=bók",
+       "hún|pron|NFET"
       ]
-     }
-    ]
-   },
-   "examples": [
-    {
-     "is": "Góðan dag!",
-     "de": "Guten Tag!"
-    },
-    {
-     "is": "Góða nótt!",
-     "de": "Gute Nacht!"
-    },
-    {
-     "is": "Gott kvöld!",
-     "de": "Guten Abend!"
-    }
-   ]
-  },
-  {
-   "heading": "Bei Personen zählt die Person",
-   "paragraphs": [
-    "Sprichst du eine Person an oder beschreibst sie, richtet sich das Adjektiv danach, wer gemeint ist.",
-    "Ein Substantiv behält dagegen sein Geschlecht. „Læknir“ ist als Wort männlich und bleibt gleich, egal ob ein Mann oder eine Frau gemeint ist."
-   ],
-   "table": {
-    "title": "velkominn (willkommen)",
-    "columns": [
-     "",
-     "männlich",
-     "weiblich",
-     "sächlich"
-    ],
-    "rows": [
+     },
      {
-      "label": "Singular",
+      "label": "sächlich",
       "cells": [
-       "velkominn|adj|FSB-KK-NFET",
-       "velkominn|adj|FSB-KVK-NFET",
-       "velkominn|adj|FSB-HK-NFET"
+       "=hús",
+       "það|pron|NFET"
       ]
      }
     ]
    },
    "examples": [
     {
-     "is": "Velkominn, Jón!",
-     "de": "Willkommen, Jón!"
+     "is": "Þetta er bók. Hún er hér.",
+     "de": "Das ist ein Buch. Es ist hier."
     },
     {
-     "is": "Velkomin, Anna!",
-     "de": "Willkommen, Anna!"
-    },
-    {
-     "is": "Anna er læknir.",
-     "de": "Anna ist Ärztin."
+     "is": "Þetta er hestur. Hann er hér.",
+     "de": "Das ist ein Pferd. Es ist hier."
     }
    ]
   },
   {
-   "heading": "Wozu gibt es die sächliche Form?",
+   "heading": "Das deutsche Geschlecht hilft nicht",
    "paragraphs": [
-    "Sächlich steht bei sächlichen Wörtern, bei „það“ (es, das) und bei „allt“ (alles).",
-    "Auch für gemischte Gruppen nimmst du die sächliche Form: Anna und Jón zusammen sind „þau“."
+    "„Der Kuchen“ ist männlich, „kaka“ ist weiblich. „Das Pferd“ ist sächlich, „hestur“ ist männlich. Verlass dich lieber auf die Endung."
    ],
    "examples": [
     {
-     "is": "Það er gott.",
-     "de": "Das ist gut."
-    },
-    {
-     "is": "Allt gott, takk.",
-     "de": "Alles gut, danke."
-    },
-    {
-     "is": "Þau eru hér.",
-     "de": "Sie sind hier. (Anna und Jón)"
+     "is": "Þetta er kaka. Hún er hér.",
+     "de": "Das ist ein Kuchen. Er ist hier."
     }
    ]
   }
  ],
  "pitfalls": [
   {
-   "wrong": "Góðan kvöld!",
-   "right": "Gott kvöld!",
-   "why": "„Kvöld“ ist sächlich, auch wenn „der Abend“ männlich ist."
-  },
-  {
-   "wrong": "Velkominn, Anna!",
-   "right": "Velkomin, Anna!",
-   "why": "Zu einer Frau sagst du „velkomin“ mit einem n."
+   "wrong": "Þetta er bók. Það er hér.",
+   "right": "Þetta er bók. Hún er hér.",
+   "why": "„Bók“ ist weiblich, auch wenn „das Buch“ sächlich ist."
   }
  ]
 }
